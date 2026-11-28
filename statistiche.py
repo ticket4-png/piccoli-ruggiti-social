@@ -71,6 +71,17 @@ def main():
                     voce[x["name"]] = (x.get("values") or [{}])[0].get("value")
             except ErroreMeta:
                 pass
+        # Reel Facebook: post_media_view resta 0, le riproduzioni stanno nelle metriche del video
+        link = voce.get("link") or ""
+        if "/reel/" in link:
+            video_id = link.rstrip("/").split("/reel/")[-1].split("?")[0]
+            for metrica in ("blue_reels_play_count", "fb_reels_total_plays", "post_impressions_unique"):
+                try:
+                    r = chiama("GET", f"{video_id}/video_insights", metric=metrica)
+                    for x in r.get("data", []):
+                        voce["reel_" + x["name"]] = (x.get("values") or [{}])[0].get("value")
+                except Exception:
+                    pass
 
     # ---- Instagram
     profilo = {}
