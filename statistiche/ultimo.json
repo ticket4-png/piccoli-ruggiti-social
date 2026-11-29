@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T02:19+01:00",
+ "aggiornato": "2026-11-29T21:15+01:00",
  "facebook": {
   "pagina": "Piccoli Ruggiti",
   "follower": 0,
@@ -7,7 +7,7 @@
   "insights": {
    "page_media_view": [
     0,
-    0
+    3
    ],
    "page_views_total": [
     0,
@@ -27,6 +27,16 @@
    ]
   },
   "post": [
+   {
+    "data": "2026-11-29T10:30:37+0000",
+    "testo": "Con il suo nome diventa un regalo unico ✏️ Aggiungi il nome del bimbo su body e ",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/122107463697547312/posts/122112437967547312",
+    "post_media_view": 0,
+    "post_clicks": 0
+   },
    {
     "data": "2026-11-28T17:31:13+0000",
     "testo": "Ciao, sono il leoncino di Piccoli Ruggiti! 🦁 Ruggisco forte per dirti che c'è il",
@@ -167,8 +177,20 @@
   "account": "piccoliruggiti",
   "follower": 1,
   "seguiti": 0,
-  "post_totali": 10,
+  "post_totali": 11,
   "post": [
+   {
+    "data": "2026-11-29T10:30:28+0000",
+    "tipo": "FEED",
+    "testo": "Con il suo nome diventa un regalo unico ✏️ Aggiungi il nome del bimbo su body e ",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/p/DgUnn6gjTIo/",
+    "reach": 1,
+    "saved": 0,
+    "shares": 0,
+    "views": 1
+   },
    {
     "data": "2026-11-28T17:30:39+0000",
     "tipo": "REELS",
@@ -176,10 +198,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DgSy319CqBo/",
-    "reach": 2,
+    "reach": 6,
     "saved": 0,
     "shares": 0,
-    "views": 2
+    "views": 7
    },
    {
     "data": "2026-11-27T17:31:02+0000",
