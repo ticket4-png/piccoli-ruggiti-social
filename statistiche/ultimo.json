@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-28T21:15+01:00",
+ "aggiornato": "2026-11-29T02:19+01:00",
  "facebook": {
   "pagina": "Piccoli Ruggiti",
   "follower": 0,
@@ -35,7 +35,9 @@
     "condivisioni": 0,
     "link": "https://www.facebook.com/reel/1182101511425290/",
     "post_media_view": 0,
-    "post_clicks": 0
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
    },
    {
     "data": "2026-11-27T17:31:19+0000",
@@ -65,7 +67,9 @@
     "condivisioni": 0,
     "link": "https://www.facebook.com/reel/1657355849172313/",
     "post_media_view": 0,
-    "post_clicks": 0
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
    },
    {
     "data": "2026-11-24T11:46:11+0000",
@@ -172,10 +176,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DgSy319CqBo/",
-    "reach": 1,
+    "reach": 2,
     "saved": 0,
     "shares": 0,
-    "views": 1
+    "views": 2
    },
    {
     "data": "2026-11-27T17:31:02+0000",
