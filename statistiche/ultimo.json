@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-11-30T02:56+01:00",
+ "aggiornato": "2026-11-30T21:15+01:00",
  "facebook": {
   "pagina": "Piccoli Ruggiti",
   "follower": 0,
   "mi_piace": 0,
   "insights": {
    "page_media_view": [
-    0,
-    3
+    3,
+    4
    ],
    "page_views_total": [
     0,
@@ -28,13 +28,23 @@
   },
   "post": [
    {
+    "data": "2026-11-30T11:45:50+0000",
+    "testo": "Come dire ai nonni che arriva un bebè? Con un body sotto l'albero 🎁\n\nNuovi body ",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/122107463697547312/posts/122112930051547312",
+    "post_media_view": 0,
+    "post_clicks": 0
+   },
+   {
     "data": "2026-11-29T10:30:37+0000",
     "testo": "Con il suo nome diventa un regalo unico ✏️ Aggiungi il nome del bimbo su body e ",
     "reazioni": 0,
     "commenti": 0,
     "condivisioni": 0,
     "link": "https://www.facebook.com/122107463697547312/posts/122112437967547312",
-    "post_media_view": 0,
+    "post_media_view": 3,
     "post_clicks": 0
    },
    {
@@ -44,10 +54,10 @@
     "commenti": 0,
     "condivisioni": 0,
     "link": "https://www.facebook.com/reel/1182101511425290/",
-    "post_media_view": 0,
+    "post_media_view": 2,
     "post_clicks": 0,
-    "reel_blue_reels_play_count": 0,
-    "reel_fb_reels_total_plays": 0
+    "reel_blue_reels_play_count": 1,
+    "reel_fb_reels_total_plays": 2
    },
    {
     "data": "2026-11-27T17:31:19+0000",
@@ -56,7 +66,7 @@
     "commenti": 0,
     "condivisioni": 0,
     "link": "https://www.facebook.com/122107463697547312/posts/122111730651547312",
-    "post_media_view": 3,
+    "post_media_view": 4,
     "post_clicks": 0
    },
    {
@@ -66,7 +76,7 @@
     "commenti": 0,
     "condivisioni": 0,
     "link": "https://www.facebook.com/122107463697547312/posts/122111107995547312",
-    "post_media_view": 4,
+    "post_media_view": 5,
     "post_clicks": 0
    },
    {
@@ -177,8 +187,20 @@
   "account": "piccoliruggiti",
   "follower": 1,
   "seguiti": 0,
-  "post_totali": 11,
+  "post_totali": 12,
   "post": [
+   {
+    "data": "2026-11-30T11:45:39+0000",
+    "tipo": "FEED",
+    "testo": "Come dire ai nonni che arriva un bebè? Con un body sotto l'albero 🎁\n\nNuovi body ",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/p/DgXVBZ-DVA9/",
+    "reach": 1,
+    "saved": 0,
+    "shares": 0,
+    "views": 1
+   },
    {
     "data": "2026-11-29T10:30:28+0000",
     "tipo": "FEED",
@@ -186,10 +208,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/p/DgUnn6gjTIo/",
-    "reach": 1,
+    "reach": 2,
     "saved": 0,
     "shares": 0,
-    "views": 1
+    "views": 2
    },
    {
     "data": "2026-11-28T17:30:39+0000",
@@ -198,10 +220,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DgSy319CqBo/",
-    "reach": 6,
+    "reach": 8,
     "saved": 0,
     "shares": 0,
-    "views": 7
+    "views": 9
    },
    {
     "data": "2026-11-27T17:31:02+0000",
@@ -210,10 +232,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/p/DgQOJ-ojkRF/",
-    "reach": 1,
+    "reach": 2,
     "saved": 0,
     "shares": 0,
-    "views": 1
+    "views": 3
    },
    {
     "data": "2026-11-26T11:46:00+0000",
@@ -222,10 +244,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/p/DgNB4W-jf47/",
-    "reach": 1,
+    "reach": 2,
     "saved": 0,
     "shares": 0,
-    "views": 4
+    "views": 5
    },
    {
     "data": "2026-11-25T17:30:35+0000",
@@ -234,10 +256,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DgLEfBzBNBe/",
-    "reach": 3,
+    "reach": 4,
     "saved": 0,
     "shares": 0,
-    "views": 3
+    "views": 4
    },
    {
     "data": "2026-11-24T11:45:56+0000",
