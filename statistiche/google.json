@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T21:15+01:00",
+ "aggiornato": "2026-11-30T02:56+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -55,7 +55,7 @@
   "sorgenti_7g": [
    {
     "sessionSourceMedium": "(direct) / (none)",
-    "sessions": 4,
+    "sessions": 3,
     "activeUsers": 3
    }
   ],
@@ -63,10 +63,6 @@
    {
     "city": "Formello",
     "activeUsers": 2
-   },
-   {
-    "city": "(not set)",
-    "activeUsers": 1
    },
    {
     "city": "Verona",
@@ -85,12 +81,12 @@
   ],
   "pagine_7g": [
    {
-    "pageTitle": "tracking iframe for shop 1597242",
-    "screenPageViews": 24
+    "pageTitle": "Piccoli Ruggiti | Spreadshop",
+    "screenPageViews": 20
    },
    {
-    "pageTitle": "Piccoli Ruggiti | Spreadshop",
-    "screenPageViews": 22
+    "pageTitle": "tracking iframe for shop 1597242",
+    "screenPageViews": 20
    },
    {
     "pageTitle": "Promosso Nonno 2027 – Annuncio Gravidanza ai Nonni Felpa unisex | Spreadshop",
@@ -117,34 +113,34 @@
     "screenPageViews": 4
    },
    {
-    "pageTitle": "Mamma di Maschi – Modalità Sopravvivenza ON Felpa unisex | Spreadshop",
-    "screenPageViews": 3
-   },
-   {
     "pageTitle": "Bambini e neonati | Piccoli Ruggiti | Spreadshop",
     "screenPageViews": 2
+   },
+   {
+    "pageTitle": "Magliette | Piccoli Ruggiti | Spreadshop",
+    "screenPageViews": 1
    }
   ],
   "eventi_7g": [
    {
     "eventName": "page_view",
-    "eventCount": 84
+    "eventCount": 71
    },
    {
     "eventName": "view_item",
-    "eventCount": 35
+    "eventCount": 28
    },
    {
     "eventName": "scroll",
-    "eventCount": 24
+    "eventCount": 20
    },
    {
     "eventName": "view_item_list",
-    "eventCount": 19
+    "eventCount": 17
    },
    {
     "eventName": "session_start",
-    "eventCount": 4
+    "eventCount": 3
    },
    {
     "eventName": "first_visit",
@@ -272,14 +268,12 @@
   }
  },
  "merchant": {
-  "prodotti_totali": 1940,
+  "prodotti_totali": 2673,
   "stati": {
-   "ELIGIBLE": 1926,
-   "NOT_ELIGIBLE_OR_DISAPPROVED": 1,
-   "PENDING": 13
+   "ELIGIBLE": 2672,
+   "NOT_ELIGIBLE_OR_DISAPPROVED": 1
   },
   "problemi_principali": {
-   "image_link_pending_crawl": 13,
    "image_link_internal_error": 1
   },
   "prestazioni_per_giorno": {},
