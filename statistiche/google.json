@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-01T10:25+01:00",
+ "aggiornato": "2026-12-01T21:15+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -289,10 +289,12 @@
   "prodotti_totali": 3033,
   "stati": {
    "ELIGIBLE": 3020,
-   "PENDING": 13
+   "PENDING": 12,
+   "NOT_ELIGIBLE_OR_DISAPPROVED": 1
   },
   "problemi_principali": {
-   "image_link_pending_crawl": 13
+   "image_link_pending_crawl": 12,
+   "image_link_internal_error": 1
   },
   "prestazioni_per_giorno": {},
   "clic_28g": 0,
