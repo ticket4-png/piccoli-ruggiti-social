@@ -1,22 +1,5 @@
-Traceback (most recent call last):
-  File "/home/runner/work/piccoli-ruggiti-social/piccoli-ruggiti-social/scarica_anteprime.py", line 12, in <module>
-    resp=urllib.request.urlopen(urllib.request.Request(FEED,headers={**ua,"Accept":"application/rss+xml,application/xml,*/*"}),timeout=180)
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 215, in urlopen
-    return opener.open(url, data, timeout)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 521, in open
-    response = meth(req, response)
-               ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 630, in http_response
-    response = self.parent.error(
-               ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 559, in error
-    return self._call_chain(*args)
-           ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
-    result = func(*args)
-             ^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 639, in http_error_default
-    raise HTTPError(req.full_url, code, msg, hdrs, fp)
-urllib.error.HTTPError: HTTP Error 400: No Accept-Encoding GZIP Provided
+feed 200 4656649 byte
+b'<?xml version="1.0"?>\n<rss xmlns:g="http://base.google.com/ns/1.0" version="2.0">\n<channel>\n  <title>piccoli-ruggiti</title>\n  <description>Body, magliette e felpe per neonati e bambini con frasi tenere: il mio primo Natale, annuncio fratellino e sorellina, compleanno dinosauri, regali per mamma e p'
+items 3095
+esempio titoli: La Mia Prima Pasqua 2027 – Body Neonato - Bavaglino ecologico per neonato nero | La Mia Prima Pasqua 2027 – Body Neonato - Bavaglino ecologico per neonato rosa antico | La Mia Prima Pasqua 2027 – Body Neonato - Bavaglino ecologico per neonato bianco | La Mia Prima Pasqua 2027 – Body Neonato - Bavaglino ecologico per neonato bianco naturale | La Mia Prima Pasqua 2027 – Body Neonato - Bavaglino ecologico per neonato blu chiaro | La Mia Prima Pasqua 2027 – Body Neonato - Bavaglino ecologico per neonato blu navy | La Mia Prima Pasqua 2027 – Body Neonato - Bavaglino ecologico per neonato bianco/giallo limone | La Mia Prima Pasqua 2027 – Body Neonato - Bavaglino ecologico per neonato rosa/pois bianchi | La Mia Prima Pasqua 2027 – Body Neonato - Bavaglino ecologico per neonato navy/cuori multicolore | La Mia Prima Pasqua 2027 – Body Neonato - Body Premium a maniche corte per neonati  nero | La Mia Prima Pasqua 2027 – Body Neonato - Body Premium a maniche corte per neonati  rosa | La Mia Prima Pasqua 2027 – Body Neonato - Body Premium a maniche corte per neonati  menta  | La Mia Prima Pasqua 2027 – Body Neonato - Body Premium a maniche corte per neonati  grigio melange | La Mia Prima Pasqua 2027 – Body Neonato - Body Premium a maniche corte per neonati  bianco naturale | La Mia Prima Pasqua 2027 – Body Neonato - Body Premium a maniche corte per neonati  rosso
+{"leoncina": 6, "leoncino": 6, "mamma-leonessa": 6, "papa-leone": 6}
