@@ -31,8 +31,14 @@ for r in req["motivi"]:
     for n,i in enumerate(scelti[:req.get("max_per_motivo",4)]):
         u=i.findtext(G+"image_link"); f=f"media/anteprime/{r['slug']}-{n}.jpg"
         try:
-            data=leggi(urllib.request.urlopen(urllib.request.Request(u,headers=IMGH),timeout=60))
-            open(f,"wb").write(data); idx.append({"slug":r["slug"],"titolo":tit(i),"file":f})
+            import subprocess
+            u2=u.replace("width=1000,height=1000","width=1200,height=1200")
+            rc=subprocess.run(["curl","-sS","-L","--http2","--compressed","-o",f,"-w","%{http_code}","-A",IMGH["User-Agent"],
+                "-H","Referer: https://piccoli-ruggiti.myspreadshop.it/","-H","Accept: image/avif,image/webp,image/*,*/*;q=0.8",
+                "-H","Accept-Language: it-IT,it;q=0.9",u2],capture_output=True,text=True,timeout=90)
+            if rc.stdout.strip()!="200":
+                os.path.exists(f) and os.remove(f); raise Exception("curl "+rc.stdout+" "+rc.stderr[:200])
+            idx.append({"slug":r["slug"],"titolo":tit(i),"file":f})
         except Exception as e: idx.append({"slug":r["slug"],"titolo":tit(i),"errore":str(e),"url":u})
     log.write(f"{r['slug']}: candidati {len(cand)}, scelti {len(scelti)}\n")
 json.dump(idx,open("media/anteprime/indice.json","w"),ensure_ascii=False,indent=1)

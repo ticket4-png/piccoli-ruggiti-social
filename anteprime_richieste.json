@@ -1,11 +1,11 @@
 {
  "max_per_motivo": 4,
- "nota": "2/12 g",
+ "nota": "2/12 h",
  "motivi": [
   {
    "slug": "annuncio-nonni",
    "parole": [
-    "nonni"
+    "annuncio gravidanza nonni"
    ],
    "tipi": [
     [
@@ -25,7 +25,7 @@
   {
    "slug": "annuncio-zii",
    "parole": [
-    "zii"
+    "annuncio gravidanza zii"
    ],
    "tipi": [
     [
@@ -45,7 +45,7 @@
   {
    "slug": "annuncio-papa",
    "parole": [
-    "pronto"
+    "annuncio gravidanza pap"
    ],
    "tipi": [
     [
@@ -65,7 +65,7 @@
   {
    "slug": "annuncio-natale",
    "parole": [
-    "regalo"
+    "annuncio gravidanza natale"
    ],
    "tipi": [
     [
