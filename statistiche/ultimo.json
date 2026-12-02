@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-02T17:10+01:00",
+ "aggiornato": "2026-12-02T21:15+01:00",
  "facebook": {
   "pagina": "Piccoli Ruggiti",
   "follower": 0,
@@ -28,13 +28,23 @@
   },
   "post": [
    {
+    "data": "2026-12-02T17:30:22+0000",
+    "testo": "Zia loading... 80% 🦁 Il modo più simpatico per annunciare (o festeggiare) un nip",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/122107463697547312/posts/122113991169547312",
+    "post_media_view": 1,
+    "post_clicks": 0
+   },
+   {
     "data": "2026-11-30T11:45:50+0000",
     "testo": "Come dire ai nonni che arriva un bebè? Con un body sotto l'albero 🎁\n\nNuovi body ",
     "reazioni": 0,
     "commenti": 0,
     "condivisioni": 0,
     "link": "https://www.facebook.com/122107463697547312/posts/122112930051547312",
-    "post_media_view": 7,
+    "post_media_view": 8,
     "post_clicks": 0
    },
    {
@@ -44,7 +54,7 @@
     "commenti": 0,
     "condivisioni": 0,
     "link": "https://www.facebook.com/122107463697547312/posts/122112437967547312",
-    "post_media_view": 9,
+    "post_media_view": 10,
     "post_clicks": 0
    },
    {
@@ -170,16 +180,6 @@
     "link": "https://www.facebook.com/122107463697547312/posts/122105187123547312",
     "post_media_view": 14,
     "post_clicks": 0
-   },
-   {
-    "data": "2026-11-18T14:11:01+0000",
-    "testo": "",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/122107463697547312/posts/122105180085547312?substory_index=1162124439503009",
-    "post_media_view": 9,
-    "post_clicks": 0
    }
   ]
  },
@@ -187,8 +187,20 @@
   "account": "piccoliruggiti",
   "follower": 1,
   "seguiti": 0,
-  "post_totali": 12,
+  "post_totali": 13,
   "post": [
+   {
+    "data": "2026-12-02T17:30:16+0000",
+    "tipo": "FEED",
+    "testo": "Zia loading... 80% 🦁 Il modo più simpatico per annunciare (o festeggiare) un nip",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/p/DgdGC3djYgo/",
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0
+   },
    {
     "data": "2026-11-30T11:45:39+0000",
     "tipo": "FEED",
