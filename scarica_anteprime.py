@@ -6,8 +6,15 @@ G="{http://base.google.com/ns/1.0}"
 req=json.load(open("anteprime_richieste.json"))
 os.makedirs("media/anteprime",exist_ok=True)
 ua={"User-Agent":"Mozilla/5.0 (compatible; piccoli-ruggiti-bot)"}
-xml=urllib.request.urlopen(urllib.request.Request(FEED,headers=ua),timeout=120).read()
-items=ET.fromstring(xml).iter("item")
+import traceback
+log=open("media/anteprime/log.txt","w")
+try:
+    resp=urllib.request.urlopen(urllib.request.Request(FEED,headers={**ua,"Accept":"application/rss+xml,application/xml,*/*"}),timeout=180)
+    xml=resp.read(); log.write(f"feed {resp.status} {len(xml)} byte\n{xml[:300]!r}\n")
+    items=list(ET.fromstring(xml).iter("item")); log.write(f"items {len(items)}\n")
+    if items: log.write("esempio titoli: "+" | ".join((i.findtext("title") or i.findtext(G+"title") or "") for i in items[:15])+"\n")
+except Exception:
+    log.write(traceback.format_exc()); log.close(); raise SystemExit(0)
 idx=[]; cont={}
 for it in items:
     t=(it.findtext("title") or it.findtext(G+"title") or "")
@@ -24,4 +31,4 @@ for it in items:
                 except Exception as e: idx.append({"slug":r["slug"],"titolo":t,"errore":str(e),"url":u})
             cont[r["slug"]]=n+1
 json.dump(idx,open("media/anteprime/indice.json","w"),ensure_ascii=False,indent=1)
-print(cont)
+print(cont); log.write(json.dumps(cont)+"\n"); log.close()
