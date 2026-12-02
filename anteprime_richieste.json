@@ -1,14 +1,80 @@
-{"max_per_motivo":6,
- "motivi":[
-  {"slug":"annuncio-nonni","parole":["nonni","pronti"]},
-  {"slug":"annuncio-zii","parole":["zii","pronti"]},
-  {"slug":"annuncio-papa","parole":["pap","pronto"]},
-  {"slug":"annuncio-natale","parole":["regalo","2027"]},
-  {"slug":"zia-loading","parole":["zia","loading"]},
-  {"slug":"zio-loading","parole":["zio","loading"]},
-  {"slug":"nonna-loading","parole":["nonna","loading"]},
-  {"slug":"papa-leone","parole":["pap","leone"]},
-  {"slug":"mamma-leonessa","parole":["leonessa"]},
-  {"slug":"leoncino","parole":["leoncino"]},
-  {"slug":"leoncina","parole":["leoncina"]}
- ]}
+{
+ "max_per_motivo": 6,
+ "motivi": [
+  {
+   "slug": "annuncio-nonni",
+   "parole": [
+    "nonni",
+    "pronti"
+   ]
+  },
+  {
+   "slug": "annuncio-zii",
+   "parole": [
+    "zii",
+    "pronti"
+   ]
+  },
+  {
+   "slug": "annuncio-papa",
+   "parole": [
+    "pap",
+    "pronto"
+   ]
+  },
+  {
+   "slug": "annuncio-natale",
+   "parole": [
+    "regalo",
+    "2027"
+   ]
+  },
+  {
+   "slug": "zia-loading",
+   "parole": [
+    "zia",
+    "loading"
+   ]
+  },
+  {
+   "slug": "zio-loading",
+   "parole": [
+    "zio",
+    "loading"
+   ]
+  },
+  {
+   "slug": "nonna-loading",
+   "parole": [
+    "nonna",
+    "loading"
+   ]
+  },
+  {
+   "slug": "papa-leone",
+   "parole": [
+    "pap",
+    "leone"
+   ]
+  },
+  {
+   "slug": "mamma-leonessa",
+   "parole": [
+    "leonessa"
+   ]
+  },
+  {
+   "slug": "leoncino",
+   "parole": [
+    "leoncino"
+   ]
+  },
+  {
+   "slug": "leoncina",
+   "parole": [
+    "leoncina"
+   ]
+  }
+ ],
+ "nota": "avvio 2/12"
+}
