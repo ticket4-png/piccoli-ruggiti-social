@@ -1,241 +1,464 @@
 [
-  {
-    "id": "2026-11-23-storia-black-friday-week",
-    "quando": "2026-11-23 19:30",
-    "tipo": "storia",
-    "canali": [
-      "instagram",
-      "facebook"
-    ],
-    "immagini": [
-      "2026-11-sett2/s6-settimana-bf.jpg"
-    ],
-    "testo": ""
-  },
-  {
-    "id": "2026-11-24-post-regali-mamma",
-    "quando": "2026-11-24 12:45",
-    "tipo": "post",
-    "canali": [
-      "instagram",
-      "facebook"
-    ],
-    "immagini": [
-      "2026-11-sett2/p6-1-mamme.jpg",
-      "2026-11-sett2/p6-2-mamma-di-maschi.jpg",
-      "2026-11-sett2/p6-2b-mamma-foto.jpg",
-      "2026-11-sett2/p6-3-caffe-e-caos.jpg",
-      "2026-11-sett2/p6-3b-caffe-foto.jpg"
-    ],
-    "testo": "Per la mamma che ha tutto tranne il sonno ☕ \"Mamma di maschi\" e \"Funziono a caffè & caos\", a -25% fino al 30/11.\n\nIl regalo di Natale che la fa ridere (e che indosserà davvero).\n🎁 Per la mamma, la nonna, la zia o l'amica appena diventata mamma\n🎨 Scegli tu prodotto, colore e taglia\n🏷️ Nel negozio tocca \"Attiva lo sconto\"\n\n👉 Link in bio\n\nE tu oggi a quanti caffè sei? ☕\n\n#regalomamma #mammadimaschi #regalidinatale #mammeitaliane #piccoliruggiti"
-  },
-  {
-    "id": "2026-11-24-storia-mamme",
-    "quando": "2026-11-24 20:30",
-    "tipo": "storia",
-    "canali": [
-      "instagram",
-      "facebook"
-    ],
-    "immagini": [
-      "2026-11-sett2/s7-mamme.jpg"
-    ],
-    "testo": ""
-  },
-  {
-    "id": "2026-11-25-reel-primo-natale",
-    "quando": "2026-11-25 18:30",
-    "tipo": "reel",
-    "canali": [
-      "instagram",
-      "facebook"
-    ],
-    "immagini": [
-      "2026-11-sett2/reel1-primo-natale.mp4"
-    ],
-    "testo": "Il suo primo Natale arriva una volta sola 🎄 Body \"Il mio primo Natale 2026\" a -25% fino al 30/11. Ordina entro il 10/12.\n\nPer le foto sotto l'albero e il pranzo con i nonni.\n👶 Body a manica lunga e corta, magliette e felpe\n🇬🇧 Anche in inglese: My First Christmas 2026\n✏️ Puoi aggiungere il nome del bimbo\n\nLink in bio 🦁\n\n#primonatale #ilmioprimonatale #bodyneonato #natale2026 #piccoliruggiti"
-  },
-  {
-    "id": "2026-11-26-post-guida-regali",
-    "quando": "2026-11-26 12:45",
-    "tipo": "post",
-    "canali": [
-      "instagram",
-      "facebook"
-    ],
-    "immagini": [
-      "2026-11-sett2/p7-1-guida.jpg",
-      "2026-11-sett2/p7-2-neonato.jpg",
-      "2026-11-sett2/p7-3-fratellone.jpg",
-      "2026-11-sett2/p7-4-sorellona.jpg",
-      "2026-11-sett2/p7-5-compleanno.jpg",
-      "2026-11-sett2/p6-2-mamma-di-maschi.jpg",
-      "2026-11-sett2/p7-6-ordina.jpg"
-    ],
-    "testo": "Regali di Natale per tutta la famiglia 🎁 Neonato, fratellone, sorellona, compleanno e mamma, tutti a -25% fino al 30/11.\n\nScorri il carosello 👉\n🎄 Per il primo Natale: \"Il mio primo Natale 2026\"\n⭐ Per il fratellone: \"Promosso a Fratello Maggiore 2027\"\n🎀 Per la sorellona: \"Promossa a Sorella Maggiore 2027\"\n🦖 Per il compleanno: \"Roar! Ho 1 anno\" (da 1 a 6 anni)\n☕ Per la mamma: \"Mamma di maschi\"\n\n📦 Ordina entro il 10 dicembre per riceverli prima di Natale\n👉 Link in bio\n\nSalva il post per quando scrivi la lista dei regali 📌\n\n#regalidinatale #ideeregalo #regalibambini #natale2026 #piccoliruggiti"
-  },
-  {
-    "id": "2026-11-26-storia-guida",
-    "quando": "2026-11-26 20:30",
-    "tipo": "storia",
-    "canali": [
-      "instagram",
-      "facebook"
-    ],
-    "immagini": [
-      "2026-11-sett2/s8-guida.jpg"
-    ],
-    "testo": ""
-  },
-  {
-    "id": "2026-11-27-storia-black-friday",
-    "quando": "2026-11-27 09:00",
-    "tipo": "storia",
-    "canali": [
-      "instagram",
-      "facebook"
-    ],
-    "immagini": [
-      "2026-11-sett2/s9-black-friday.jpg"
-    ],
-    "testo": ""
-  },
-  {
-    "id": "2026-11-27-post-black-friday",
-    "quando": "2026-11-27 18:30",
-    "tipo": "post",
-    "canali": [
-      "instagram",
-      "facebook"
-    ],
-    "immagini": [
-      "2026-11-sett2/p8-1-black-friday.jpg",
-      "2026-11-sett2/p8-2-foto.jpg",
-      "2026-11-sett2/p8-3-foto.jpg",
-      "2026-11-sett2/p8-4-foto.jpg",
-      "2026-11-sett2/colori-maglietta-bambini.jpg"
-    ],
-    "testo": "Black Friday: -25% su tutto fino al 30 novembre 🖤 Body, magliette e felpe per bimbi e regali per tutta la famiglia.\n\nCome usare lo sconto:\n1️⃣ Apri il negozio dal link in bio\n2️⃣ Tocca \"Attiva lo sconto\" nel banner in alto\n3️⃣ Scegli prodotto, colore e taglia\n\n🎨 Maglietta bambini disponibile in bianco, bianco naturale, grigio, rosa, menta, lavanda, blu chiaro, nero, blu navy, antracite, blu jeans e borgogna\n📦 Ordina entro il 10 dicembre per riceverlo a Natale\n\n#blackfriday #blackfriday2026 #regalidinatale #abbigliamentobambini #piccoliruggiti"
-  },
-  {
-    "id": "2026-11-28-reel-leoncino",
-    "quando": "2026-11-28 18:30",
-    "tipo": "reel",
-    "canali": [
-      "instagram",
-      "facebook"
-    ],
-    "immagini": [
-      "2026-11-sett2/reel2-leoncino.mp4"
-    ],
-    "testo": "Ciao, sono il leoncino di Piccoli Ruggiti! 🦁 Ruggisco forte per dirti che c'è il Black Friday: -25% su tutto fino al 30/11.\n\nBody, magliette e felpe per piccoli leoni e regali per tutta la famiglia.\n📦 Ordina entro il 10 dicembre per riceverli a Natale\n👉 Link in bio\n\nSeguici per conoscere tutta la Famiglia Leone 🧡\n\n#piccoliruggiti #blackfriday #regalidinatale #bodyneonato #abbigliamentobambini"
-  },
-  {
-    "id": "2026-11-28-storia-sotto-albero",
-    "quando": "2026-11-28 20:30",
-    "tipo": "storia",
-    "canali": [
-      "instagram",
-      "facebook"
-    ],
-    "immagini": [
-      "2026-11-sett2/s10-natale.jpg"
-    ],
-    "testo": ""
-  },
-  {
-    "id": "2026-11-29-post-nome",
-    "quando": "2026-11-29 11:30",
-    "tipo": "post",
-    "canali": [
-      "instagram",
-      "facebook"
-    ],
-    "immagini": [
-      "2026-11-sett2/p9-1-nome.jpg",
-      "2026-11-sett2/p9-2-foto.jpg"
-    ],
-    "testo": "Con il suo nome diventa un regalo unico ✏️ Aggiungi il nome del bimbo su body e magliette, ancora a -25% fino a domani 30/11.\n\nCome si fa:\n1️⃣ Apri il prodotto nel negozio\n2️⃣ Tocca \"Personalizzare\"\n3️⃣ Scrivi il nome e scegli il colore del testo\n\n🎄 Perfetto con \"Il mio primo Natale 2026\"\n📦 Ordina entro il 10 dicembre per riceverlo a Natale\n👉 Link in bio\n\n#regalopersonalizzato #bodypersonalizzato #primonatale #regalonascita #piccoliruggiti"
-  },
-  {
-    "id": "2026-11-29-storia-ultimi-giorni",
-    "quando": "2026-11-29 20:30",
-    "tipo": "storia",
-    "canali": [
-      "instagram",
-      "facebook"
-    ],
-    "immagini": [
-      "2026-11-sett2/s11-ultimi-giorni.jpg"
-    ],
-    "testo": ""
-  },
-  {
-    "id": "2026-11-30-post-annuncio-natale",
-    "quando": "2026-11-30 12:45",
-    "tipo": "post",
-    "canali": [
-      "instagram",
-      "facebook"
-    ],
-    "immagini": [
-      "2026-12-sett1/p1-1-copertina.jpg",
-      "2026-12-sett1/p1-2-nonni.jpg",
-      "2026-12-sett1/p1-3-zii.jpg",
-      "2026-12-sett1/p1-4-papa.jpg"
-    ],
-    "testo": "Come dire ai nonni che arriva un bebè? Con un body sotto l'albero 🎁\n\nNuovi body \"Nonni, siete pronti?\", \"Zii, siete pronti?\", \"Papà, sei pronto?\" e \"Il regalo più bello arriva nel 2027\".\n\n⏰ Oggi ultimo giorno di -25% su tutto\n📦 Ordina entro il 10 dicembre per riceverlo a Natale\n👉 Link in bio\n\n#annunciogravidanza #bodyneonato #regalonatale #futurinonni #piccoliruggiti"
-  },
-  {
-    "id": "2026-11-30-storia-ultimo-giorno",
-    "quando": "2026-11-30 20:30",
-    "tipo": "storia",
-    "canali": [
-      "instagram",
-      "facebook"
-    ],
-    "immagini": [
-      "2026-12-sett1/s1-ultimo-giorno.jpg"
-    ],
-    "testo": ""
-  },
-  {
-    "id": "2026-12-02-post-loading",
-    "quando": "2026-12-02 18:30",
-    "tipo": "post",
-    "canali": [
-      "instagram",
-      "facebook"
-    ],
-    "immagini": [
-      "2026-12-sett1/p2-1-loading.jpg"
-    ],
-    "testo": "Zia loading... 80% 🦁 Il modo più simpatico per annunciare (o festeggiare) un nipotino in arrivo!\n\nMagliette e felpe \"Zia, Zio, Nonna, Nonno loading 2027\" in arrivo nel negozio.\n📦 Ordina entro il 10 dicembre per riceverlo a Natale\n👉 Link in bio\n\n#zialoading #regalozia #annunciogravidanza #nonnialoading #piccoliruggiti"
-  },
-  {
-    "id": "2026-12-03-storia-guida-regali",
-    "quando": "2026-12-03 20:30",
-    "tipo": "storia",
-    "canali": [
-      "instagram",
-      "facebook"
-    ],
-    "immagini": [
-      "2026-11-sett2/s8-guida.jpg"
-    ],
-    "testo": ""
-  },
-  {
-    "id": "2026-12-05-storia-sotto-albero",
-    "quando": "2026-12-05 20:30",
-    "tipo": "storia",
-    "canali": [
-      "instagram",
-      "facebook"
-    ],
-    "immagini": [
-      "2026-11-sett2/s10-natale.jpg"
-    ],
-    "testo": ""
-  }
+ {
+  "id": "2026-11-23-storia-black-friday-week",
+  "quando": "2026-11-23 19:30",
+  "tipo": "storia",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-11-sett2/s6-settimana-bf.jpg"
+  ],
+  "testo": ""
+ },
+ {
+  "id": "2026-11-24-post-regali-mamma",
+  "quando": "2026-11-24 12:45",
+  "tipo": "post",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-11-sett2/p6-1-mamme.jpg",
+   "2026-11-sett2/p6-2-mamma-di-maschi.jpg",
+   "2026-11-sett2/p6-2b-mamma-foto.jpg",
+   "2026-11-sett2/p6-3-caffe-e-caos.jpg",
+   "2026-11-sett2/p6-3b-caffe-foto.jpg"
+  ],
+  "testo": "Per la mamma che ha tutto tranne il sonno ☕ \"Mamma di maschi\" e \"Funziono a caffè & caos\", a -25% fino al 30/11.\n\nIl regalo di Natale che la fa ridere (e che indosserà davvero).\n🎁 Per la mamma, la nonna, la zia o l'amica appena diventata mamma\n🎨 Scegli tu prodotto, colore e taglia\n🏷️ Nel negozio tocca \"Attiva lo sconto\"\n\n👉 Link in bio\n\nE tu oggi a quanti caffè sei? ☕\n\n#regalomamma #mammadimaschi #regalidinatale #mammeitaliane #piccoliruggiti"
+ },
+ {
+  "id": "2026-11-24-storia-mamme",
+  "quando": "2026-11-24 20:30",
+  "tipo": "storia",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-11-sett2/s7-mamme.jpg"
+  ],
+  "testo": ""
+ },
+ {
+  "id": "2026-11-25-reel-primo-natale",
+  "quando": "2026-11-25 18:30",
+  "tipo": "reel",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-11-sett2/reel1-primo-natale.mp4"
+  ],
+  "testo": "Il suo primo Natale arriva una volta sola 🎄 Body \"Il mio primo Natale 2026\" a -25% fino al 30/11. Ordina entro il 10/12.\n\nPer le foto sotto l'albero e il pranzo con i nonni.\n👶 Body a manica lunga e corta, magliette e felpe\n🇬🇧 Anche in inglese: My First Christmas 2026\n✏️ Puoi aggiungere il nome del bimbo\n\nLink in bio 🦁\n\n#primonatale #ilmioprimonatale #bodyneonato #natale2026 #piccoliruggiti"
+ },
+ {
+  "id": "2026-11-26-post-guida-regali",
+  "quando": "2026-11-26 12:45",
+  "tipo": "post",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-11-sett2/p7-1-guida.jpg",
+   "2026-11-sett2/p7-2-neonato.jpg",
+   "2026-11-sett2/p7-3-fratellone.jpg",
+   "2026-11-sett2/p7-4-sorellona.jpg",
+   "2026-11-sett2/p7-5-compleanno.jpg",
+   "2026-11-sett2/p6-2-mamma-di-maschi.jpg",
+   "2026-11-sett2/p7-6-ordina.jpg"
+  ],
+  "testo": "Regali di Natale per tutta la famiglia 🎁 Neonato, fratellone, sorellona, compleanno e mamma, tutti a -25% fino al 30/11.\n\nScorri il carosello 👉\n🎄 Per il primo Natale: \"Il mio primo Natale 2026\"\n⭐ Per il fratellone: \"Promosso a Fratello Maggiore 2027\"\n🎀 Per la sorellona: \"Promossa a Sorella Maggiore 2027\"\n🦖 Per il compleanno: \"Roar! Ho 1 anno\" (da 1 a 6 anni)\n☕ Per la mamma: \"Mamma di maschi\"\n\n📦 Ordina entro il 10 dicembre per riceverli prima di Natale\n👉 Link in bio\n\nSalva il post per quando scrivi la lista dei regali 📌\n\n#regalidinatale #ideeregalo #regalibambini #natale2026 #piccoliruggiti"
+ },
+ {
+  "id": "2026-11-26-storia-guida",
+  "quando": "2026-11-26 20:30",
+  "tipo": "storia",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-11-sett2/s8-guida.jpg"
+  ],
+  "testo": ""
+ },
+ {
+  "id": "2026-11-27-storia-black-friday",
+  "quando": "2026-11-27 09:00",
+  "tipo": "storia",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-11-sett2/s9-black-friday.jpg"
+  ],
+  "testo": ""
+ },
+ {
+  "id": "2026-11-27-post-black-friday",
+  "quando": "2026-11-27 18:30",
+  "tipo": "post",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-11-sett2/p8-1-black-friday.jpg",
+   "2026-11-sett2/p8-2-foto.jpg",
+   "2026-11-sett2/p8-3-foto.jpg",
+   "2026-11-sett2/p8-4-foto.jpg",
+   "2026-11-sett2/colori-maglietta-bambini.jpg"
+  ],
+  "testo": "Black Friday: -25% su tutto fino al 30 novembre 🖤 Body, magliette e felpe per bimbi e regali per tutta la famiglia.\n\nCome usare lo sconto:\n1️⃣ Apri il negozio dal link in bio\n2️⃣ Tocca \"Attiva lo sconto\" nel banner in alto\n3️⃣ Scegli prodotto, colore e taglia\n\n🎨 Maglietta bambini disponibile in bianco, bianco naturale, grigio, rosa, menta, lavanda, blu chiaro, nero, blu navy, antracite, blu jeans e borgogna\n📦 Ordina entro il 10 dicembre per riceverlo a Natale\n\n#blackfriday #blackfriday2026 #regalidinatale #abbigliamentobambini #piccoliruggiti"
+ },
+ {
+  "id": "2026-11-28-reel-leoncino",
+  "quando": "2026-11-28 18:30",
+  "tipo": "reel",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-11-sett2/reel2-leoncino.mp4"
+  ],
+  "testo": "Ciao, sono il leoncino di Piccoli Ruggiti! 🦁 Ruggisco forte per dirti che c'è il Black Friday: -25% su tutto fino al 30/11.\n\nBody, magliette e felpe per piccoli leoni e regali per tutta la famiglia.\n📦 Ordina entro il 10 dicembre per riceverli a Natale\n👉 Link in bio\n\nSeguici per conoscere tutta la Famiglia Leone 🧡\n\n#piccoliruggiti #blackfriday #regalidinatale #bodyneonato #abbigliamentobambini"
+ },
+ {
+  "id": "2026-11-28-storia-sotto-albero",
+  "quando": "2026-11-28 20:30",
+  "tipo": "storia",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-11-sett2/s10-natale.jpg"
+  ],
+  "testo": ""
+ },
+ {
+  "id": "2026-11-29-post-nome",
+  "quando": "2026-11-29 11:30",
+  "tipo": "post",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-11-sett2/p9-1-nome.jpg",
+   "2026-11-sett2/p9-2-foto.jpg"
+  ],
+  "testo": "Con il suo nome diventa un regalo unico ✏️ Aggiungi il nome del bimbo su body e magliette, ancora a -25% fino a domani 30/11.\n\nCome si fa:\n1️⃣ Apri il prodotto nel negozio\n2️⃣ Tocca \"Personalizzare\"\n3️⃣ Scrivi il nome e scegli il colore del testo\n\n🎄 Perfetto con \"Il mio primo Natale 2026\"\n📦 Ordina entro il 10 dicembre per riceverlo a Natale\n👉 Link in bio\n\n#regalopersonalizzato #bodypersonalizzato #primonatale #regalonascita #piccoliruggiti"
+ },
+ {
+  "id": "2026-11-29-storia-ultimi-giorni",
+  "quando": "2026-11-29 20:30",
+  "tipo": "storia",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-11-sett2/s11-ultimi-giorni.jpg"
+  ],
+  "testo": ""
+ },
+ {
+  "id": "2026-11-30-post-annuncio-natale",
+  "quando": "2026-11-30 12:45",
+  "tipo": "post",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-sett1/p1-1-copertina.jpg",
+   "2026-12-sett1/p1-2-nonni.jpg",
+   "2026-12-sett1/p1-3-zii.jpg",
+   "2026-12-sett1/p1-4-papa.jpg"
+  ],
+  "testo": "Come dire ai nonni che arriva un bebè? Con un body sotto l'albero 🎁\n\nNuovi body \"Nonni, siete pronti?\", \"Zii, siete pronti?\", \"Papà, sei pronto?\" e \"Il regalo più bello arriva nel 2027\".\n\n⏰ Oggi ultimo giorno di -25% su tutto\n📦 Ordina entro il 10 dicembre per riceverlo a Natale\n👉 Link in bio\n\n#annunciogravidanza #bodyneonato #regalonatale #futurinonni #piccoliruggiti"
+ },
+ {
+  "id": "2026-11-30-storia-ultimo-giorno",
+  "quando": "2026-11-30 20:30",
+  "tipo": "storia",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-sett1/s1-ultimo-giorno.jpg"
+  ],
+  "testo": ""
+ },
+ {
+  "id": "2026-12-02-post-loading",
+  "quando": "2026-12-02 18:30",
+  "tipo": "post",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-sett1/p2-1-loading.jpg"
+  ],
+  "testo": "Zia loading... 80% 🦁 Il modo più simpatico per annunciare (o festeggiare) un nipotino in arrivo!\n\nMagliette e felpe \"Zia, Zio, Nonna, Nonno loading 2027\" in arrivo nel negozio.\n📦 Ordina entro il 10 dicembre per riceverlo a Natale\n👉 Link in bio\n\n#zialoading #regalozia #annunciogravidanza #nonnialoading #piccoliruggiti"
+ },
+ {
+  "id": "2026-12-03-reel-annunci",
+  "quando": "2026-12-03 18:30",
+  "tipo": "reel",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-dic/r1-annunci.mp4"
+  ],
+  "testo": "Come dirlo ai nonni? Con un body sotto l'albero 🎁 Annuncia l'arrivo del bebè a Natale: nonni, zii e papà.\n\n📦 Ordina entro il 10 dicembre per riceverlo a Natale\n👉 Link in bio\n\n#annunciogravidanza #futurinonni #bodyneonato #regalonatale #piccoliruggiti"
+ },
+ {
+  "id": "2026-12-03-storia-guida-regali",
+  "quando": "2026-12-03 20:30",
+  "tipo": "storia",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-11-sett2/s8-guida.jpg"
+  ],
+  "testo": ""
+ },
+ {
+  "id": "2026-12-04-reel-promossi",
+  "quando": "2026-12-04 12:30",
+  "tipo": "reel",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-dic/r2-promossi.mp4"
+  ],
+  "testo": "Promossi nel 2027! 🦁 Felpe e magliette per nonni, zii, mamma e papà: il modo più dolce per annunciare un bebè.\n\n📦 Ordina entro il 10 dicembre per riceverlo a Natale\n👉 Link in bio\n\n#promossinonni #annunciogravidanza #regalononni #regalozia #piccoliruggiti"
+ },
+ {
+  "id": "2026-12-04-post-promossi",
+  "quando": "2026-12-04 18:45",
+  "tipo": "post",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-dic/c1-1.jpg",
+   "2026-12-dic/c1-2.jpg",
+   "2026-12-dic/c1-3.jpg",
+   "2026-12-dic/c1-4.jpg",
+   "2026-12-dic/c1-5.jpg",
+   "2026-12-dic/c1-6.jpg",
+   "2026-12-dic/c1-7.jpg"
+  ],
+  "testo": "Annuncia l'arrivo a tutta la famiglia 💛 Promosso nonno, promossa nonna, zia, zio, papà e mamma: felpe e magliette 2027.\n\n🎨 Tanti colori, anche per capi scuri\n\n📦 Ordina entro il 10 dicembre per riceverlo a Natale\n👉 Link in bio\n\n#annunciogravidanza #promossinonni #regalonatale #felpapersonalizzata #piccoliruggiti"
+ },
+ {
+  "id": "2026-12-04-storia",
+  "quando": "2026-12-04 20:30",
+  "tipo": "storia",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-dic/s-04.jpg"
+  ],
+  "testo": ""
+ },
+ {
+  "id": "2026-12-05-storia-sotto-albero",
+  "quando": "2026-12-05 20:30",
+  "tipo": "storia",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-11-sett2/s10-natale.jpg"
+  ],
+  "testo": ""
+ },
+ {
+  "id": "2026-12-06-post-loading",
+  "quando": "2026-12-06 12:45",
+  "tipo": "post",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-dic/c2-1.jpg",
+   "2026-12-dic/c2-2.jpg",
+   "2026-12-dic/c2-3.jpg",
+   "2026-12-dic/c2-4.jpg"
+  ],
+  "testo": "Zia, zio, nonna in arrivo nel 2027? 🍼 Magliette, felpe e tazze \"loading\" da abbinare al body del nipotino.\n\n📦 Ordina entro il 10 dicembre per riceverlo a Natale\n👉 Link in bio\n\n#zialoading #regalozia #regalononna #annunciogravidanza #piccoliruggiti"
+ },
+ {
+  "id": "2026-12-06-storia",
+  "quando": "2026-12-06 20:30",
+  "tipo": "storia",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-dic/s-06.jpg"
+  ],
+  "testo": ""
+ },
+ {
+  "id": "2026-12-06-reel-loading",
+  "quando": "2026-12-06 20:45",
+  "tipo": "reel",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-dic/r4-loading.mp4"
+  ],
+  "testo": "Zia loading... 80% 🦁 Magliette e felpe per zii e nonni in arrivo nel 2027.\n\n📦 Ordina entro il 10 dicembre per riceverlo a Natale\n👉 Link in bio\n\n#zialoading #regalozia #annunciogravidanza #nonnaloading #piccoliruggiti"
+ },
+ {
+  "id": "2026-12-07-reel-famiglia",
+  "quando": "2026-12-07 12:30",
+  "tipo": "reel",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-dic/r5-famiglia.mp4"
+  ],
+  "testo": "La famiglia Leone 🦁 Papà Leone, Mamma Leonessa, il piccolo Leoncino e la piccola Leoncina: coordinati per la foto di Natale.\n\n📦 Ordina entro il 10 dicembre per riceverlo a Natale\n👉 Link in bio\n\n#magliettecoordinate #famiglialeone #papaefiglio #regalonatale #piccoliruggiti"
+ },
+ {
+  "id": "2026-12-07-storia",
+  "quando": "2026-12-07 20:30",
+  "tipo": "storia",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-dic/s-07.jpg"
+  ],
+  "testo": ""
+ },
+ {
+  "id": "2026-12-08-post-primo-natale",
+  "quando": "2026-12-08 12:45",
+  "tipo": "post",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-dic/c3-1.jpg",
+   "2026-12-dic/c3-2.jpg",
+   "2026-12-dic/c3-3.jpg",
+   "2026-12-dic/c3-4.jpg"
+  ],
+  "testo": "Il suo primo Natale 🎄 Body \"Il mio primo Natale 2026\": aggiungi il nome con Personalizzare, un ricordo per sempre.\n\n📦 Ordina entro il 10 dicembre per riceverlo a Natale\n👉 Link in bio\n\n#primonatale #bodyneonato #bodypersonalizzato #regalonascita #piccoliruggiti"
+ },
+ {
+  "id": "2026-12-08-storia",
+  "quando": "2026-12-08 20:30",
+  "tipo": "storia",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-dic/s-08.jpg"
+  ],
+  "testo": ""
+ },
+ {
+  "id": "2026-12-09-reel-primo-natale",
+  "quando": "2026-12-09 12:30",
+  "tipo": "reel",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-dic/r7-primo-natale.mp4"
+  ],
+  "testo": "Ultimi 2 giorni ⏰ Il body \"Il mio primo Natale\" con il nome del tuo bimbo, per le foto più belle.\n\n📦 Ordina entro il 10 dicembre per riceverlo a Natale\n👉 Link in bio\n\n#primonatale #bodyneonato #bodypersonalizzato #regalonascita #piccoliruggiti"
+ },
+ {
+  "id": "2026-12-09-storia",
+  "quando": "2026-12-09 20:30",
+  "tipo": "storia",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-dic/s-09.jpg"
+  ],
+  "testo": ""
+ },
+ {
+  "id": "2026-12-10-post-ultimo-giorno",
+  "quando": "2026-12-10 12:45",
+  "tipo": "post",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-dic/c4-1.jpg",
+   "2026-12-dic/c4-2.jpg",
+   "2026-12-dic/c4-3.jpg",
+   "2026-12-dic/c4-4.jpg"
+  ],
+  "testo": "Oggi ultimo giorno ⏰ Ordina entro stasera per ricevere i regali a Natale: annunci per i nonni, mamma di maschi, papà taxi, famiglia Leone.\n\n👉 Link in bio\n\n#regalonatale #ultimogiorno #bodyneonato #regalomamma #piccoliruggiti"
+ },
+ {
+  "id": "2026-12-10-reel-ultimo-giorno",
+  "quando": "2026-12-10 18:30",
+  "tipo": "reel",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-dic/r8-ultimo-giorno.mp4"
+  ],
+  "testo": "Oggi ultimo giorno per riceverlo a Natale! 🎁 Regali per mamma, papà e futuri nonni.\n\n👉 Link in bio\n\n#regalonatale #ultimogiorno #regalomamma #regalopapa #piccoliruggiti"
+ },
+ {
+  "id": "2026-12-10-storia",
+  "quando": "2026-12-10 20:30",
+  "tipo": "storia",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-dic/s-10.jpg"
+  ],
+  "testo": ""
+ }
 ]
