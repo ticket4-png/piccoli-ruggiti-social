@@ -1,6 +1,7 @@
 {
  "mesi": {
-  "2026-11": 8
+  "2026-11": 8,
+  "2026-12": 16
  },
  "clip": {
   "leoncino-ruggito-1": {
@@ -9,6 +10,20 @@
    "modello": "veo-3.1-fast-generate-001",
    "secondi": 8,
    "alle": "2026-11-25T19:19+00:00"
+  },
+  "leoncino-regalo-2": {
+   "esito": "ok",
+   "file": "media/generati/leoncino-regalo-2.mp4",
+   "modello": "veo-3.1-fast-generate-001",
+   "secondi": 8,
+   "alle": "2026-12-02T08:50+00:00"
+  },
+  "leoncino-natale-3": {
+   "esito": "ok",
+   "file": "media/generati/leoncino-natale-3.mp4",
+   "modello": "veo-3.1-fast-generate-001",
+   "secondi": 8,
+   "alle": "2026-12-02T08:51+00:00"
   }
  }
 }
