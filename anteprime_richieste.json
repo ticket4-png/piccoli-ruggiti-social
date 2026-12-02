@@ -1,32 +1,85 @@
 {
- "max_per_motivo": 6,
+ "max_per_motivo": 4,
+ "nota": "2/12 g",
  "motivi": [
   {
    "slug": "annuncio-nonni",
    "parole": [
-    "nonni",
-    "pronti"
+    "nonni"
+   ],
+   "tipi": [
+    [
+     "Body Premium a maniche corte",
+     "bianco"
+    ],
+    [
+     "Maglietta ecologica premium per bambini",
+     "bianco"
+    ],
+    [
+     "Felpa Premium bambino",
+     "bianco"
+    ]
    ]
   },
   {
    "slug": "annuncio-zii",
    "parole": [
-    "zii",
-    "pronti"
+    "zii"
+   ],
+   "tipi": [
+    [
+     "Body Premium a maniche corte",
+     "bianco"
+    ],
+    [
+     "Maglietta ecologica premium per bambini",
+     "bianco"
+    ],
+    [
+     "Felpa Premium bambino",
+     "bianco"
+    ]
    ]
   },
   {
    "slug": "annuncio-papa",
    "parole": [
-    "pap",
     "pronto"
+   ],
+   "tipi": [
+    [
+     "Body Premium a maniche corte",
+     "bianco"
+    ],
+    [
+     "Maglietta ecologica premium per bambini",
+     "bianco"
+    ],
+    [
+     "Felpa Premium bambino",
+     "bianco"
+    ]
    ]
   },
   {
    "slug": "annuncio-natale",
    "parole": [
-    "regalo",
-    "2027"
+    "regalo"
+   ],
+   "tipi": [
+    [
+     "Body Premium a maniche corte",
+     "bianco"
+    ],
+    [
+     "Maglietta ecologica premium per bambini",
+     "bianco"
+    ],
+    [
+     "Felpa Premium bambino",
+     "bianco"
+    ]
    ]
   },
   {
@@ -34,6 +87,24 @@
    "parole": [
     "zia",
     "loading"
+   ],
+   "tipi": [
+    [
+     "Maglietta da donna",
+     "bianco"
+    ],
+    [
+     "Felpa unisex",
+     "nero"
+    ],
+    [
+     "Felpa unisex",
+     "bianco"
+    ],
+    [
+     "Tazza",
+     "bianco"
+    ]
    ]
   },
   {
@@ -41,6 +112,24 @@
    "parole": [
     "zio",
     "loading"
+   ],
+   "tipi": [
+    [
+     "T-shirt uomo",
+     "bianco"
+    ],
+    [
+     "Felpa unisex",
+     "nero"
+    ],
+    [
+     "Felpa unisex",
+     "bianco"
+    ],
+    [
+     "Tazza",
+     "bianco"
+    ]
    ]
   },
   {
@@ -48,6 +137,24 @@
    "parole": [
     "nonna",
     "loading"
+   ],
+   "tipi": [
+    [
+     "Maglietta da donna",
+     "bianco"
+    ],
+    [
+     "Felpa unisex",
+     "nero"
+    ],
+    [
+     "Felpa unisex",
+     "bianco"
+    ],
+    [
+     "Tazza",
+     "bianco"
+    ]
    ]
   },
   {
@@ -55,26 +162,89 @@
    "parole": [
     "pap",
     "leone"
+   ],
+   "tipi": [
+    [
+     "T-shirt uomo",
+     "bianco"
+    ],
+    [
+     "Felpa unisex",
+     "nero"
+    ],
+    [
+     "Felpa unisex",
+     "bianco"
+    ],
+    [
+     "Tazza",
+     "bianco"
+    ]
    ]
   },
   {
    "slug": "mamma-leonessa",
    "parole": [
     "leonessa"
+   ],
+   "tipi": [
+    [
+     "Maglietta da donna",
+     "bianco"
+    ],
+    [
+     "Felpa unisex",
+     "nero"
+    ],
+    [
+     "Felpa unisex",
+     "bianco"
+    ],
+    [
+     "Tazza",
+     "bianco"
+    ]
    ]
   },
   {
    "slug": "leoncino",
    "parole": [
     "leoncino"
+   ],
+   "tipi": [
+    [
+     "Body Premium a maniche corte",
+     "bianco"
+    ],
+    [
+     "Maglietta ecologica premium per bambini",
+     "bianco"
+    ],
+    [
+     "Felpa Premium bambino",
+     "bianco"
+    ]
    ]
   },
   {
    "slug": "leoncina",
    "parole": [
     "leoncina"
+   ],
+   "tipi": [
+    [
+     "Body Premium a maniche corte",
+     "bianco"
+    ],
+    [
+     "Maglietta ecologica premium per bambini",
+     "bianco"
+    ],
+    [
+     "Felpa Premium bambino",
+     "bianco"
+    ]
    ]
   }
- ],
- "nota": "avvio 2/12 f"
+ ]
 }
