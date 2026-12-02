@@ -1,11 +1,15 @@
 name: Scarica anteprime prodotti
+
 on:
   workflow_dispatch:
   push:
-    paths: [anteprime_richieste.json, scarica_anteprime.py]
+    paths:
+      - anteprime_richieste.json
+      - scarica_anteprime.py
+
 permissions:
   contents: write
-concurrency: { group: anteprime, cancel-in-progress: false }
+
 jobs:
   scarica:
     runs-on: ubuntu-latest
@@ -13,12 +17,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - run: python scarica_anteprime.py
+        with:
+          python-version: "3.12"
+      - name: Scarica
+        run: python scarica_anteprime.py
       - name: Salva
         run: |
           git config user.name "piccoli-ruggiti-bot"
           git config user.email "bot@users.noreply.github.com"
           git add media/anteprime
-          git commit -m "anteprime prodotti $(date +%d/%m)" || exit 0
+          git commit -m "anteprime prodotti" || exit 0
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
