@@ -5,5 +5,19 @@
   "prompt": "Animate this cute flat 2D cartoon lion cub mascot. Keep exactly the same character design, flat colors and cream background, no 3D, no realism. The cub blinks, wiggles its ears, takes a breath and does a tiny adorable roar with its mane puffing out; a few small golden sparkles pop around it. Gentle slow camera push-in. No text, no letters, no people. Audio: a very small cute cub roar followed by a soft playful ukulele jingle.",
   "secondi": 8,
   "audio": true
+ },
+ {
+  "id": "leoncino-regalo-2",
+  "immagine": "media/veo/leoncino-regalo-start.png",
+  "prompt": "Animate this cute flat 2D cartoon lion cub peeking out of an open gift box. Keep exactly the same flat 2D cartoon lion cub character design, flat colors, thick dark outlines and cream background; no 3D, no realism, no text, no letters, no people. The cub pops up happily from the box, waves one paw, giggles and wiggles its ears while colorful confetti and tiny golden stars burst around it; the gift lid bounces. Gentle slow push-in. Audio: soft playful jingle bells and a tiny happy giggle.",
+  "secondi": 8,
+  "audio": true
+ },
+ {
+  "id": "leoncino-natale-3",
+  "immagine": "media/veo/leoncino-start.png",
+  "prompt": "Animate this cute flat 2D cartoon lion cub mascot. Keep exactly the same flat 2D cartoon lion cub character design, flat colors, thick dark outlines and cream background; no 3D, no realism, no text, no letters, no people. Soft snowflakes start falling; a small red Santa hat with a white pompom gently drops onto the cub's head, the cub looks up surprised, smiles and gives a tiny cute roar. Gentle slow push-in. Audio: soft music-box Christmas melody (original, not a known song) and a tiny cute roar.",
+  "secondi": 8,
+  "audio": true
  }
 ]
