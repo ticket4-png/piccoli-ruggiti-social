@@ -9,7 +9,7 @@ on:
         default: true
   push:
     branches: [main]
-    paths: [video_richieste.json]
+    paths: [video_richieste.json, anteprime_richieste.json]
 
 permissions:
   contents: write
@@ -39,12 +39,16 @@ jobs:
           else
             python genera_video.py
           fi
+      - name: Anteprime prodotti
+        if: always()
+        continue-on-error: true
+        run: python scarica_anteprime.py
       - name: Salva
         if: always()
         run: |
           git config user.name "piccoli-ruggiti-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add video_stato.json media/generati 2>/dev/null || true
+          git add video_stato.json media/generati media/anteprime 2>/dev/null || true
           if git diff --cached --quiet; then echo "Niente da salvare"; exit 0; fi
           git commit -m "video generati $(date -u +%d/%m)"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
