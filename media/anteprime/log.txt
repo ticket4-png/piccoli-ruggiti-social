@@ -39,14 +39,3 @@ Roar! Ho 3 Anni – Maglietta Compleanno Dinosauro
 Roar! Ho 4 Anni – Maglietta Compleanno Dinosauro
 Roar! Ho 5 Anni – Maglietta Compleanno Dinosauro
 Roar! Ho 6 Anni – Maglietta Compleanno Dinosauro
-annuncio-nonni: candidati 121, scelti 3
-annuncio-zii: candidati 121, scelti 3
-annuncio-papa: candidati 198, scelti 3
-annuncio-natale: candidati 121, scelti 3
-zia-loading: candidati 0, scelti 0
-zio-loading: candidati 0, scelti 0
-nonna-loading: candidati 0, scelti 0
-papa-leone: candidati 77, scelti 4
-mamma-leonessa: candidati 51, scelti 4
-leoncino: candidati 121, scelti 3
-leoncina: candidati 121, scelti 3
