@@ -43,3 +43,25 @@ for r in req["motivi"]:
     log.write(f"{r['slug']}: candidati {len(cand)}, scelti {len(scelti)}\n")
 json.dump(idx,open("media/anteprime/indice.json","w"),ensure_ascii=False,indent=1)
 log.close()
+
+# ---- AUDIT colori: per ogni idea (versione light o dark di un motivo) elenca i colori in vendita ----
+import re, collections
+CHIARI={"bianco","bianco naturale","grigio melange","grigio chiaro","rosa","rosa antico","azzurro","azzurro chiaro","blu chiaro","sabbia","verde menta","menta","lavanda","giallo","giallo sole","pesca","crema","naturale","beige","verde asparago","grigio","malva","azalea","grigio erica","bianco/giallo","rosa/pois","rosa chiaro","lilla"}
+SCURI={"nero","blu navy","navy","antracite","denim scuro","blu jeans","borgogna","mattone","indaco","bordeaux","grigio scuro","verde bosco","marrone","navy/cuori","blu scuro","zaffiro","viola","nero/grigio"}
+ide=collections.defaultdict(lambda:{"titolo":"","colori":collections.Counter(),"prodotti":collections.Counter()})
+for i in items:
+    t=tit(i); link=i.findtext("link") or i.findtext(G+"link") or ""
+    m=re.search(r"-A([0-9a-f]{10,})",link); key=m.group(1) if m else "?"
+    col=(i.findtext(G+"color") or "").strip().lower()
+    if not col:
+        parti=t.rsplit("  ",1); col=parti[-1].strip().lower() if len(parti)>1 else t.split()[-1].lower()
+    d=ide[key]; d["titolo"]=t.split(" - ")[0]; d["colori"][col]+=1
+    d["prodotti"][(t.split(" - ",1)[1] if " - " in t else t).rsplit(col,1)[0].strip().lower()[:50]]+=1
+out=[]
+for k,d in ide.items():
+    c=d["colori"]; nc=sum(v for x,v in c.items() if x in CHIARI); ns=sum(v for x,v in c.items() if x in SCURI)
+    tipo="light" if nc>=ns else "dark"
+    sbagliati=[x for x in c if (tipo=="dark" and x in CHIARI)]
+    out.append({"idea":k,"titolo":d["titolo"],"tipo_stimato":tipo,"chiari":nc,"scuri":ns,"colori":dict(c),"chiari_su_dark":sbagliati,"link_esempio":""})
+out.sort(key=lambda x:x["titolo"])
+json.dump(out,open("media/anteprime/audit_colori.json","w"),ensure_ascii=False,indent=1)
