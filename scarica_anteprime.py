@@ -73,3 +73,28 @@ for i in items:
     if t.startswith(("Annuncio Gravidanza Nonni","Papà Leone","Zia Loading","Mangio")):
         camp.append({"t":t,"img":i.findtext(G+"image_link"),"link":i.findtext("link") or i.findtext(G+"link"),"id":i.findtext(G+"id"),"group":i.findtext(G+"item_group_id")})
 json.dump(camp,open("media/anteprime/campione.json","w"),ensure_ascii=False,indent=1)
+
+# ---- AUDIT 2: per prodotto (sellable) colore predefinito vs colori offerti ----
+import urllib.parse
+CH2={"bianco","bianco naturale","grigio melange","grigio chiaro melange","rosa","rosa antico","rosa chiaro","azzurro","blu chiaro","celeste","sabbia","beige","beige sabbia","menta","verde menta","lavanda","giallo","giallo sole","giallo pastello","crema","natura","off white","bianco opaco","bianco lucido","verde asparago","malva","azalea","bianco/giallo limone","rosa/pois bianchi","turchese pastello","verde foschia","argento chiaro","carolina blue","grigio-azzurro","naturale/rosso","naturale/verde","pesca"}
+sell=collections.defaultdict(lambda:{"titolo":"","prodotto":"","default":None,"colori":[]})
+for i in items:
+    t=tit(i); link=i.findtext("link") or i.findtext(G+"link") or ""
+    q=urllib.parse.parse_qs(urllib.parse.urlparse(link).query)
+    s=(q.get("sellable") or ["?"])[0]; app=(q.get("appearance") or ["?"])[0]
+    img=i.findtext(G+"image_link") or ""; m=re.search(r"DPT\d+A(\d+)",img); dapp=m.group(1) if m else None
+    tt=t.split(" - ",1); prod_col=tt[1] if len(tt)>1 else t
+    col=None
+    for c in sorted(CH2|{"nero","blu navy","navy","antracite","denim scuro","blu jeans","borgogna","mattone","indaco","grigio grafite","grafite melange","antracite melange","blu scuro","navy/cuori multicolore","rosso borgogna","verde militare","abete","cioccolato","moka","blu royal","blu oceano","rosso","verde","viola","kaki","terracotta","arancione","arancio scuro","verde kelly","verde smeraldo","blu pavone","azzurrognolo scuro","zaffiro azzurro antico screziato","verde salvia","grigio melange","trasparente lucido"},key=len,reverse=True):
+        if prod_col.lower().endswith(" "+c): col=c; break
+    d=sell[s]; d["titolo"]=tt[0]; d["prodotto"]=prod_col[:len(prod_col)-len(col or "")].strip() if col else prod_col
+    d["colori"].append(col or prod_col)
+    if app==dapp: d["default"]=col
+probl=[]
+for s,d in sell.items():
+    dl=d["default"] in CH2 if d["default"] else None
+    cs=set(d["colori"]); chiari={c for c in cs if c in CH2}; scuri=cs-chiari
+    if dl is True and scuri: probl.append({"titolo":d["titolo"],"prodotto":d["prodotto"],"default":d["default"],"da_togliere":sorted(scuri),"sellable":s})
+    if dl is False and chiari: probl.append({"titolo":d["titolo"],"prodotto":d["prodotto"],"default":d["default"],"da_togliere":sorted(chiari),"sellable":s})
+probl.sort(key=lambda x:(x["titolo"],x["prodotto"]))
+json.dump({"prodotti_totali":len(sell),"problemi":probl},open("media/anteprime/audit_sellable.json","w"),ensure_ascii=False,indent=1)
