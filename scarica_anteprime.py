@@ -65,3 +65,11 @@ for k,d in ide.items():
     out.append({"idea":k,"titolo":d["titolo"],"tipo_stimato":tipo,"chiari":nc,"scuri":ns,"colori":dict(c),"chiari_su_dark":sbagliati,"link_esempio":""})
 out.sort(key=lambda x:x["titolo"])
 json.dump(out,open("media/anteprime/audit_colori.json","w"),ensure_ascii=False,indent=1)
+
+# ---- campione grezzo per capire gli ID design ----
+camp=[]
+for i in items:
+    t=tit(i)
+    if t.startswith(("Annuncio Gravidanza Nonni","Papà Leone","Zia Loading","Mangio")):
+        camp.append({"t":t,"img":i.findtext(G+"image_link"),"link":i.findtext("link") or i.findtext(G+"link"),"id":i.findtext(G+"id"),"group":i.findtext(G+"item_group_id")})
+json.dump(camp,open("media/anteprime/campione.json","w"),ensure_ascii=False,indent=1)
