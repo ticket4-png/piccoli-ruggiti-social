@@ -1,0 +1,3567 @@
+{
+ "prodotti_totali": 295,
+ "problemi": [
+  {
+   "titolo": "Annuncio Gravidanza Natale 2027 – Body Neonato",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "rosa antico",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rpnupcz8w63i-235"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Natale 2027 – Body Neonato",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero"
+   ],
+   "sellable": "rpnup9rlca0w-235"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Natale 2027 – Body Neonato",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rpnupcz8w63i-560"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Natale 2027 – Body Neonato",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rpnup9rlca0w-560"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Natale 2027 – Body Neonato",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "rpnupcz8w63i-816"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Natale 2027 – Body Neonato",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "rpnup9rlca0w-816"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Natale 2027 – Body Neonato",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "rpnupcz8w63i-1434"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Natale 2027 – Body Neonato",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rpnup9rlca0w-1434"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Natale 2027 – Body Neonato",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rpnupcz8w63i-814"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Natale 2027 – Body Neonato",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rpnup9rlca0w-814"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Natale 2027 – Body Neonato",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rpnup9rlca0w-1459"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Nonni 2027 – Body Neonato",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "rosa antico",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rphve0pi6xwv-235"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Nonni 2027 – Body Neonato",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero"
+   ],
+   "sellable": "rphvee87hdyp-235"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Nonni 2027 – Body Neonato",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rphve0pi6xwv-560"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Nonni 2027 – Body Neonato",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rphvee87hdyp-560"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Nonni 2027 – Body Neonato",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "rphve0pi6xwv-816"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Nonni 2027 – Body Neonato",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "rphvee87hdyp-816"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Nonni 2027 – Body Neonato",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "rphve0pi6xwv-1434"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Nonni 2027 – Body Neonato",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rphvee87hdyp-1434"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Nonni 2027 – Body Neonato",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rphve0pi6xwv-814"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Nonni 2027 – Body Neonato",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rphvee87hdyp-814"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Nonni 2027 – Body Neonato",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rphvee87hdyp-1459"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Papà 2027 – Body Neonato",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "rosa antico",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rphzjuj0k3r8-235"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Papà 2027 – Body Neonato",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero"
+   ],
+   "sellable": "rphzjs2iiyby-235"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Papà 2027 – Body Neonato",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rphzjuj0k3r8-560"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Papà 2027 – Body Neonato",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rphzjs2iiyby-560"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Papà 2027 – Body Neonato",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "rphzjuj0k3r8-816"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Papà 2027 – Body Neonato",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "rphzjs2iiyby-816"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Papà 2027 – Body Neonato",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "rphzjuj0k3r8-1434"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Papà 2027 – Body Neonato",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rphzjs2iiyby-1434"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Papà 2027 – Body Neonato",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rphzjuj0k3r8-814"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Papà 2027 – Body Neonato",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rphzjs2iiyby-814"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Papà 2027 – Body Neonato",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rphzjs2iiyby-1459"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Zii 2027 – Body Neonato",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "rosa antico",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rphx15bzxuej-235"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Zii 2027 – Body Neonato",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero"
+   ],
+   "sellable": "rphx133n833u-235"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Zii 2027 – Body Neonato",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rphx15bzxuej-560"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Zii 2027 – Body Neonato",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rphx133n833u-560"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Zii 2027 – Body Neonato",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "rphx15bzxuej-816"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Zii 2027 – Body Neonato",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "rphx133n833u-816"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Zii 2027 – Body Neonato",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "rphx15bzxuej-1434"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Zii 2027 – Body Neonato",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rphx133n833u-1434"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Zii 2027 – Body Neonato",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rphx15bzxuej-814"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Zii 2027 – Body Neonato",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rphx133n833u-814"
+  },
+  {
+   "titolo": "Annuncio Gravidanza Zii 2027 – Body Neonato",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rphx133n833u-1459"
+  },
+  {
+   "titolo": "Funziono a Caffè & Caos – Maglietta Divertente",
+   "prodotto": "Felpa unisex",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "grigio chiaro melange",
+    "lavanda",
+    "rosa",
+    "sabbia",
+    "verde asparago"
+   ],
+   "sellable": "rou4n9x9lyhw-5"
+  },
+  {
+   "titolo": "Funziono a Caffè & Caos – Maglietta Divertente",
+   "prodotto": "Felpa unisex",
+   "default": "bianco",
+   "da_togliere": [
+    "blu royal",
+    "indaco",
+    "moka",
+    "navy",
+    "nero",
+    "rosso",
+    "verde",
+    "verde militare"
+   ],
+   "sellable": "rou4nd38reuf-5"
+  },
+  {
+   "titolo": "Funziono a Caffè & Caos – Maglietta Divertente",
+   "prodotto": "Maglietta unisex ecologica CRAFTER di Stanley/Stella",
+   "default": "nero",
+   "da_togliere": [
+    "beige",
+    "bianco",
+    "crema",
+    "turchese pastello",
+    "verde foschia"
+   ],
+   "sellable": "rou4n9x9lyhw-635"
+  },
+  {
+   "titolo": "Funziono a Caffè & Caos – Maglietta Divertente",
+   "prodotto": "Maglietta unisex ecologica CRAFTER di Stanley/Stella",
+   "default": "bianco",
+   "da_togliere": [
+    "antracite",
+    "arancio scuro",
+    "azzurrognolo scuro",
+    "blu oceano",
+    "blu pavone",
+    "kaki",
+    "navy",
+    "nero",
+    "rosso",
+    "rosso borgogna",
+    "terracotta"
+   ],
+   "sellable": "rou4nd38reuf-635"
+  },
+  {
+   "titolo": "Funziono a Caffè & Caos – Maglietta Divertente",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rou4nd38reuf-1459"
+  },
+  {
+   "titolo": "Il Mio Primo Natale 2026 – Body Primo Natale",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "rosa antico",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "roh9dmtv9x48-235"
+  },
+  {
+   "titolo": "Il Mio Primo Natale 2026 – Body Primo Natale",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero"
+   ],
+   "sellable": "roh9dfcwjtee-235"
+  },
+  {
+   "titolo": "Il Mio Primo Natale 2026 – Body Primo Natale",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "roh9dmtv9x48-560"
+  },
+  {
+   "titolo": "Il Mio Primo Natale 2026 – Body Primo Natale",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "roh9dfcwjtee-560"
+  },
+  {
+   "titolo": "Il Mio Primo Natale 2026 – Body Primo Natale",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "roh9dmtv9x48-816"
+  },
+  {
+   "titolo": "Il Mio Primo Natale 2026 – Body Primo Natale",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "roh9dfcwjtee-816"
+  },
+  {
+   "titolo": "Il Mio Primo Natale 2026 – Body Primo Natale",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "roh9dmtv9x48-814"
+  },
+  {
+   "titolo": "Il Mio Primo Natale 2026 – Body Primo Natale",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "roh9dfcwjtee-814"
+  },
+  {
+   "titolo": "Il Mio Primo Natale 2026 – Body Primo Natale",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "roh9dfcwjtee-1459"
+  },
+  {
+   "titolo": "Il Mio Primo San Valentino 2027 – Body Neonato",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "rosa antico",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rpnv6syydug9-235"
+  },
+  {
+   "titolo": "Il Mio Primo San Valentino 2027 – Body Neonato",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero"
+   ],
+   "sellable": "rpnv6sfd36vm-235"
+  },
+  {
+   "titolo": "Il Mio Primo San Valentino 2027 – Body Neonato",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rpnv6syydug9-560"
+  },
+  {
+   "titolo": "Il Mio Primo San Valentino 2027 – Body Neonato",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rpnv6sfd36vm-560"
+  },
+  {
+   "titolo": "Il Mio Primo San Valentino 2027 – Body Neonato",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "rpnv6syydug9-816"
+  },
+  {
+   "titolo": "Il Mio Primo San Valentino 2027 – Body Neonato",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "rpnv6sfd36vm-816"
+  },
+  {
+   "titolo": "Il Mio Primo San Valentino 2027 – Body Neonato",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "rpnv6syydug9-1434"
+  },
+  {
+   "titolo": "Il Mio Primo San Valentino 2027 – Body Neonato",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rpnv6sfd36vm-1434"
+  },
+  {
+   "titolo": "Il Mio Primo San Valentino 2027 – Body Neonato",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rpnv6syydug9-814"
+  },
+  {
+   "titolo": "Il Mio Primo San Valentino 2027 – Body Neonato",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rpnv6sfd36vm-814"
+  },
+  {
+   "titolo": "Il Mio Primo San Valentino 2027 – Body Neonato",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rpnv6sfd36vm-1459"
+  },
+  {
+   "titolo": "Il Piccolo Leoncino – Body Coordinato Famiglia",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "rosa antico",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rpchukqkagkn-235"
+  },
+  {
+   "titolo": "Il Piccolo Leoncino – Body Coordinato Famiglia",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero"
+   ],
+   "sellable": "rpchun7dq1lm-235"
+  },
+  {
+   "titolo": "Il Piccolo Leoncino – Body Coordinato Famiglia",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rpchukqkagkn-560"
+  },
+  {
+   "titolo": "Il Piccolo Leoncino – Body Coordinato Famiglia",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rpchun7dq1lm-560"
+  },
+  {
+   "titolo": "Il Piccolo Leoncino – Body Coordinato Famiglia",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "rpchukqkagkn-816"
+  },
+  {
+   "titolo": "Il Piccolo Leoncino – Body Coordinato Famiglia",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "rpchun7dq1lm-816"
+  },
+  {
+   "titolo": "Il Piccolo Leoncino – Body Coordinato Famiglia",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "rpchukqkagkn-1434"
+  },
+  {
+   "titolo": "Il Piccolo Leoncino – Body Coordinato Famiglia",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rpchun7dq1lm-1434"
+  },
+  {
+   "titolo": "Il Piccolo Leoncino – Body Coordinato Famiglia",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rpchukqkagkn-814"
+  },
+  {
+   "titolo": "Il Piccolo Leoncino – Body Coordinato Famiglia",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rpchun7dq1lm-814"
+  },
+  {
+   "titolo": "Il Piccolo Leoncino – Body Coordinato Famiglia",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rpchun7dq1lm-1459"
+  },
+  {
+   "titolo": "La Mia Prima Festa del Papà 2027 – Body Neonato",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "rosa antico",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rpnvsq8mlci5-235"
+  },
+  {
+   "titolo": "La Mia Prima Festa del Papà 2027 – Body Neonato",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero"
+   ],
+   "sellable": "rpnvsv3hiwhu-235"
+  },
+  {
+   "titolo": "La Mia Prima Festa del Papà 2027 – Body Neonato",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rpnvsq8mlci5-560"
+  },
+  {
+   "titolo": "La Mia Prima Festa del Papà 2027 – Body Neonato",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rpnvsv3hiwhu-560"
+  },
+  {
+   "titolo": "La Mia Prima Festa del Papà 2027 – Body Neonato",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "rpnvsq8mlci5-816"
+  },
+  {
+   "titolo": "La Mia Prima Festa del Papà 2027 – Body Neonato",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "rpnvsv3hiwhu-816"
+  },
+  {
+   "titolo": "La Mia Prima Festa del Papà 2027 – Body Neonato",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "rpnvsq8mlci5-1434"
+  },
+  {
+   "titolo": "La Mia Prima Festa del Papà 2027 – Body Neonato",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rpnvsv3hiwhu-1434"
+  },
+  {
+   "titolo": "La Mia Prima Festa del Papà 2027 – Body Neonato",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rpnvsq8mlci5-814"
+  },
+  {
+   "titolo": "La Mia Prima Festa del Papà 2027 – Body Neonato",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rpnvsv3hiwhu-814"
+  },
+  {
+   "titolo": "La Mia Prima Festa del Papà 2027 – Body Neonato",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rpnvsv3hiwhu-1459"
+  },
+  {
+   "titolo": "La Mia Prima Pasqua 2027 – Body Neonato",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "rosa antico",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rpnw5a0i1caq-235"
+  },
+  {
+   "titolo": "La Mia Prima Pasqua 2027 – Body Neonato",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rpnw5a0i1caq-560"
+  },
+  {
+   "titolo": "La Mia Prima Pasqua 2027 – Body Neonato",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "rpnw5a0i1caq-816"
+  },
+  {
+   "titolo": "La Mia Prima Pasqua 2027 – Body Neonato",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "rpnw5a0i1caq-1434"
+  },
+  {
+   "titolo": "La Mia Prima Pasqua 2027 – Body Neonato",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rpnw5a0i1caq-814"
+  },
+  {
+   "titolo": "La Piccola Leoncina – Body Coordinato Famiglia",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "rosa antico",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rpckar81roga-235"
+  },
+  {
+   "titolo": "La Piccola Leoncina – Body Coordinato Famiglia",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero"
+   ],
+   "sellable": "rpckatei4qso-235"
+  },
+  {
+   "titolo": "La Piccola Leoncina – Body Coordinato Famiglia",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rpckar81roga-560"
+  },
+  {
+   "titolo": "La Piccola Leoncina – Body Coordinato Famiglia",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rpckatei4qso-560"
+  },
+  {
+   "titolo": "La Piccola Leoncina – Body Coordinato Famiglia",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "rpckar81roga-816"
+  },
+  {
+   "titolo": "La Piccola Leoncina – Body Coordinato Famiglia",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "rpckatei4qso-816"
+  },
+  {
+   "titolo": "La Piccola Leoncina – Body Coordinato Famiglia",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "rpckar81roga-1434"
+  },
+  {
+   "titolo": "La Piccola Leoncina – Body Coordinato Famiglia",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rpckatei4qso-1434"
+  },
+  {
+   "titolo": "La Piccola Leoncina – Body Coordinato Famiglia",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rpckar81roga-814"
+  },
+  {
+   "titolo": "La Piccola Leoncina – Body Coordinato Famiglia",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rpckatei4qso-814"
+  },
+  {
+   "titolo": "La Piccola Leoncina – Body Coordinato Famiglia",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rpckatei4qso-1459"
+  },
+  {
+   "titolo": "Mamma Leonessa – Maglietta Coordinata Mamma",
+   "prodotto": "Felpa unisex",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "grigio chiaro melange",
+    "lavanda",
+    "rosa",
+    "sabbia",
+    "verde asparago"
+   ],
+   "sellable": "rpcfz8cwuw9v-5"
+  },
+  {
+   "titolo": "Mamma Leonessa – Maglietta Coordinata Mamma",
+   "prodotto": "Felpa unisex",
+   "default": "bianco",
+   "da_togliere": [
+    "blu royal",
+    "indaco",
+    "moka",
+    "navy",
+    "nero",
+    "rosso",
+    "verde",
+    "verde militare"
+   ],
+   "sellable": "rpcfzgwrt429-5"
+  },
+  {
+   "titolo": "Mamma Leonessa – Maglietta Coordinata Mamma",
+   "prodotto": "Maglietta da donna",
+   "default": "nero",
+   "da_togliere": [
+    "azalea",
+    "bianco",
+    "grigio melange"
+   ],
+   "sellable": "rpcfz8cwuw9v-631"
+  },
+  {
+   "titolo": "Mamma Leonessa – Maglietta Coordinata Mamma",
+   "prodotto": "Maglietta da donna",
+   "default": "bianco",
+   "da_togliere": [
+    "blu royal",
+    "navy",
+    "nero",
+    "rosso",
+    "verde kelly",
+    "zaffiro azzurro antico screziato"
+   ],
+   "sellable": "rpcfzgwrt429-631"
+  },
+  {
+   "titolo": "Mamma Leonessa – Maglietta Coordinata Mamma",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rpcfzgwrt429-1459"
+  },
+  {
+   "titolo": "Mamma di Maschi – Modalità Sopravvivenza ON",
+   "prodotto": "Borsa di stoffa",
+   "default": "nero",
+   "da_togliere": [
+    "azalea",
+    "bianco",
+    "celeste",
+    "natura"
+   ],
+   "sellable": "rou3eqtljfca-56"
+  },
+  {
+   "titolo": "Mamma di Maschi – Modalità Sopravvivenza ON",
+   "prodotto": "Borsa di stoffa",
+   "default": "bianco",
+   "da_togliere": [
+    "abete",
+    "blu royal",
+    "grigio grafite",
+    "nero",
+    "rosso borgogna"
+   ],
+   "sellable": "rou3eqtuc5r8-56"
+  },
+  {
+   "titolo": "Mamma di Maschi – Modalità Sopravvivenza ON",
+   "prodotto": "Felpa unisex",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "grigio chiaro melange",
+    "lavanda",
+    "rosa",
+    "sabbia",
+    "verde asparago"
+   ],
+   "sellable": "rou3eqtljfca-5"
+  },
+  {
+   "titolo": "Mamma di Maschi – Modalità Sopravvivenza ON",
+   "prodotto": "Felpa unisex",
+   "default": "bianco",
+   "da_togliere": [
+    "blu royal",
+    "indaco",
+    "moka",
+    "navy",
+    "nero",
+    "rosso",
+    "verde",
+    "verde militare"
+   ],
+   "sellable": "rou3eqtuc5r8-5"
+  },
+  {
+   "titolo": "Mamma di Maschi – Modalità Sopravvivenza ON",
+   "prodotto": "Maglietta da donna",
+   "default": "nero",
+   "da_togliere": [
+    "azalea",
+    "bianco",
+    "grigio melange"
+   ],
+   "sellable": "rou3eqtljfca-631"
+  },
+  {
+   "titolo": "Mamma di Maschi – Modalità Sopravvivenza ON",
+   "prodotto": "Maglietta da donna",
+   "default": "bianco",
+   "da_togliere": [
+    "blu royal",
+    "navy",
+    "nero",
+    "rosso",
+    "verde kelly",
+    "zaffiro azzurro antico screziato"
+   ],
+   "sellable": "rou3eqtuc5r8-631"
+  },
+  {
+   "titolo": "My First Christmas 2026 – Baby's First Christmas",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "rosa antico",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "roh800piwoho-235"
+  },
+  {
+   "titolo": "My First Christmas 2026 – Baby's First Christmas",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero"
+   ],
+   "sellable": "roh804vxxh42-235"
+  },
+  {
+   "titolo": "My First Christmas 2026 – Baby's First Christmas",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "roh800piwoho-560"
+  },
+  {
+   "titolo": "My First Christmas 2026 – Baby's First Christmas",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "roh804vxxh42-560"
+  },
+  {
+   "titolo": "My First Christmas 2026 – Baby's First Christmas",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "roh800piwoho-816"
+  },
+  {
+   "titolo": "My First Christmas 2026 – Baby's First Christmas",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "roh804vxxh42-816"
+  },
+  {
+   "titolo": "My First Christmas 2026 – Baby's First Christmas",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "roh800piwoho-814"
+  },
+  {
+   "titolo": "My First Christmas 2026 – Baby's First Christmas",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "roh804vxxh42-814"
+  },
+  {
+   "titolo": "My First Christmas 2026 – Baby's First Christmas",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "roh804vxxh42-1459"
+  },
+  {
+   "titolo": "Papà Leone – Maglietta Coordinata Papà e Figli",
+   "prodotto": "Felpa unisex",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "grigio chiaro melange",
+    "lavanda",
+    "rosa",
+    "sabbia",
+    "verde asparago"
+   ],
+   "sellable": "rpcei9tolmqu-5"
+  },
+  {
+   "titolo": "Papà Leone – Maglietta Coordinata Papà e Figli",
+   "prodotto": "Felpa unisex",
+   "default": "bianco",
+   "da_togliere": [
+    "blu royal",
+    "indaco",
+    "moka",
+    "navy",
+    "nero",
+    "rosso",
+    "verde",
+    "verde militare"
+   ],
+   "sellable": "rp9yzkaiiv32-5"
+  },
+  {
+   "titolo": "Papà Leone – Maglietta Coordinata Papà e Figli",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rp9yzkaiiv32-1459"
+  },
+  {
+   "titolo": "Papà Leone – Maglietta Coordinata Papà e Figli",
+   "prodotto": "T-shirt uomo",
+   "default": "nero",
+   "da_togliere": [
+    "beige sabbia",
+    "bianco",
+    "carolina blue",
+    "giallo",
+    "grigio melange",
+    "off white",
+    "rosa",
+    "rosa chiaro"
+   ],
+   "sellable": "rpcei9tolmqu-6"
+  },
+  {
+   "titolo": "Papà Leone – Maglietta Coordinata Papà e Figli",
+   "prodotto": "T-shirt uomo",
+   "default": "bianco",
+   "da_togliere": [
+    "antracite",
+    "blu scuro",
+    "cioccolato",
+    "denim scuro",
+    "grafite melange",
+    "mattone",
+    "navy",
+    "nero",
+    "rosso",
+    "verde kelly",
+    "verde militare",
+    "verde salvia",
+    "verde smeraldo",
+    "viola"
+   ],
+   "sellable": "rp9yzkaiiv32-6"
+  },
+  {
+   "titolo": "Papà Taxi – Servizio Attivo 24h – Festa del Papà",
+   "prodotto": "Felpa unisex",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "grigio chiaro melange",
+    "lavanda",
+    "rosa",
+    "sabbia",
+    "verde asparago"
+   ],
+   "sellable": "roxnduyxrhso-5"
+  },
+  {
+   "titolo": "Papà Taxi – Servizio Attivo 24h – Festa del Papà",
+   "prodotto": "Felpa unisex",
+   "default": "bianco",
+   "da_togliere": [
+    "blu royal",
+    "indaco",
+    "moka",
+    "navy",
+    "nero",
+    "rosso",
+    "verde",
+    "verde militare"
+   ],
+   "sellable": "roxndsgt1c60-5"
+  },
+  {
+   "titolo": "Papà Taxi – Servizio Attivo 24h – Festa del Papà",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "roxndsgt1c60-1459"
+  },
+  {
+   "titolo": "Papà Taxi – Servizio Attivo 24h – Festa del Papà",
+   "prodotto": "T-shirt uomo",
+   "default": "nero",
+   "da_togliere": [
+    "beige sabbia",
+    "bianco",
+    "carolina blue",
+    "giallo",
+    "grigio melange",
+    "off white",
+    "rosa",
+    "rosa chiaro"
+   ],
+   "sellable": "roxnduyxrhso-6"
+  },
+  {
+   "titolo": "Papà Taxi – Servizio Attivo 24h – Festa del Papà",
+   "prodotto": "T-shirt uomo",
+   "default": "bianco",
+   "da_togliere": [
+    "antracite",
+    "blu scuro",
+    "cioccolato",
+    "denim scuro",
+    "grafite melange",
+    "mattone",
+    "navy",
+    "nero",
+    "rosso",
+    "verde kelly",
+    "verde militare",
+    "verde salvia",
+    "verde smeraldo",
+    "viola"
+   ],
+   "sellable": "roxndsgt1c60-6"
+  },
+  {
+   "titolo": "Promossa Mamma 2027 – Annuncio Gravidanza Mamma",
+   "prodotto": "Felpa unisex",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "grigio chiaro melange",
+    "lavanda",
+    "rosa",
+    "sabbia",
+    "verde asparago"
+   ],
+   "sellable": "rp8i9k320zyh-5"
+  },
+  {
+   "titolo": "Promossa Mamma 2027 – Annuncio Gravidanza Mamma",
+   "prodotto": "Felpa unisex",
+   "default": "bianco",
+   "da_togliere": [
+    "blu royal",
+    "indaco",
+    "moka",
+    "navy",
+    "nero",
+    "rosso",
+    "verde",
+    "verde militare"
+   ],
+   "sellable": "rp8i9klksvcs-5"
+  },
+  {
+   "titolo": "Promossa Mamma 2027 – Annuncio Gravidanza Mamma",
+   "prodotto": "Maglietta da donna",
+   "default": "nero",
+   "da_togliere": [
+    "azalea",
+    "bianco",
+    "grigio melange"
+   ],
+   "sellable": "rp8i9k320zyh-631"
+  },
+  {
+   "titolo": "Promossa Mamma 2027 – Annuncio Gravidanza Mamma",
+   "prodotto": "Maglietta da donna",
+   "default": "bianco",
+   "da_togliere": [
+    "blu royal",
+    "navy",
+    "nero",
+    "rosso",
+    "verde kelly",
+    "zaffiro azzurro antico screziato"
+   ],
+   "sellable": "rp8i9klksvcs-631"
+  },
+  {
+   "titolo": "Promossa Mamma 2027 – Annuncio Gravidanza Mamma",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rp8i9klksvcs-1459"
+  },
+  {
+   "titolo": "Promossa Nonna 2027 – Annuncio Gravidanza ai Nonni",
+   "prodotto": "Felpa unisex",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "grigio chiaro melange",
+    "lavanda",
+    "rosa",
+    "sabbia",
+    "verde asparago"
+   ],
+   "sellable": "rp6rm89333v8-5"
+  },
+  {
+   "titolo": "Promossa Nonna 2027 – Annuncio Gravidanza ai Nonni",
+   "prodotto": "Felpa unisex",
+   "default": "bianco",
+   "da_togliere": [
+    "blu royal",
+    "indaco",
+    "moka",
+    "navy",
+    "nero",
+    "rosso",
+    "verde",
+    "verde militare"
+   ],
+   "sellable": "rp6rm4vqowj7-5"
+  },
+  {
+   "titolo": "Promossa Nonna 2027 – Annuncio Gravidanza ai Nonni",
+   "prodotto": "Maglietta da donna",
+   "default": "nero",
+   "da_togliere": [
+    "azalea",
+    "bianco",
+    "grigio melange"
+   ],
+   "sellable": "rp6rm89333v8-631"
+  },
+  {
+   "titolo": "Promossa Nonna 2027 – Annuncio Gravidanza ai Nonni",
+   "prodotto": "Maglietta da donna",
+   "default": "bianco",
+   "da_togliere": [
+    "blu royal",
+    "navy",
+    "nero",
+    "rosso",
+    "verde kelly",
+    "zaffiro azzurro antico screziato"
+   ],
+   "sellable": "rp6rm4vqowj7-631"
+  },
+  {
+   "titolo": "Promossa Nonna 2027 – Annuncio Gravidanza ai Nonni",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rp6rm4vqowj7-1459"
+  },
+  {
+   "titolo": "Promossa Sorella Maggiore 2027 – Annuncio Nascita",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "rojbsuc98yyn-1434"
+  },
+  {
+   "titolo": "Promossa Sorella Maggiore 2027 – Annuncio Nascita",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rojbsuc37znt-1434"
+  },
+  {
+   "titolo": "Promossa Sorella Maggiore 2027 – Annuncio Nascita",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rojbsuc98yyn-814"
+  },
+  {
+   "titolo": "Promossa Sorella Maggiore 2027 – Annuncio Nascita",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rojbsuc37znt-814"
+  },
+  {
+   "titolo": "Promossa Sorella Maggiore 2027 – Annuncio Nascita",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rojbsuc37znt-1459"
+  },
+  {
+   "titolo": "Promossa Zia 2027 – Annuncio Gravidanza Zia",
+   "prodotto": "Felpa unisex",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "grigio chiaro melange",
+    "lavanda",
+    "rosa",
+    "sabbia",
+    "verde asparago"
+   ],
+   "sellable": "rp6t6421jtp1-5"
+  },
+  {
+   "titolo": "Promossa Zia 2027 – Annuncio Gravidanza Zia",
+   "prodotto": "Felpa unisex",
+   "default": "bianco",
+   "da_togliere": [
+    "blu royal",
+    "indaco",
+    "moka",
+    "navy",
+    "nero",
+    "rosso",
+    "verde",
+    "verde militare"
+   ],
+   "sellable": "rp6t64m7mrcj-5"
+  },
+  {
+   "titolo": "Promossa Zia 2027 – Annuncio Gravidanza Zia",
+   "prodotto": "Maglietta da donna",
+   "default": "nero",
+   "da_togliere": [
+    "azalea",
+    "bianco",
+    "grigio melange"
+   ],
+   "sellable": "rp6t6421jtp1-631"
+  },
+  {
+   "titolo": "Promossa Zia 2027 – Annuncio Gravidanza Zia",
+   "prodotto": "Maglietta da donna",
+   "default": "bianco",
+   "da_togliere": [
+    "blu royal",
+    "navy",
+    "nero",
+    "rosso",
+    "verde kelly",
+    "zaffiro azzurro antico screziato"
+   ],
+   "sellable": "rp6t64m7mrcj-631"
+  },
+  {
+   "titolo": "Promossa Zia 2027 – Annuncio Gravidanza Zia",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rp6t64m7mrcj-1459"
+  },
+  {
+   "titolo": "Promosso Fratello Maggiore 2027 – Annuncio Nascita",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "rojd54fxiue4-1434"
+  },
+  {
+   "titolo": "Promosso Fratello Maggiore 2027 – Annuncio Nascita",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rojd56vc0vze-1434"
+  },
+  {
+   "titolo": "Promosso Fratello Maggiore 2027 – Annuncio Nascita",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rojd54fxiue4-814"
+  },
+  {
+   "titolo": "Promosso Fratello Maggiore 2027 – Annuncio Nascita",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rojd56vc0vze-814"
+  },
+  {
+   "titolo": "Promosso Fratello Maggiore 2027 – Annuncio Nascita",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rojd56vc0vze-1459"
+  },
+  {
+   "titolo": "Promosso Nonno 2027 – Annuncio Gravidanza ai Nonni",
+   "prodotto": "Felpa unisex",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "grigio chiaro melange",
+    "lavanda",
+    "rosa",
+    "sabbia",
+    "verde asparago"
+   ],
+   "sellable": "rp6q7auqwdob-5"
+  },
+  {
+   "titolo": "Promosso Nonno 2027 – Annuncio Gravidanza ai Nonni",
+   "prodotto": "Felpa unisex",
+   "default": "bianco",
+   "da_togliere": [
+    "blu royal",
+    "indaco",
+    "moka",
+    "navy",
+    "nero",
+    "rosso",
+    "verde",
+    "verde militare"
+   ],
+   "sellable": "rp6q7czogsql-5"
+  },
+  {
+   "titolo": "Promosso Nonno 2027 – Annuncio Gravidanza ai Nonni",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rp6q7czogsql-1459"
+  },
+  {
+   "titolo": "Promosso Nonno 2027 – Annuncio Gravidanza ai Nonni",
+   "prodotto": "T-shirt uomo",
+   "default": "nero",
+   "da_togliere": [
+    "beige sabbia",
+    "bianco",
+    "carolina blue",
+    "giallo",
+    "grigio melange",
+    "off white",
+    "rosa",
+    "rosa chiaro"
+   ],
+   "sellable": "rp6q7auqwdob-6"
+  },
+  {
+   "titolo": "Promosso Nonno 2027 – Annuncio Gravidanza ai Nonni",
+   "prodotto": "T-shirt uomo",
+   "default": "bianco",
+   "da_togliere": [
+    "antracite",
+    "blu scuro",
+    "cioccolato",
+    "denim scuro",
+    "grafite melange",
+    "mattone",
+    "navy",
+    "nero",
+    "rosso",
+    "verde kelly",
+    "verde militare",
+    "verde salvia",
+    "verde smeraldo",
+    "viola"
+   ],
+   "sellable": "rp6q7czogsql-6"
+  },
+  {
+   "titolo": "Promosso Papà 2027 – Annuncio Gravidanza Papà",
+   "prodotto": "Felpa unisex",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "grigio chiaro melange",
+    "lavanda",
+    "rosa",
+    "sabbia",
+    "verde asparago"
+   ],
+   "sellable": "rp8gh5fzdtw7-5"
+  },
+  {
+   "titolo": "Promosso Papà 2027 – Annuncio Gravidanza Papà",
+   "prodotto": "Felpa unisex",
+   "default": "bianco",
+   "da_togliere": [
+    "blu royal",
+    "indaco",
+    "moka",
+    "navy",
+    "nero",
+    "rosso",
+    "verde",
+    "verde militare"
+   ],
+   "sellable": "rp8gh7pbjgzp-5"
+  },
+  {
+   "titolo": "Promosso Papà 2027 – Annuncio Gravidanza Papà",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rp8gh7pbjgzp-1459"
+  },
+  {
+   "titolo": "Promosso Papà 2027 – Annuncio Gravidanza Papà",
+   "prodotto": "T-shirt uomo",
+   "default": "nero",
+   "da_togliere": [
+    "beige sabbia",
+    "bianco",
+    "carolina blue",
+    "giallo",
+    "grigio melange",
+    "off white",
+    "rosa",
+    "rosa chiaro"
+   ],
+   "sellable": "rp8gh5fzdtw7-6"
+  },
+  {
+   "titolo": "Promosso Papà 2027 – Annuncio Gravidanza Papà",
+   "prodotto": "T-shirt uomo",
+   "default": "bianco",
+   "da_togliere": [
+    "antracite",
+    "blu scuro",
+    "cioccolato",
+    "denim scuro",
+    "grafite melange",
+    "mattone",
+    "navy",
+    "nero",
+    "rosso",
+    "verde kelly",
+    "verde militare",
+    "verde salvia",
+    "verde smeraldo",
+    "viola"
+   ],
+   "sellable": "rp8gh7pbjgzp-6"
+  },
+  {
+   "titolo": "Promosso Zio 2027 – Annuncio Gravidanza Zio",
+   "prodotto": "Felpa unisex",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "grigio chiaro melange",
+    "lavanda",
+    "rosa",
+    "sabbia",
+    "verde asparago"
+   ],
+   "sellable": "rp8eo1p8t6wl-5"
+  },
+  {
+   "titolo": "Promosso Zio 2027 – Annuncio Gravidanza Zio",
+   "prodotto": "Felpa unisex",
+   "default": "bianco",
+   "da_togliere": [
+    "blu royal",
+    "indaco",
+    "moka",
+    "navy",
+    "nero",
+    "rosso",
+    "verde",
+    "verde militare"
+   ],
+   "sellable": "rp8eo3uwqhwi-5"
+  },
+  {
+   "titolo": "Promosso Zio 2027 – Annuncio Gravidanza Zio",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rp8eo3uwqhwi-1459"
+  },
+  {
+   "titolo": "Promosso Zio 2027 – Annuncio Gravidanza Zio",
+   "prodotto": "T-shirt uomo",
+   "default": "nero",
+   "da_togliere": [
+    "beige sabbia",
+    "bianco",
+    "carolina blue",
+    "giallo",
+    "grigio melange",
+    "off white",
+    "rosa",
+    "rosa chiaro"
+   ],
+   "sellable": "rp8eo1p8t6wl-6"
+  },
+  {
+   "titolo": "Promosso Zio 2027 – Annuncio Gravidanza Zio",
+   "prodotto": "T-shirt uomo",
+   "default": "bianco",
+   "da_togliere": [
+    "antracite",
+    "blu scuro",
+    "cioccolato",
+    "denim scuro",
+    "grafite melange",
+    "mattone",
+    "navy",
+    "nero",
+    "rosso",
+    "verde kelly",
+    "verde militare",
+    "verde salvia",
+    "verde smeraldo",
+    "viola"
+   ],
+   "sellable": "rp8eo3uwqhwi-6"
+  },
+  {
+   "titolo": "Promoted to Big Brother 2027 – Baby Announcement",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "roh9dcpsv0sy-1434"
+  },
+  {
+   "titolo": "Promoted to Big Brother 2027 – Baby Announcement",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "roh9dcypazzf-1434"
+  },
+  {
+   "titolo": "Promoted to Big Brother 2027 – Baby Announcement",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "roh9dcpsv0sy-814"
+  },
+  {
+   "titolo": "Promoted to Big Brother 2027 – Baby Announcement",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "roh9dcypazzf-814"
+  },
+  {
+   "titolo": "Promoted to Big Brother 2027 – Baby Announcement",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "roh9dcypazzf-1459"
+  },
+  {
+   "titolo": "Promoted to Big Sister 2027 – Baby Announcement",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "roh9deveb7xd-560"
+  },
+  {
+   "titolo": "Promoted to Big Sister 2027 – Baby Announcement",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "roh9dfl89ddr-560"
+  },
+  {
+   "titolo": "Promoted to Big Sister 2027 – Baby Announcement",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "roh9deveb7xd-1434"
+  },
+  {
+   "titolo": "Promoted to Big Sister 2027 – Baby Announcement",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "roh9dfl89ddr-1434"
+  },
+  {
+   "titolo": "Promoted to Big Sister 2027 – Baby Announcement",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "roh9deveb7xd-814"
+  },
+  {
+   "titolo": "Promoted to Big Sister 2027 – Baby Announcement",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "roh9dfl89ddr-814"
+  },
+  {
+   "titolo": "Promoted to Big Sister 2027 – Baby Announcement",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "roh9dfl89ddr-1459"
+  },
+  {
+   "titolo": "Roar I am 1 – Dinosaur First Birthday Shirt",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "rosa antico",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rommplbayfrq-235"
+  },
+  {
+   "titolo": "Roar I am 1 – Dinosaur First Birthday Shirt",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rommplbayfrq-560"
+  },
+  {
+   "titolo": "Roar I am 1 – Dinosaur First Birthday Shirt",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "rommplbayfrq-816"
+  },
+  {
+   "titolo": "Roar I am 1 – Dinosaur First Birthday Shirt",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rommplbayfrq-814"
+  },
+  {
+   "titolo": "Roar I am 2 – Dinosaur Second Birthday Shirt",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "romoee1001tn-1434"
+  },
+  {
+   "titolo": "Roar I am 2 – Dinosaur Second Birthday Shirt",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "romoee6n3qu8-1434"
+  },
+  {
+   "titolo": "Roar I am 2 – Dinosaur Second Birthday Shirt",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "romoee1001tn-814"
+  },
+  {
+   "titolo": "Roar I am 2 – Dinosaur Second Birthday Shirt",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "romoee6n3qu8-814"
+  },
+  {
+   "titolo": "Roar I am 2 – Dinosaur Second Birthday Shirt",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "romoee6n3qu8-1459"
+  },
+  {
+   "titolo": "Roar I am 3 – Dinosaur Third Birthday Shirt",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "romtlcckohfq-1434"
+  },
+  {
+   "titolo": "Roar I am 3 – Dinosaur Third Birthday Shirt",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "romtlcmp1hd2-1434"
+  },
+  {
+   "titolo": "Roar I am 3 – Dinosaur Third Birthday Shirt",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "romtlcckohfq-814"
+  },
+  {
+   "titolo": "Roar I am 3 – Dinosaur Third Birthday Shirt",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "romtlcmp1hd2-814"
+  },
+  {
+   "titolo": "Roar I am 3 – Dinosaur Third Birthday Shirt",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "romtlcmp1hd2-1459"
+  },
+  {
+   "titolo": "Roar I am 4 – Dinosaur Fourth Birthday Shirt",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "roqbuwms7cpx-1434"
+  },
+  {
+   "titolo": "Roar I am 4 – Dinosaur Fourth Birthday Shirt",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "roqbuub8ro86-1434"
+  },
+  {
+   "titolo": "Roar I am 4 – Dinosaur Fourth Birthday Shirt",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "roqbuwms7cpx-814"
+  },
+  {
+   "titolo": "Roar I am 4 – Dinosaur Fourth Birthday Shirt",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "roqbuub8ro86-814"
+  },
+  {
+   "titolo": "Roar I am 4 – Dinosaur Fourth Birthday Shirt",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "roqbuub8ro86-1459"
+  },
+  {
+   "titolo": "Roar I am 5 – Dinosaur Fifth Birthday Shirt",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "roqd6azn0p6a-1434"
+  },
+  {
+   "titolo": "Roar I am 5 – Dinosaur Fifth Birthday Shirt",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "roqd6atcbpvb-1434"
+  },
+  {
+   "titolo": "Roar I am 5 – Dinosaur Fifth Birthday Shirt",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "roqd6azn0p6a-814"
+  },
+  {
+   "titolo": "Roar I am 5 – Dinosaur Fifth Birthday Shirt",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "roqd6atcbpvb-814"
+  },
+  {
+   "titolo": "Roar I am 5 – Dinosaur Fifth Birthday Shirt",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "roqd6atcbpvb-1459"
+  },
+  {
+   "titolo": "Roar I am 6 – Dinosaur Sixth Birthday Shirt",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "rou1uoaajisn-1434"
+  },
+  {
+   "titolo": "Roar I am 6 – Dinosaur Sixth Birthday Shirt",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rou1udfxp0eh-1434"
+  },
+  {
+   "titolo": "Roar I am 6 – Dinosaur Sixth Birthday Shirt",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rou1uoaajisn-814"
+  },
+  {
+   "titolo": "Roar I am 6 – Dinosaur Sixth Birthday Shirt",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rou1udfxp0eh-814"
+  },
+  {
+   "titolo": "Roar I am 6 – Dinosaur Sixth Birthday Shirt",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rou1udfxp0eh-1459"
+  },
+  {
+   "titolo": "Roar I'm 1 – Dinosaur First Birthday Shirt",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero"
+   ],
+   "sellable": "rojef0miqiix-235"
+  },
+  {
+   "titolo": "Roar I'm 1 – Dinosaur First Birthday Shirt",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rojef0miqiix-560"
+  },
+  {
+   "titolo": "Roar I'm 1 – Dinosaur First Birthday Shirt",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "rojef0miqiix-816"
+  },
+  {
+   "titolo": "Roar I'm 1 – Dinosaur First Birthday Shirt",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rojef0miqiix-814"
+  },
+  {
+   "titolo": "Roar I'm 1 – Dinosaur First Birthday Shirt",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rojef0miqiix-1459"
+  },
+  {
+   "titolo": "Roar! Ho 1 Anno – Maglietta Compleanno Dinosauro",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "rosa antico",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rommpluu59c7-235"
+  },
+  {
+   "titolo": "Roar! Ho 1 Anno – Maglietta Compleanno Dinosauro",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero"
+   ],
+   "sellable": "rommpymub7cl-235"
+  },
+  {
+   "titolo": "Roar! Ho 1 Anno – Maglietta Compleanno Dinosauro",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rommpluu59c7-560"
+  },
+  {
+   "titolo": "Roar! Ho 1 Anno – Maglietta Compleanno Dinosauro",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rommpymub7cl-560"
+  },
+  {
+   "titolo": "Roar! Ho 1 Anno – Maglietta Compleanno Dinosauro",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "rommpluu59c7-816"
+  },
+  {
+   "titolo": "Roar! Ho 1 Anno – Maglietta Compleanno Dinosauro",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "rommpymub7cl-816"
+  },
+  {
+   "titolo": "Roar! Ho 1 Anno – Maglietta Compleanno Dinosauro",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rommpluu59c7-814"
+  },
+  {
+   "titolo": "Roar! Ho 1 Anno – Maglietta Compleanno Dinosauro",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rommpymub7cl-814"
+  },
+  {
+   "titolo": "Roar! Ho 1 Anno – Maglietta Compleanno Dinosauro",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rommpymub7cl-1459"
+  },
+  {
+   "titolo": "Roar! Ho 2 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "romoebqs3cnf-1434"
+  },
+  {
+   "titolo": "Roar! Ho 2 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "romoe9zl3j5l-1434"
+  },
+  {
+   "titolo": "Roar! Ho 2 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "romoebqs3cnf-814"
+  },
+  {
+   "titolo": "Roar! Ho 2 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "romoe9zl3j5l-814"
+  },
+  {
+   "titolo": "Roar! Ho 2 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "romoe9zl3j5l-1459"
+  },
+  {
+   "titolo": "Roar! Ho 3 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "roqazno50x09-1434"
+  },
+  {
+   "titolo": "Roar! Ho 3 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "roqaznn9ct5h-1434"
+  },
+  {
+   "titolo": "Roar! Ho 3 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "roqazno50x09-814"
+  },
+  {
+   "titolo": "Roar! Ho 3 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "roqaznn9ct5h-814"
+  },
+  {
+   "titolo": "Roar! Ho 3 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "roqaznn9ct5h-1459"
+  },
+  {
+   "titolo": "Roar! Ho 4 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "roqcht0mugii-1434"
+  },
+  {
+   "titolo": "Roar! Ho 4 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "roqchqv2v91b-1434"
+  },
+  {
+   "titolo": "Roar! Ho 4 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "roqcht0mugii-814"
+  },
+  {
+   "titolo": "Roar! Ho 4 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "roqchqv2v91b-814"
+  },
+  {
+   "titolo": "Roar! Ho 4 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "roqcht0mugii-1459"
+  },
+  {
+   "titolo": "Roar! Ho 5 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "rou0zzwvzp9h-1434"
+  },
+  {
+   "titolo": "Roar! Ho 5 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rou0zvfbj88g-1434"
+  },
+  {
+   "titolo": "Roar! Ho 5 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rou0zzwvzp9h-814"
+  },
+  {
+   "titolo": "Roar! Ho 5 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rou0zvfbj88g-814"
+  },
+  {
+   "titolo": "Roar! Ho 5 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rou0zvfbj88g-1459"
+  },
+  {
+   "titolo": "Roar! Ho 6 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "rou2pslxm4jh-1434"
+  },
+  {
+   "titolo": "Roar! Ho 6 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rou2pulc19co-1434"
+  },
+  {
+   "titolo": "Roar! Ho 6 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rou2pslxm4jh-814"
+  },
+  {
+   "titolo": "Roar! Ho 6 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rou2pulc19co-814"
+  },
+  {
+   "titolo": "Roar! Ho 6 Anni – Maglietta Compleanno Dinosauro",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rou2pulc19co-1459"
+  }
+ ]
+}
