@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-03T21:34+01:00",
+ "aggiornato": "2026-12-04T21:15+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
-   {
-    "date": "20261119",
-    "activeUsers": 1,
-    "sessions": 1,
-    "screenPageViews": 4
-   },
    {
     "date": "20261120",
     "activeUsers": 2,
@@ -48,15 +42,15 @@
    {
     "date": "20261203",
     "activeUsers": 1,
-    "sessions": 1,
-    "screenPageViews": 19
+    "sessions": 2,
+    "screenPageViews": 56
    }
   ],
   "sorgenti_7g": [
    {
     "sessionSourceMedium": "(direct) / (none)",
     "sessions": 2,
-    "activeUsers": 2
+    "activeUsers": 1
    }
   ],
   "citta_7g": [
@@ -65,24 +59,44 @@
     "activeUsers": 1
    },
    {
-    "city": "Formello",
+    "city": "Naples",
     "activeUsers": 1
    }
   ],
   "dispositivi_7g": [
    {
     "deviceCategory": "desktop",
-    "activeUsers": 2
+    "activeUsers": 1
    }
   ],
   "pagine_7g": [
    {
-    "pageTitle": "Piccoli Ruggiti | Spreadshop",
-    "screenPageViews": 19
+    "pageTitle": "tracking iframe for shop 1597242",
+    "screenPageViews": 16
    },
    {
-    "pageTitle": "tracking iframe for shop 1597242",
-    "screenPageViews": 11
+    "pageTitle": "Piccoli Ruggiti | Spreadshop",
+    "screenPageViews": 7
+   },
+   {
+    "pageTitle": "Annuncio Gravidanza Nonni 2027 – Body Neonato Body Premium a maniche corte per neonati | Spreadshop",
+    "screenPageViews": 6
+   },
+   {
+    "pageTitle": "Annuncio Gravidanza Nonni 2027 – Body Neonato Maglietta ecologica premium per bambini | Spreadshop",
+    "screenPageViews": 3
+   },
+   {
+    "pageTitle": "Annuncio Gravidanza Papà 2027 – Body Neonato Body Premium a maniche corte per neonati | Spreadshop",
+    "screenPageViews": 3
+   },
+   {
+    "pageTitle": "Annuncio Gravidanza Zii 2027 – Body Neonato Body Premium a maniche corte per neonati | Spreadshop",
+    "screenPageViews": 3
+   },
+   {
+    "pageTitle": "Annuncio Gravidanza Zii 2027 – Body Neonato Maglietta ecologica premium per bambini | Spreadshop",
+    "screenPageViews": 3
    },
    {
     "pageTitle": "Nonna Loading 2027 – Maglietta Nonna Maglietta da donna | Spreadshop",
@@ -100,19 +114,19 @@
   "eventi_7g": [
    {
     "eventName": "page_view",
-    "eventCount": 39
-   },
-   {
-    "eventName": "view_item_list",
-    "eventCount": 15
-   },
-   {
-    "eventName": "scroll",
-    "eventCount": 11
+    "eventCount": 56
    },
    {
     "eventName": "view_item",
-    "eventCount": 9
+    "eventCount": 33
+   },
+   {
+    "eventName": "scroll",
+    "eventCount": 16
+   },
+   {
+    "eventName": "view_item_list",
+    "eventCount": 5
    },
    {
     "eventName": "session_start",
@@ -262,6 +276,15 @@
     "impressions": 0,
     "ctr": 0,
     "position": 0
+   },
+   {
+    "keys": [
+     "2026-12-02"
+    ],
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
    }
   ],
   "query": [],
@@ -278,13 +301,13 @@
  "merchant": {
   "prodotti_totali": 3095,
   "stati": {
-   "ELIGIBLE": 3080,
+   "ELIGIBLE": 3087,
    "PENDING": 7,
-   "NOT_ELIGIBLE_OR_DISAPPROVED": 8
+   "NOT_ELIGIBLE_OR_DISAPPROVED": 1
   },
   "problemi_principali": {
-   "image_link_internal_error": 8,
-   "image_link_pending_crawl": 7
+   "image_link_pending_crawl": 7,
+   "image_link_internal_error": 1
   },
   "prestazioni_per_giorno": {},
   "clic_28g": 0,
