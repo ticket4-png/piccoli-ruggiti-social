@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-04T21:15+01:00",
+ "aggiornato": "2026-12-05T03:28+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
-   {
-    "date": "20261120",
-    "activeUsers": 2,
-    "sessions": 2,
-    "screenPageViews": 8
-   },
    {
     "date": "20261121",
     "activeUsers": 0,
@@ -44,16 +38,37 @@
     "activeUsers": 1,
     "sessions": 2,
     "screenPageViews": 56
+   },
+   {
+    "date": "20261204",
+    "activeUsers": 2,
+    "sessions": 2,
+    "screenPageViews": 23
+   },
+   {
+    "date": "20261205",
+    "activeUsers": 1,
+    "sessions": 1,
+    "screenPageViews": 13
    }
   ],
   "sorgenti_7g": [
    {
     "sessionSourceMedium": "(direct) / (none)",
-    "sessions": 2,
+    "sessions": 4,
+    "activeUsers": 2
+   },
+   {
+    "sessionSourceMedium": "(not set)",
+    "sessions": 1,
     "activeUsers": 1
    }
   ],
   "citta_7g": [
+   {
+    "city": "Rome",
+    "activeUsers": 2
+   },
    {
     "city": "Cagliari",
     "activeUsers": 1
@@ -66,17 +81,17 @@
   "dispositivi_7g": [
    {
     "deviceCategory": "desktop",
-    "activeUsers": 1
+    "activeUsers": 2
    }
   ],
   "pagine_7g": [
    {
     "pageTitle": "tracking iframe for shop 1597242",
-    "screenPageViews": 16
+    "screenPageViews": 27
    },
    {
     "pageTitle": "Piccoli Ruggiti | Spreadshop",
-    "screenPageViews": 7
+    "screenPageViews": 16
    },
    {
     "pageTitle": "Annuncio Gravidanza Nonni 2027 – Body Neonato Body Premium a maniche corte per neonati | Spreadshop",
@@ -99,38 +114,38 @@
     "screenPageViews": 3
    },
    {
+    "pageTitle": "Comando Io – Body Neonato Divertente Body Premium a maniche corte per neonati | Spreadshop",
+    "screenPageViews": 3
+   },
+   {
+    "pageTitle": "Il Mio Primo San Valentino 2027 – Body Neonato Body Premium a maniche corte per neonati | Spreadshop",
+    "screenPageViews": 3
+   },
+   {
     "pageTitle": "Nonna Loading 2027 – Maglietta Nonna Maglietta da donna | Spreadshop",
-    "screenPageViews": 3
-   },
-   {
-    "pageTitle": "Zia Loading 2027 – Maglietta Zia Maglietta da donna | Spreadshop",
-    "screenPageViews": 3
-   },
-   {
-    "pageTitle": "Zio Loading 2027 – Maglietta Zio T-shirt uomo | Spreadshop",
     "screenPageViews": 3
    }
   ],
   "eventi_7g": [
    {
     "eventName": "page_view",
-    "eventCount": 56
+    "eventCount": 92
    },
    {
     "eventName": "view_item",
-    "eventCount": 33
+    "eventCount": 49
    },
    {
     "eventName": "scroll",
-    "eventCount": 16
+    "eventCount": 27
    },
    {
     "eventName": "view_item_list",
-    "eventCount": 5
+    "eventCount": 9
    },
    {
     "eventName": "session_start",
-    "eventCount": 2
+    "eventCount": 4
    }
   ]
  },
@@ -299,14 +314,14 @@
   }
  },
  "merchant": {
-  "prodotti_totali": 3095,
+  "prodotti_totali": 3653,
   "stati": {
-   "ELIGIBLE": 3087,
-   "PENDING": 7,
+   "ELIGIBLE": 3622,
+   "PENDING": 30,
    "NOT_ELIGIBLE_OR_DISAPPROVED": 1
   },
   "problemi_principali": {
-   "image_link_pending_crawl": 7,
+   "image_link_pending_crawl": 30,
    "image_link_internal_error": 1
   },
   "prestazioni_per_giorno": {},
