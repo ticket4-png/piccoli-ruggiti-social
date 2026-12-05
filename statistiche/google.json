@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T03:28+01:00",
+ "aggiornato": "2026-12-05T21:15+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -55,7 +55,7 @@
   "sorgenti_7g": [
    {
     "sessionSourceMedium": "(direct) / (none)",
-    "sessions": 4,
+    "sessions": 5,
     "activeUsers": 2
    },
    {
@@ -300,6 +300,15 @@
     "impressions": 0,
     "ctr": 0,
     "position": 0
+   },
+   {
+    "keys": [
+     "2026-12-03"
+    ],
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
    }
   ],
   "query": [],
@@ -317,12 +326,12 @@
   "prodotti_totali": 3653,
   "stati": {
    "ELIGIBLE": 3622,
-   "PENDING": 30,
-   "NOT_ELIGIBLE_OR_DISAPPROVED": 1
+   "PENDING": 19,
+   "NOT_ELIGIBLE_OR_DISAPPROVED": 12
   },
   "problemi_principali": {
-   "image_link_pending_crawl": 30,
-   "image_link_internal_error": 1
+   "image_link_pending_crawl": 19,
+   "image_link_internal_error": 12
   },
   "prestazioni_per_giorno": {},
   "clic_28g": 0,
