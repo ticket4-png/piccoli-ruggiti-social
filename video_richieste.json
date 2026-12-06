@@ -19,5 +19,26 @@
   "prompt": "Animate this cute flat 2D cartoon lion cub mascot. Keep exactly the same flat 2D cartoon lion cub character design, flat colors, thick dark outlines and cream background; no 3D, no realism, no text, no letters, no people. Soft snowflakes start falling; a small red Santa hat with a white pompom gently drops onto the cub's head, the cub looks up surprised, smiles and gives a tiny cute roar. Gentle slow push-in. Audio: soft music-box Christmas melody (original, not a known song) and a tiny cute roar.",
   "secondi": 8,
   "audio": true
+ },
+ {
+  "id": "leoncino-trono-4",
+  "immagine": "media/veo/leoncino-trono-start.png",
+  "prompt": "Animate this cute flat 2D cartoon lion cub wearing a small golden crown, sitting on a little royal armchair. Keep exactly the same flat 2D cartoon lion cub character design, flat colors, thick dark outlines and cream background; no 3D, no realism, no new text or letters, no people. The cub crosses its arms proudly, raises its chin like a tiny king, then winks and giggles; the crown wobbles and small sparkles twinkle around. Gentle slow push-in. Audio: a tiny playful royal fanfare (original) and a cute giggle.",
+  "secondi": 8,
+  "audio": true
+ },
+ {
+  "id": "leoncino-dorme-5",
+  "immagine": "media/veo/leoncino-dorme-start.png",
+  "prompt": "Animate this cute flat 2D cartoon lion cub sleeping on a pillow inside a rounded teal panel with Zzz letters. Keep exactly the same flat 2D cartoon lion cub character design, flat colors, thick dark outlines and cream background; no 3D, no realism, no new text or letters, no people. The cub breathes slowly, its belly rising, the Zzz letters gently float up, it smiles in its sleep, then wakes up, stretches, yawns and does a tiny cute roar. Slow gentle camera. Audio: soft lullaby music box (original) then a tiny yawn and a small cute roar.",
+  "secondi": 8,
+  "audio": true
+ },
+ {
+  "id": "leoncino-albero-6",
+  "immagine": "media/veo/leoncino-albero-start.png",
+  "prompt": "Animate this cute flat 2D cartoon lion cub peeking out of a gift box next to a small Christmas tree. Keep exactly the same flat 2D cartoon lion cub character design, flat colors, thick dark outlines and cream background; no 3D, no realism, no new text or letters, no people. Snowflakes start falling, the Christmas tree lights twinkle, the cub waves both paws, hugs the gift and smiles warmly. Gentle slow push-in. Audio: soft original Christmas music box melody and jingle bells.",
+  "secondi": 8,
+  "audio": true
  }
 ]
