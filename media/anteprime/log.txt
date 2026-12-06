@@ -1,9 +1,10 @@
-items 3095
+items 3653
 MOTIVI:
 Annuncio Gravidanza Natale 2027 – Body Neonato
 Annuncio Gravidanza Nonni 2027 – Body Neonato
 Annuncio Gravidanza Papà 2027 – Body Neonato
 Annuncio Gravidanza Zii 2027 – Body Neonato
+Comando Io – Body Neonato Divertente
 Funziono a Caffè & Caos – Maglietta Divertente
 Il Mio Primo Natale 2026 – Body Primo Natale
 Il Mio Primo San Valentino 2027 – Body Neonato
@@ -13,7 +14,10 @@ La Mia Prima Pasqua 2027 – Body Neonato
 La Piccola Leoncina – Body Coordinato Famiglia
 Mamma Leonessa – Maglietta Coordinata Mamma
 Mamma di Maschi – Modalità Sopravvivenza ON
+Mangio Dormo Ruggisco Ripeto – Body Neonato
 My First Christmas 2026 – Baby's First Christmas
+Nonna Loading 2027 – Maglietta Nonna
+Nonno Loading 2027 – Maglietta Nonno
 Papà Leone – Maglietta Coordinata Papà e Figli
 Papà Taxi – Servizio Attivo 24h – Festa del Papà
 Promossa Mamma 2027 – Annuncio Gravidanza Mamma
@@ -39,3 +43,5 @@ Roar! Ho 3 Anni – Maglietta Compleanno Dinosauro
 Roar! Ho 4 Anni – Maglietta Compleanno Dinosauro
 Roar! Ho 5 Anni – Maglietta Compleanno Dinosauro
 Roar! Ho 6 Anni – Maglietta Compleanno Dinosauro
+Zia Loading 2027 – Maglietta Zia
+Zio Loading 2027 – Maglietta Zio

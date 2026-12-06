@@ -1,5 +1,5 @@
 {
- "prodotti_totali": 295,
+ "prodotti_totali": 351,
  "problemi": [
   {
    "titolo": "Annuncio Gravidanza Natale 2027 – Body Neonato",
@@ -592,6 +592,154 @@
     "trasparente lucido"
    ],
    "sellable": "rphx133n833u-1459"
+  },
+  {
+   "titolo": "Comando Io – Body Neonato Divertente",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "rosa antico",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rq0f3xrufraa-235"
+  },
+  {
+   "titolo": "Comando Io – Body Neonato Divertente",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero"
+   ],
+   "sellable": "rq0f4jy3tdhg-235"
+  },
+  {
+   "titolo": "Comando Io – Body Neonato Divertente",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rq0f3xrufraa-560"
+  },
+  {
+   "titolo": "Comando Io – Body Neonato Divertente",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rq0f4jy3tdhg-560"
+  },
+  {
+   "titolo": "Comando Io – Body Neonato Divertente",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "rq0f3xrufraa-816"
+  },
+  {
+   "titolo": "Comando Io – Body Neonato Divertente",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "rq0f4jy3tdhg-816"
+  },
+  {
+   "titolo": "Comando Io – Body Neonato Divertente",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "rq0f3xrufraa-1434"
+  },
+  {
+   "titolo": "Comando Io – Body Neonato Divertente",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rq0f4jy3tdhg-1434"
+  },
+  {
+   "titolo": "Comando Io – Body Neonato Divertente",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rq0f3xrufraa-814"
+  },
+  {
+   "titolo": "Comando Io – Body Neonato Divertente",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rq0f4jy3tdhg-814"
+  },
+  {
+   "titolo": "Comando Io – Body Neonato Divertente",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rq0f4jy3tdhg-1459"
   },
   {
    "titolo": "Funziono a Caffè & Caos – Maglietta Divertente",
@@ -1237,6 +1385,17 @@
   {
    "titolo": "La Mia Prima Pasqua 2027 – Body Neonato",
    "prodotto": "Bavaglino ecologico per neonato",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero"
+   ],
+   "sellable": "rpwdyqeiyzf3-235"
+  },
+  {
+   "titolo": "La Mia Prima Pasqua 2027 – Body Neonato",
+   "prodotto": "Bavaglino ecologico per neonato",
    "default": "nero",
    "da_togliere": [
     "bianco",
@@ -1247,6 +1406,19 @@
     "rosa/pois bianchi"
    ],
    "sellable": "rpnw5a0i1caq-235"
+  },
+  {
+   "titolo": "La Mia Prima Pasqua 2027 – Body Neonato",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rpwdyqeiyzf3-560"
   },
   {
    "titolo": "La Mia Prima Pasqua 2027 – Body Neonato",
@@ -1267,6 +1439,16 @@
   {
    "titolo": "La Mia Prima Pasqua 2027 – Body Neonato",
    "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "rpwdyqeiyzf3-816"
+  },
+  {
+   "titolo": "La Mia Prima Pasqua 2027 – Body Neonato",
+   "prodotto": "Body ecologico per neonato a manica lunga",
    "default": "nero",
    "da_togliere": [
     "bianco",
@@ -1281,12 +1463,44 @@
   {
    "titolo": "La Mia Prima Pasqua 2027 – Body Neonato",
    "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rpwdyqeiyzf3-1434"
+  },
+  {
+   "titolo": "La Mia Prima Pasqua 2027 – Body Neonato",
+   "prodotto": "Felpa Premium bambino bio",
    "default": "nero",
    "da_togliere": [
     "bianco",
     "rosa"
    ],
    "sellable": "rpnw5a0i1caq-1434"
+  },
+  {
+   "titolo": "La Mia Prima Pasqua 2027 – Body Neonato",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rpwdyqeiyzf3-814"
   },
   {
    "titolo": "La Mia Prima Pasqua 2027 – Body Neonato",
@@ -1306,6 +1520,15 @@
     "rosa/pois bianchi"
    ],
    "sellable": "rpnw5a0i1caq-814"
+  },
+  {
+   "titolo": "La Mia Prima Pasqua 2027 – Body Neonato",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rpwdyqeiyzf3-1459"
   },
   {
    "titolo": "La Piccola Leoncina – Body Coordinato Famiglia",
@@ -1522,24 +1745,11 @@
   {
    "titolo": "Mamma di Maschi – Modalità Sopravvivenza ON",
    "prodotto": "Borsa di stoffa",
-   "default": "nero",
-   "da_togliere": [
-    "azalea",
-    "bianco",
-    "celeste",
-    "natura"
-   ],
-   "sellable": "rou3eqtljfca-56"
-  },
-  {
-   "titolo": "Mamma di Maschi – Modalità Sopravvivenza ON",
-   "prodotto": "Borsa di stoffa",
    "default": "bianco",
    "da_togliere": [
     "abete",
     "blu royal",
     "grigio grafite",
-    "nero",
     "rosso borgogna"
    ],
    "sellable": "rou3eqtuc5r8-56"
@@ -1598,6 +1808,154 @@
     "zaffiro azzurro antico screziato"
    ],
    "sellable": "rou3eqtuc5r8-631"
+  },
+  {
+   "titolo": "Mangio Dormo Ruggisco Ripeto – Body Neonato",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "rosa antico",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rq0ehjaj6snj-235"
+  },
+  {
+   "titolo": "Mangio Dormo Ruggisco Ripeto – Body Neonato",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero"
+   ],
+   "sellable": "rq0ehjidcwwq-235"
+  },
+  {
+   "titolo": "Mangio Dormo Ruggisco Ripeto – Body Neonato",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rq0ehjaj6snj-560"
+  },
+  {
+   "titolo": "Mangio Dormo Ruggisco Ripeto – Body Neonato",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rq0ehjidcwwq-560"
+  },
+  {
+   "titolo": "Mangio Dormo Ruggisco Ripeto – Body Neonato",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "rq0ehjaj6snj-816"
+  },
+  {
+   "titolo": "Mangio Dormo Ruggisco Ripeto – Body Neonato",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "rq0ehjidcwwq-816"
+  },
+  {
+   "titolo": "Mangio Dormo Ruggisco Ripeto – Body Neonato",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "rq0ehjaj6snj-1434"
+  },
+  {
+   "titolo": "Mangio Dormo Ruggisco Ripeto – Body Neonato",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rq0ehjidcwwq-1434"
+  },
+  {
+   "titolo": "Mangio Dormo Ruggisco Ripeto – Body Neonato",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rq0ehjaj6snj-814"
+  },
+  {
+   "titolo": "Mangio Dormo Ruggisco Ripeto – Body Neonato",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rq0ehjidcwwq-814"
+  },
+  {
+   "titolo": "Mangio Dormo Ruggisco Ripeto – Body Neonato",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rq0ehjidcwwq-1459"
   },
   {
    "titolo": "My First Christmas 2026 – Baby's First Christmas",
@@ -1724,6 +2082,147 @@
     "trasparente lucido"
    ],
    "sellable": "roh804vxxh42-1459"
+  },
+  {
+   "titolo": "Nonna Loading 2027 – Maglietta Nonna",
+   "prodotto": "Felpa unisex",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "grigio chiaro melange",
+    "lavanda",
+    "rosa",
+    "sabbia",
+    "verde asparago"
+   ],
+   "sellable": "rpwgelggkwle-5"
+  },
+  {
+   "titolo": "Nonna Loading 2027 – Maglietta Nonna",
+   "prodotto": "Felpa unisex",
+   "default": "bianco",
+   "da_togliere": [
+    "blu royal",
+    "indaco",
+    "moka",
+    "navy",
+    "nero",
+    "rosso",
+    "verde",
+    "verde militare"
+   ],
+   "sellable": "rpwgekynj6wg-5"
+  },
+  {
+   "titolo": "Nonna Loading 2027 – Maglietta Nonna",
+   "prodotto": "Maglietta da donna",
+   "default": "nero",
+   "da_togliere": [
+    "azalea",
+    "bianco",
+    "grigio melange"
+   ],
+   "sellable": "rpwgelggkwle-631"
+  },
+  {
+   "titolo": "Nonna Loading 2027 – Maglietta Nonna",
+   "prodotto": "Maglietta da donna",
+   "default": "bianco",
+   "da_togliere": [
+    "blu royal",
+    "navy",
+    "nero",
+    "rosso",
+    "verde kelly",
+    "zaffiro azzurro antico screziato"
+   ],
+   "sellable": "rpwgekynj6wg-631"
+  },
+  {
+   "titolo": "Nonna Loading 2027 – Maglietta Nonna",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rpwgekynj6wg-1459"
+  },
+  {
+   "titolo": "Nonno Loading 2027 – Maglietta Nonno",
+   "prodotto": "Felpa unisex",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "grigio chiaro melange",
+    "lavanda",
+    "rosa",
+    "sabbia",
+    "verde asparago"
+   ],
+   "sellable": "rq0dq9lec7at-5"
+  },
+  {
+   "titolo": "Nonno Loading 2027 – Maglietta Nonno",
+   "prodotto": "Felpa unisex",
+   "default": "bianco",
+   "da_togliere": [
+    "blu royal",
+    "indaco",
+    "moka",
+    "navy",
+    "nero",
+    "rosso",
+    "verde",
+    "verde militare"
+   ],
+   "sellable": "rq0dr0tgauxq-5"
+  },
+  {
+   "titolo": "Nonno Loading 2027 – Maglietta Nonno",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rq0dr0tgauxq-1459"
+  },
+  {
+   "titolo": "Nonno Loading 2027 – Maglietta Nonno",
+   "prodotto": "T-shirt uomo",
+   "default": "nero",
+   "da_togliere": [
+    "beige sabbia",
+    "bianco",
+    "carolina blue",
+    "giallo",
+    "grigio melange",
+    "off white",
+    "rosa",
+    "rosa chiaro"
+   ],
+   "sellable": "rq0dq9lec7at-6"
+  },
+  {
+   "titolo": "Nonno Loading 2027 – Maglietta Nonno",
+   "prodotto": "T-shirt uomo",
+   "default": "bianco",
+   "da_togliere": [
+    "antracite",
+    "blu scuro",
+    "cioccolato",
+    "denim scuro",
+    "grafite melange",
+    "mattone",
+    "navy",
+    "nero",
+    "rosso",
+    "verde kelly",
+    "verde militare",
+    "verde salvia",
+    "verde smeraldo",
+    "viola"
+   ],
+   "sellable": "rq0dr0tgauxq-6"
   },
   {
    "titolo": "Papà Leone – Maglietta Coordinata Papà e Figli",
@@ -3562,6 +4061,147 @@
     "trasparente lucido"
    ],
    "sellable": "rou2pulc19co-1459"
+  },
+  {
+   "titolo": "Zia Loading 2027 – Maglietta Zia",
+   "prodotto": "Felpa unisex",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "grigio chiaro melange",
+    "lavanda",
+    "rosa",
+    "sabbia",
+    "verde asparago"
+   ],
+   "sellable": "rpwf90uucrss-5"
+  },
+  {
+   "titolo": "Zia Loading 2027 – Maglietta Zia",
+   "prodotto": "Felpa unisex",
+   "default": "bianco",
+   "da_togliere": [
+    "blu royal",
+    "indaco",
+    "moka",
+    "navy",
+    "nero",
+    "rosso",
+    "verde",
+    "verde militare"
+   ],
+   "sellable": "rpwf90lleo4x-5"
+  },
+  {
+   "titolo": "Zia Loading 2027 – Maglietta Zia",
+   "prodotto": "Maglietta da donna",
+   "default": "nero",
+   "da_togliere": [
+    "azalea",
+    "bianco",
+    "grigio melange"
+   ],
+   "sellable": "rpwf90uucrss-631"
+  },
+  {
+   "titolo": "Zia Loading 2027 – Maglietta Zia",
+   "prodotto": "Maglietta da donna",
+   "default": "bianco",
+   "da_togliere": [
+    "blu royal",
+    "navy",
+    "nero",
+    "rosso",
+    "verde kelly",
+    "zaffiro azzurro antico screziato"
+   ],
+   "sellable": "rpwf90lleo4x-631"
+  },
+  {
+   "titolo": "Zia Loading 2027 – Maglietta Zia",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rpwf90lleo4x-1459"
+  },
+  {
+   "titolo": "Zio Loading 2027 – Maglietta Zio",
+   "prodotto": "Felpa unisex",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "grigio chiaro melange",
+    "lavanda",
+    "rosa",
+    "sabbia",
+    "verde asparago"
+   ],
+   "sellable": "rpwg13m4yhfs-5"
+  },
+  {
+   "titolo": "Zio Loading 2027 – Maglietta Zio",
+   "prodotto": "Felpa unisex",
+   "default": "bianco",
+   "da_togliere": [
+    "blu royal",
+    "indaco",
+    "moka",
+    "navy",
+    "nero",
+    "rosso",
+    "verde",
+    "verde militare"
+   ],
+   "sellable": "rpwg1chcfvio-5"
+  },
+  {
+   "titolo": "Zio Loading 2027 – Maglietta Zio",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rpwg1chcfvio-1459"
+  },
+  {
+   "titolo": "Zio Loading 2027 – Maglietta Zio",
+   "prodotto": "T-shirt uomo",
+   "default": "nero",
+   "da_togliere": [
+    "beige sabbia",
+    "bianco",
+    "carolina blue",
+    "giallo",
+    "grigio melange",
+    "off white",
+    "rosa",
+    "rosa chiaro"
+   ],
+   "sellable": "rpwg13m4yhfs-6"
+  },
+  {
+   "titolo": "Zio Loading 2027 – Maglietta Zio",
+   "prodotto": "T-shirt uomo",
+   "default": "bianco",
+   "da_togliere": [
+    "antracite",
+    "blu scuro",
+    "cioccolato",
+    "denim scuro",
+    "grafite melange",
+    "mattone",
+    "navy",
+    "nero",
+    "rosso",
+    "verde kelly",
+    "verde militare",
+    "verde salvia",
+    "verde smeraldo",
+    "viola"
+   ],
+   "sellable": "rpwg1chcfvio-6"
   }
  ]
 }
