@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-06T02:42+01:00",
+ "aggiornato": "2026-12-06T21:15+01:00",
  "facebook": {
   "pagina": "Piccoli Ruggiti",
   "follower": 0,
   "mi_piace": 0,
   "insights": {
    "page_media_view": [
-    3,
+    9,
     9
    ],
    "page_views_total": [
@@ -27,6 +27,28 @@
    ]
   },
   "post": [
+   {
+    "data": "2026-12-06T19:46:06+0000",
+    "testo": "Zia loading... 80% 🦁 Magliette e felpe per zii e nonni in arrivo nel 2027.\n\n🏷️ -",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/1506595821342556/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
+   {
+    "data": "2026-12-06T11:45:37+0000",
+    "testo": "Zia, zio, nonna in arrivo nel 2027? 🍼 Magliette, felpe e tazze \"loading\" da abbi",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/122107463697547312/posts/122115482175547312",
+    "post_media_view": 0,
+    "post_clicks": 0
+   },
    {
     "data": "2026-12-05T17:31:06+0000",
     "testo": "Il regalo più bello arriva nel 2027 🎁🦁 Annuncia il bebè a Natale con un body per",
@@ -166,26 +188,6 @@
     "link": "https://www.facebook.com/122107463697547312/posts/122108913309547312",
     "post_media_view": 13,
     "post_clicks": 0
-   },
-   {
-    "data": "2026-11-21T11:45:03+0000",
-    "testo": "🦁 -25% su tutto il negozio Piccoli Ruggiti fino al 30 novembre!\n\nBody, magliette",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/122107463697547312/posts/122108020851547312",
-    "post_media_view": 26,
-    "post_clicks": 0
-   },
-   {
-    "data": "2026-11-20T17:45:03+0000",
-    "testo": "Sta arrivando un fratellino o una sorellina? 💛\n\nIl modo più dolce per dare la no",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/122107463697547312/posts/122107268355547312",
-    "post_media_view": 20,
-    "post_clicks": 0
    }
   ]
  },
@@ -193,8 +195,32 @@
   "account": "piccoliruggiti",
   "follower": 1,
   "seguiti": 0,
-  "post_totali": 17,
+  "post_totali": 19,
   "post": [
+   {
+    "data": "2026-12-06T19:45:34+0000",
+    "tipo": "REELS",
+    "testo": "Zia loading... 80% 🦁 Magliette e felpe per zii e nonni in arrivo nel 2027.\n\n🏷️ -",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/DgnorYLuW_o/",
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0
+   },
+   {
+    "data": "2026-12-06T11:45:26+0000",
+    "tipo": "FEED",
+    "testo": "Zia, zio, nonna in arrivo nel 2027? 🍼 Magliette, felpe e tazze \"loading\" da abbi",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/p/DgmxxiOGPeC/",
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0
+   },
    {
     "data": "2026-12-05T17:30:35+0000",
     "tipo": "REELS",
@@ -202,10 +228,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/Dgk0bs_hR2Z/",
-    "reach": 16,
+    "reach": 21,
     "saved": 0,
     "shares": 0,
-    "views": 20
+    "views": 25
    },
    {
     "data": "2026-12-04T17:45:29+0000",
@@ -350,30 +376,6 @@
     "saved": 0,
     "shares": 0,
     "views": 3
-   },
-   {
-    "data": "2026-11-21T11:45:05+0000",
-    "tipo": "FEED",
-    "testo": "🦁 -25% su tutto il negozio Piccoli Ruggiti fino al 30 novembre!\n\nBody, magliette",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/p/DgAJ0QRwu3K/",
-    "reach": 2,
-    "saved": 0,
-    "shares": 0,
-    "views": 8
-   },
-   {
-    "data": "2026-11-20T17:45:07+0000",
-    "tipo": "FEED",
-    "testo": "Sta arrivando un fratellino o una sorellina? 💛\n\nIl modo più dolce per dare la no",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/p/Df-OOXAhuky/",
-    "reach": 3,
-    "saved": 0,
-    "shares": 0,
-    "views": 7
    }
   ]
  },

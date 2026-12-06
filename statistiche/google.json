@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T02:42+01:00",
+ "aggiornato": "2026-12-06T21:15+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -49,13 +49,8 @@
   "sorgenti_7g": [
    {
     "sessionSourceMedium": "(direct) / (none)",
-    "sessions": 5,
+    "sessions": 4,
     "activeUsers": 2
-   },
-   {
-    "sessionSourceMedium": "(not set)",
-    "sessions": 1,
-    "activeUsers": 1
    }
   ],
   "citta_7g": [
@@ -303,6 +298,15 @@
     "impressions": 0,
     "ctr": 0,
     "position": 0
+   },
+   {
+    "keys": [
+     "2026-12-04"
+    ],
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
    }
   ],
   "query": [],
@@ -319,12 +323,12 @@
  "merchant": {
   "prodotti_totali": 3653,
   "stati": {
-   "ELIGIBLE": 3624,
-   "NOT_ELIGIBLE_OR_DISAPPROVED": 23,
+   "ELIGIBLE": 3625,
+   "NOT_ELIGIBLE_OR_DISAPPROVED": 22,
    "PENDING": 6
   },
   "problemi_principali": {
-   "image_link_internal_error": 23,
+   "image_link_internal_error": 22,
    "image_link_pending_crawl": 6
   },
   "prestazioni_per_giorno": {},
