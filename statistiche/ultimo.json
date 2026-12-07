@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07T02:53+01:00",
+ "aggiornato": "2026-12-07T21:15+01:00",
  "facebook": {
   "pagina": "Piccoli Ruggiti",
   "follower": 0,
@@ -7,7 +7,7 @@
   "insights": {
    "page_media_view": [
     9,
-    9
+    0
    ],
    "page_views_total": [
     0,
@@ -28,6 +28,18 @@
   },
   "post": [
    {
+    "data": "2026-12-07T17:31:48+0000",
+    "testo": "La famiglia Leone 🦁 Papà Leone, Mamma Leonessa, il piccolo Leoncino e la piccola",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/1177655005160577/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
+   {
     "data": "2026-12-06T19:46:06+0000",
     "testo": "Zia loading... 80% 🦁 Magliette e felpe per zii e nonni in arrivo nel 2027.\n\n🏷️ -",
     "reazioni": 0,
@@ -46,8 +58,8 @@
     "commenti": 0,
     "condivisioni": 0,
     "link": "https://www.facebook.com/122107463697547312/posts/122115482175547312",
-    "post_media_view": 0,
-    "post_clicks": 0
+    "post_media_view": 2,
+    "post_clicks": 1
    },
    {
     "data": "2026-12-05T17:31:06+0000",
@@ -178,16 +190,6 @@
     "link": "https://www.facebook.com/122107463697547312/posts/122110072833547312",
     "post_media_view": 5,
     "post_clicks": 0
-   },
-   {
-    "data": "2026-11-22T10:30:02+0000",
-    "testo": "🦖 ROAR! Festa a tema dinosauri in arrivo?\n\nLa maglietta del compleanno con l'età",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/122107463697547312/posts/122108913309547312",
-    "post_media_view": 13,
-    "post_clicks": 0
    }
   ]
  },
@@ -195,8 +197,20 @@
   "account": "piccoliruggiti",
   "follower": 1,
   "seguiti": 0,
-  "post_totali": 19,
+  "post_totali": 20,
   "post": [
+   {
+    "data": "2026-12-07T17:31:21+0000",
+    "tipo": "REELS",
+    "testo": "La famiglia Leone 🦁 Papà Leone, Mamma Leonessa, il piccolo Leoncino e la piccola",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/Dgp-IK2P9zw/",
+    "reach": 2,
+    "saved": 0,
+    "shares": 0,
+    "views": 2
+   },
    {
     "data": "2026-12-06T19:45:34+0000",
     "tipo": "REELS",
@@ -204,10 +218,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DgnorYLuW_o/",
-    "reach": 7,
+    "reach": 11,
     "saved": 0,
     "shares": 0,
-    "views": 7
+    "views": 11
    },
    {
     "data": "2026-12-06T11:45:26+0000",
@@ -216,10 +230,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/p/DgmxxiOGPeC/",
-    "reach": 0,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
-    "views": 0
+    "views": 1
    },
    {
     "data": "2026-12-05T17:30:35+0000",
@@ -360,18 +374,6 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/p/DgH4SPpkmXZ/",
-    "reach": 1,
-    "saved": 0,
-    "shares": 0,
-    "views": 3
-   },
-   {
-    "data": "2026-11-22T10:30:05+0000",
-    "tipo": "FEED",
-    "testo": "🦖 ROAR! Festa a tema dinosauri in arrivo?\n\nLa maglietta del compleanno con l'età",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/p/DgCmB3DtmtH/",
     "reach": 1,
     "saved": 0,
     "shares": 0,
