@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08T07:46+01:00",
+ "aggiornato": "2026-12-08T21:15+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -335,11 +335,11 @@
  "merchant": {
   "prodotti_totali": 3714,
   "stati": {
-   "ELIGIBLE": 3704,
-   "PENDING": 10
+   "ELIGIBLE": 3705,
+   "PENDING": 9
   },
   "problemi_principali": {
-   "image_link_pending_crawl": 10
+   "image_link_pending_crawl": 9
   },
   "prestazioni_per_giorno": {},
   "clic_28g": 0,

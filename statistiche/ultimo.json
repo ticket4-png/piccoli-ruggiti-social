@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-08T07:46+01:00",
+ "aggiornato": "2026-12-08T21:15+01:00",
  "facebook": {
   "pagina": "Piccoli Ruggiti",
   "follower": 0,
   "mi_piace": 0,
   "insights": {
    "page_media_view": [
-    9,
+    0,
     0
    ],
    "page_views_total": [
@@ -27,6 +27,28 @@
    ]
   },
   "post": [
+   {
+    "data": "2026-12-08T17:31:32+0000",
+    "testo": "Buon Natale dalla famiglia Leone 🎄🦁 Body, magliette e felpe per tutta la famigli",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/1192660996848028/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
+   {
+    "data": "2026-12-08T11:45:42+0000",
+    "testo": "Il suo primo Natale 🎄 Body \"Il mio primo Natale 2026\": aggiungi il nome con Pers",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/122107463697547312/posts/122116274343547312",
+    "post_media_view": 0,
+    "post_clicks": 0
+   },
    {
     "data": "2026-12-07T17:31:48+0000",
     "testo": "La famiglia Leone 🦁 Papà Leone, Mamma Leonessa, il piccolo Leoncino e la piccola",
@@ -168,28 +190,6 @@
     "link": "https://www.facebook.com/122107463697547312/posts/122111107995547312",
     "post_media_view": 5,
     "post_clicks": 0
-   },
-   {
-    "data": "2026-11-25T17:31:06+0000",
-    "testo": "Il suo primo Natale arriva una volta sola 🎄 Body \"Il mio primo Natale 2026\" a -2",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/reel/1657355849172313/",
-    "post_media_view": 0,
-    "post_clicks": 0,
-    "reel_blue_reels_play_count": 0,
-    "reel_fb_reels_total_plays": 0
-   },
-   {
-    "data": "2026-11-24T11:46:11+0000",
-    "testo": "Per la mamma che ha tutto tranne il sonno ☕ \"Mamma di maschi\" e \"Funziono a caff",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/122107463697547312/posts/122110072833547312",
-    "post_media_view": 5,
-    "post_clicks": 0
    }
   ]
  },
@@ -197,8 +197,32 @@
   "account": "piccoliruggiti",
   "follower": 1,
   "seguiti": 0,
-  "post_totali": 20,
+  "post_totali": 22,
   "post": [
+   {
+    "data": "2026-12-08T17:31:01+0000",
+    "tipo": "REELS",
+    "testo": "Buon Natale dalla famiglia Leone 🎄🦁 Body, magliette e felpe per tutta la famigli",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/Dgsi3oKOQK0/",
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0
+   },
+   {
+    "data": "2026-12-08T11:45:29+0000",
+    "tipo": "FEED",
+    "testo": "Il suo primo Natale 🎄 Body \"Il mio primo Natale 2026\": aggiungi il nome con Pers",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/p/Dgr7XvCDHQC/",
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0
+   },
    {
     "data": "2026-12-07T17:31:21+0000",
     "tipo": "REELS",
@@ -354,30 +378,6 @@
     "saved": 0,
     "shares": 0,
     "views": 5
-   },
-   {
-    "data": "2026-11-25T17:30:35+0000",
-    "tipo": "REELS",
-    "testo": "Il suo primo Natale arriva una volta sola 🎄 Body \"Il mio primo Natale 2026\" a -2",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/reel/DgLEfBzBNBe/",
-    "reach": 4,
-    "saved": 0,
-    "shares": 0,
-    "views": 4
-   },
-   {
-    "data": "2026-11-24T11:45:56+0000",
-    "tipo": "FEED",
-    "testo": "Per la mamma che ha tutto tranne il sonno ☕ \"Mamma di maschi\" e \"Funziono a caff",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/p/DgH4SPpkmXZ/",
-    "reach": 1,
-    "saved": 0,
-    "shares": 0,
-    "views": 3
    }
   ]
  },
