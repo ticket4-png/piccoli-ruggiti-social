@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-09T21:15+01:00",
+ "aggiornato": "2026-12-10T09:52+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
-   {
-    "date": "20261125",
-    "activeUsers": 1,
-    "sessions": 1,
-    "screenPageViews": 43
-   },
    {
     "date": "20261126",
     "activeUsers": 1,
