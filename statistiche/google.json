@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-10T21:15+01:00",
+ "aggiornato": "2026-12-11T11:17+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
-   {
-    "date": "20261126",
-    "activeUsers": 1,
-    "sessions": 1,
-    "screenPageViews": 20
-   },
    {
     "date": "20261203",
     "activeUsers": 1,
@@ -31,7 +25,7 @@
   "sorgenti_7g": [
    {
     "sessionSourceMedium": "(direct) / (none)",
-    "sessions": 4,
+    "sessions": 2,
     "activeUsers": 2
    }
   ],
@@ -39,14 +33,6 @@
    {
     "city": "Rome",
     "activeUsers": 2
-   },
-   {
-    "city": "Cagliari",
-    "activeUsers": 1
-   },
-   {
-    "city": "Naples",
-    "activeUsers": 1
    }
   ],
   "dispositivi_7g": [
@@ -58,31 +44,11 @@
   "pagine_7g": [
    {
     "pageTitle": "tracking iframe for shop 1597242",
-    "screenPageViews": 27
+    "screenPageViews": 11
    },
    {
     "pageTitle": "Piccoli Ruggiti | Spreadshop",
-    "screenPageViews": 16
-   },
-   {
-    "pageTitle": "Annuncio Gravidanza Nonni 2027 – Body Neonato Body Premium a maniche corte per neonati | Spreadshop",
-    "screenPageViews": 6
-   },
-   {
-    "pageTitle": "Annuncio Gravidanza Nonni 2027 – Body Neonato Maglietta ecologica premium per bambini | Spreadshop",
-    "screenPageViews": 3
-   },
-   {
-    "pageTitle": "Annuncio Gravidanza Papà 2027 – Body Neonato Body Premium a maniche corte per neonati | Spreadshop",
-    "screenPageViews": 3
-   },
-   {
-    "pageTitle": "Annuncio Gravidanza Zii 2027 – Body Neonato Body Premium a maniche corte per neonati | Spreadshop",
-    "screenPageViews": 3
-   },
-   {
-    "pageTitle": "Annuncio Gravidanza Zii 2027 – Body Neonato Maglietta ecologica premium per bambini | Spreadshop",
-    "screenPageViews": 3
+    "screenPageViews": 9
    },
    {
     "pageTitle": "Comando Io – Body Neonato Divertente Body Premium a maniche corte per neonati | Spreadshop",
@@ -93,30 +59,46 @@
     "screenPageViews": 3
    },
    {
-    "pageTitle": "Nonna Loading 2027 – Maglietta Nonna Maglietta da donna | Spreadshop",
-    "screenPageViews": 3
+    "pageTitle": "Il Mio Battesimo – Body Neonato Body Premium a maniche corte per neonati | Spreadshop",
+    "screenPageViews": 2
+   },
+   {
+    "pageTitle": "La Mia Prima Festa del Papà 2027 – Body Neonato Body Premium a maniche corte per neonati | Spreadshop",
+    "screenPageViews": 2
+   },
+   {
+    "pageTitle": "La Mia Prima Pasqua 2027 – Body Neonato Body Premium a maniche corte per neonati | Spreadshop",
+    "screenPageViews": 2
+   },
+   {
+    "pageTitle": "Mangio Dormo Ruggisco Ripeto – Body Neonato Maglietta ecologica premium per bambini | Spreadshop",
+    "screenPageViews": 2
+   },
+   {
+    "pageTitle": "Nonno Loading 2027 – Maglietta Nonno T-shirt uomo | Spreadshop",
+    "screenPageViews": 2
    }
   ],
   "eventi_7g": [
    {
     "eventName": "page_view",
-    "eventCount": 92
+    "eventCount": 36
    },
    {
     "eventName": "view_item",
-    "eventCount": 49
+    "eventCount": 16
    },
    {
     "eventName": "scroll",
-    "eventCount": 27
+    "eventCount": 11
    },
    {
     "eventName": "view_item_list",
-    "eventCount": 9
+    "eventCount": 4
    },
    {
     "eventName": "session_start",
-    "eventCount": 4
+    "eventCount": 2
    }
   ]
  },
@@ -325,6 +307,15 @@
     "impressions": 0,
     "ctr": 0,
     "position": 0
+   },
+   {
+    "keys": [
+     "2026-12-09"
+    ],
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
    }
   ],
   "query": [],
@@ -339,13 +330,13 @@
   }
  },
  "merchant": {
-  "prodotti_totali": 3714,
+  "prodotti_totali": 4359,
   "stati": {
-   "ELIGIBLE": 3710,
-   "PENDING": 4
+   "ELIGIBLE": 4344,
+   "PENDING": 15
   },
   "problemi_principali": {
-   "image_link_pending_crawl": 4
+   "image_link_pending_crawl": 15
   },
   "prestazioni_per_giorno": {},
   "clic_28g": 0,
