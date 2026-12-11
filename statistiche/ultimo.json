@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T11:17+01:00",
+ "aggiornato": "2026-12-11T21:15+01:00",
  "facebook": {
   "pagina": "Piccoli Ruggiti",
   "follower": 0,
@@ -27,6 +27,18 @@
    ]
   },
   "post": [
+   {
+    "data": "2026-12-11T11:31:55+0000",
+    "testo": "Mangio, dormo, ruggisco, ripeto 🦁 La giornata di ogni piccolo leone, su un body ",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/1851138746215590/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
    {
     "data": "2026-12-10T17:31:44+0000",
     "testo": "Oggi ultimo giorno per riceverlo a Natale! 🎁 Regali per mamma, papà e futuri non",
@@ -184,16 +196,6 @@
     "link": "https://www.facebook.com/122107463697547312/posts/122113991169547312",
     "post_media_view": 4,
     "post_clicks": 0
-   },
-   {
-    "data": "2026-11-30T11:45:50+0000",
-    "testo": "Come dire ai nonni che arriva un bebè? Con un body sotto l'albero 🎁\n\nNuovi body ",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/122107463697547312/posts/122112930051547312",
-    "post_media_view": 10,
-    "post_clicks": 0
    }
   ]
  },
@@ -201,8 +203,20 @@
   "account": "piccoliruggiti",
   "follower": 1,
   "seguiti": 0,
-  "post_totali": 26,
+  "post_totali": 27,
   "post": [
+   {
+    "data": "2026-12-11T11:31:24+0000",
+    "tipo": "REELS",
+    "testo": "Mangio, dormo, ruggisco, ripeto 🦁 La giornata di ogni piccolo leone, su un body ",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/DgzoGoFMorg/",
+    "reach": 45,
+    "saved": 0,
+    "shares": 0,
+    "views": 46
+   },
    {
     "data": "2026-12-10T17:31:11+0000",
     "tipo": "REELS",
@@ -318,10 +332,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/Dgk0bs_hR2Z/",
-    "reach": 21,
+    "reach": 22,
     "saved": 0,
     "shares": 0,
-    "views": 25
+    "views": 26
    },
    {
     "data": "2026-12-04T17:45:29+0000",
@@ -370,18 +384,6 @@
     "saved": 0,
     "shares": 0,
     "views": 1
-   },
-   {
-    "data": "2026-11-30T11:45:39+0000",
-    "tipo": "FEED",
-    "testo": "Come dire ai nonni che arriva un bebè? Con un body sotto l'albero 🎁\n\nNuovi body ",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/p/DgXVBZ-DVA9/",
-    "reach": 2,
-    "saved": 0,
-    "shares": 0,
-    "views": 3
    }
   ]
  },
