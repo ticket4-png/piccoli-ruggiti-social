@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T09:36+01:00",
+ "aggiornato": "2026-12-13T21:15+01:00",
  "facebook": {
   "pagina": "Piccoli Ruggiti",
   "follower": 0,
@@ -27,6 +27,18 @@
    ]
   },
   "post": [
+   {
+    "data": "2026-12-13T10:30:56+0000",
+    "testo": "Il mio Battesimo 🕊️ Body e maglietta eleganti con il leoncino tra i rami d'ulivo",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/2699920324104890/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
    {
     "data": "2026-12-12T17:31:09+0000",
     "testo": "Comando io (e lo sanno tutti) 👑🦁 Il body per il piccolo re di casa.\n\n🏷️ -20% su ",
@@ -184,18 +196,6 @@
     "link": "https://www.facebook.com/122107463697547312/posts/122114795271547312",
     "post_media_view": 4,
     "post_clicks": 0
-   },
-   {
-    "data": "2026-12-04T11:31:04+0000",
-    "testo": "Promossi nel 2027! 🦁 Felpe e magliette per nonni, zii, mamma e papà: il modo più",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/reel/2989222248092080/",
-    "post_media_view": 2,
-    "post_clicks": 0,
-    "reel_blue_reels_play_count": 2,
-    "reel_fb_reels_total_plays": 2
    }
   ]
  },
@@ -203,8 +203,20 @@
   "account": "piccoliruggiti",
   "follower": 1,
   "seguiti": 0,
-  "post_totali": 29,
+  "post_totali": 30,
   "post": [
+   {
+    "data": "2026-12-13T10:30:22+0000",
+    "tipo": "REELS",
+    "testo": "Il mio Battesimo 🕊️ Body e maglietta eleganti con il leoncino tra i rami d'ulivo",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/Dg4quhgTnX1/",
+    "reach": 5,
+    "saved": 0,
+    "shares": 0,
+    "views": 5
+   },
    {
     "data": "2026-12-12T17:30:37+0000",
     "tipo": "REELS",
@@ -212,7 +224,7 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/Dg22AAnieOI/",
-    "reach": 4,
+    "reach": 5,
     "saved": 0,
     "shares": 0,
     "views": 7
@@ -372,18 +384,6 @@
     "saved": 0,
     "shares": 0,
     "views": 2
-   },
-   {
-    "data": "2026-12-04T11:30:35+0000",
-    "tipo": "REELS",
-    "testo": "Promossi nel 2027! 🦁 Felpe e magliette per nonni, zii, mamma e papà: il modo più",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/reel/DghmcMjKqSV/",
-    "reach": 1,
-    "saved": 0,
-    "shares": 0,
-    "views": 1
    }
   ]
  },
