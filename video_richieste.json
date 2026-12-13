@@ -40,5 +40,19 @@
   "prompt": "Animate this cute flat 2D cartoon lion cub peeking out of a gift box next to a small Christmas tree. Keep exactly the same flat 2D cartoon lion cub character design, flat colors, thick dark outlines and cream background; no 3D, no realism, no new text or letters, no people. Snowflakes start falling, the Christmas tree lights twinkle, the cub waves both paws, hugs the gift and smiles warmly. Gentle slow push-in. Audio: soft original Christmas music box melody and jingle bells.",
   "secondi": 8,
   "audio": true
+ },
+ {
+  "id": "gemelli-7",
+  "immagine": "media/veo/gemelli-start.png",
+  "prompt": "Animate these two cute flat 2D cartoon lion cub twins sitting side by side, one with the number 1 and one with a bow and the number 2 on the belly. Keep exactly the same flat 2D cartoon lion cub character design, flat colors, thick dark outlines and cream background; no 3D, no realism, no new text or letters, no people. The twins look at each other, giggle, high-five with their paws, then both wave at the camera at the same time while small hearts and sparkles twinkle around. Gentle slow push-in. Audio: a playful original ukulele jingle and two tiny cute giggles.",
+  "secondi": 8,
+  "audio": true
+ },
+ {
+  "id": "zia-folle-8",
+  "immagine": "media/veo/zia-folle-start.png",
+  "prompt": "Animate this cute flat 2D cartoon lion cub wearing purple heart-shaped sunglasses. Keep exactly the same flat 2D cartoon lion cub character design, flat colors, thick dark outlines and cream background; no 3D, no realism, no new text or letters, no people. The cub dances happily side to side, bobbing its head to the music, lowers the sunglasses with one paw, winks, then pushes them back up and laughs; small hearts and confetti float around. Gentle slow push-in. Audio: a fun upbeat original party jingle and a tiny happy laugh.",
+  "secondi": 8,
+  "audio": true
  }
 ]
