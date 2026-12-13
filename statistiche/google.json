@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-12T21:15+01:00",
+ "aggiornato": "2026-12-13T09:37+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -31,7 +31,7 @@
   "sorgenti_7g": [
    {
     "sessionSourceMedium": "(direct) / (none)",
-    "sessions": 2,
+    "sessions": 1,
     "activeUsers": 1
    }
   ],
@@ -50,7 +50,7 @@
   "pagine_7g": [
    {
     "pageTitle": "tracking iframe for shop 1597242",
-    "screenPageViews": 16
+    "screenPageViews": 12
    },
    {
     "pageTitle": "6 mesi da leone – Body Neonato Mesiversario Body Premium a maniche corte per neonati | Spreadshop",
@@ -62,10 +62,6 @@
    },
    {
     "pageTitle": "Gemello 2 – Body Gemelli Body Premium a maniche corte per neonati | Spreadshop",
-    "screenPageViews": 3
-   },
-   {
-    "pageTitle": "Il Mio Primo San Valentino 2027 – Body Neonato Body Premium a maniche corte per neonati | Spreadshop",
     "screenPageViews": 3
    },
    {
@@ -87,20 +83,24 @@
    {
     "pageTitle": "Gemello 1 – Body Gemelli Body Premium a maniche corte per neonati | Spreadshop",
     "screenPageViews": 2
+   },
+   {
+    "pageTitle": "Il nonno mi vizia – Body Neonato Regalo Nonni Body Premium a maniche corte per neonati | Spreadshop",
+    "screenPageViews": 2
    }
   ],
   "eventi_7g": [
    {
     "eventName": "page_view",
-    "eventCount": 55
+    "eventCount": 42
    },
    {
     "eventName": "view_item",
-    "eventCount": 36
+    "eventCount": 27
    },
    {
     "eventName": "scroll",
-    "eventCount": 17
+    "eventCount": 12
    },
    {
     "eventName": "session_start",
@@ -115,9 +115,9 @@
  "search_console": {
   "totale_28g": {
    "clicks": 0,
-   "impressions": 0,
+   "impressions": 2,
    "ctr": 0,
-   "position": 0
+   "position": 7
   },
   "per_giorno": [
    {
@@ -335,10 +335,29 @@
     "impressions": 0,
     "ctr": 0,
     "position": 0
+   },
+   {
+    "keys": [
+     "2026-12-11"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 7
    }
   ],
   "query": [],
-  "pagine": [],
+  "pagine": [
+   {
+    "keys": [
+     "https://piccoli-ruggiti.myspreadshop.it/promoted+to+big+brother+2027+baby+announcement-A328f8e01ee3d55ab?sellable=roh9dcypazzf-1434"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 7
+   }
+  ],
   "home_indicizzazione": {
    "verdict": "PASS",
    "coverageState": "Inviata e indicizzata",
