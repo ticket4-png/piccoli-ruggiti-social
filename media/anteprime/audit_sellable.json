@@ -1,6 +1,96 @@
 {
- "prodotti_totali": 351,
+ "prodotti_totali": 401,
  "problemi": [
+  {
+   "titolo": "6 mesi da leone – Body Neonato Mesiversario",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rqpldg9qw4zt-560"
+  },
+  {
+   "titolo": "6 mesi da leone – Body Neonato Mesiversario",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rqpldhpmuwdf-560"
+  },
+  {
+   "titolo": "6 mesi da leone – Body Neonato Mesiversario",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "rqpldg9qw4zt-816"
+  },
+  {
+   "titolo": "6 mesi da leone – Body Neonato Mesiversario",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "rqpldhpmuwdf-816"
+  },
+  {
+   "titolo": "6 mesi da leone – Body Neonato Mesiversario",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rqpldg9qw4zt-814"
+  },
+  {
+   "titolo": "6 mesi da leone – Body Neonato Mesiversario",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rqpldhpmuwdf-814"
+  },
   {
    "titolo": "Annuncio Gravidanza Natale 2027 – Body Neonato",
    "prodotto": "Bavaglino ecologico per neonato",
@@ -32,7 +122,6 @@
    "default": "nero",
    "da_togliere": [
     "bianco",
-    "bianco naturale",
     "bianco/giallo limone",
     "blu chiaro",
     "giallo pastello",
@@ -115,7 +204,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "rpnupcz8w63i-814"
@@ -180,7 +268,6 @@
    "default": "nero",
    "da_togliere": [
     "bianco",
-    "bianco naturale",
     "bianco/giallo limone",
     "blu chiaro",
     "giallo pastello",
@@ -263,7 +350,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "rphve0pi6xwv-814"
@@ -328,7 +414,6 @@
    "default": "nero",
    "da_togliere": [
     "bianco",
-    "bianco naturale",
     "bianco/giallo limone",
     "blu chiaro",
     "giallo pastello",
@@ -411,7 +496,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "rphzjuj0k3r8-814"
@@ -476,7 +560,6 @@
    "default": "nero",
    "da_togliere": [
     "bianco",
-    "bianco naturale",
     "bianco/giallo limone",
     "blu chiaro",
     "giallo pastello",
@@ -559,7 +642,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "rphx15bzxuej-814"
@@ -624,7 +706,6 @@
    "default": "nero",
    "da_togliere": [
     "bianco",
-    "bianco naturale",
     "bianco/giallo limone",
     "blu chiaro",
     "giallo pastello",
@@ -707,7 +788,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "rq0f3xrufraa-814"
@@ -740,6 +820,96 @@
     "trasparente lucido"
    ],
    "sellable": "rq0f4jy3tdhg-1459"
+  },
+  {
+   "titolo": "Dormire? Non è nei miei piani – Body Neonato",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rqplqd4jisu2-560"
+  },
+  {
+   "titolo": "Dormire? Non è nei miei piani – Body Neonato",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rqplq85tv71q-560"
+  },
+  {
+   "titolo": "Dormire? Non è nei miei piani – Body Neonato",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "rqplqd4jisu2-816"
+  },
+  {
+   "titolo": "Dormire? Non è nei miei piani – Body Neonato",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "rqplq85tv71q-816"
+  },
+  {
+   "titolo": "Dormire? Non è nei miei piani – Body Neonato",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rqplqd4jisu2-814"
+  },
+  {
+   "titolo": "Dormire? Non è nei miei piani – Body Neonato",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rqplq85tv71q-814"
   },
   {
    "titolo": "Funziono a Caffè & Caos – Maglietta Divertente",
@@ -791,7 +961,6 @@
    "da_togliere": [
     "antracite",
     "arancio scuro",
-    "azzurrognolo scuro",
     "blu oceano",
     "blu pavone",
     "kaki",
@@ -811,6 +980,422 @@
     "trasparente lucido"
    ],
    "sellable": "rou4nd38reuf-1459"
+  },
+  {
+   "titolo": "Gemello 1 – Body Gemelli",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rqwehsw2a31c-560"
+  },
+  {
+   "titolo": "Gemello 1 – Body Gemelli",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rqpm42vv39d5-560"
+  },
+  {
+   "titolo": "Gemello 1 – Body Gemelli",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "rqwehsw2a31c-816"
+  },
+  {
+   "titolo": "Gemello 1 – Body Gemelli",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "rqpm42vv39d5-816"
+  },
+  {
+   "titolo": "Gemello 1 – Body Gemelli",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rqwehsw2a31c-814"
+  },
+  {
+   "titolo": "Gemello 1 – Body Gemelli",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rqpm42vv39d5-814"
+  },
+  {
+   "titolo": "Gemello 2 – Body Gemelli",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rqwemoqjzeda-560"
+  },
+  {
+   "titolo": "Gemello 2 – Body Gemelli",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rqwemoezav0m-560"
+  },
+  {
+   "titolo": "Gemello 2 – Body Gemelli",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "rqwemoqjzeda-816"
+  },
+  {
+   "titolo": "Gemello 2 – Body Gemelli",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "rqwemoezav0m-816"
+  },
+  {
+   "titolo": "Gemello 2 – Body Gemelli",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rqwemoqjzeda-814"
+  },
+  {
+   "titolo": "Gemello 2 – Body Gemelli",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rqwemoezav0m-814"
+  },
+  {
+   "titolo": "Ho una zia folle – Body Neonato Regalo Zia",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rqpkvvb7p2bb-560"
+  },
+  {
+   "titolo": "Ho una zia folle – Body Neonato Regalo Zia",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rqpkvw539aoe-560"
+  },
+  {
+   "titolo": "Ho una zia folle – Body Neonato Regalo Zia",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "rqpkvvb7p2bb-816"
+  },
+  {
+   "titolo": "Ho una zia folle – Body Neonato Regalo Zia",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "rqpkvw539aoe-816"
+  },
+  {
+   "titolo": "Ho una zia folle – Body Neonato Regalo Zia",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rqpkvvb7p2bb-814"
+  },
+  {
+   "titolo": "Ho una zia folle – Body Neonato Regalo Zia",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rqpkvw539aoe-814"
+  },
+  {
+   "titolo": "Il Mio Battesimo – Body Neonato",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "rosa antico",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rq7g3y2g2r1u-235"
+  },
+  {
+   "titolo": "Il Mio Battesimo – Body Neonato",
+   "prodotto": "Bavaglino ecologico per neonato",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero"
+   ],
+   "sellable": "rq7g41pqiic6-235"
+  },
+  {
+   "titolo": "Il Mio Battesimo – Body Neonato",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rq7g3y2g2r1u-560"
+  },
+  {
+   "titolo": "Il Mio Battesimo – Body Neonato",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rq7g41pqiic6-560"
+  },
+  {
+   "titolo": "Il Mio Battesimo – Body Neonato",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "rq7g3y2g2r1u-816"
+  },
+  {
+   "titolo": "Il Mio Battesimo – Body Neonato",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "rq7g41pqiic6-816"
+  },
+  {
+   "titolo": "Il Mio Battesimo – Body Neonato",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "rosa"
+   ],
+   "sellable": "rq7g3y2g2r1u-1434"
+  },
+  {
+   "titolo": "Il Mio Battesimo – Body Neonato",
+   "prodotto": "Felpa Premium bambino bio",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "blu royal",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rq7g41pqiic6-1434"
+  },
+  {
+   "titolo": "Il Mio Battesimo – Body Neonato",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rq7g3y2g2r1u-814"
+  },
+  {
+   "titolo": "Il Mio Battesimo – Body Neonato",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rq7g41pqiic6-814"
+  },
+  {
+   "titolo": "Il Mio Battesimo – Body Neonato",
+   "prodotto": "Sticker formato S (10 x 10 cm)",
+   "default": "bianco opaco",
+   "da_togliere": [
+    "trasparente lucido"
+   ],
+   "sellable": "rq7g41pqiic6-1459"
   },
   {
    "titolo": "Il Mio Primo Natale 2026 – Body Primo Natale",
@@ -843,7 +1428,6 @@
    "default": "nero",
    "da_togliere": [
     "bianco",
-    "bianco naturale",
     "bianco/giallo limone",
     "blu chiaro",
     "giallo pastello",
@@ -904,7 +1488,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "roh9dmtv9x48-814"
@@ -969,7 +1552,6 @@
    "default": "nero",
    "da_togliere": [
     "bianco",
-    "bianco naturale",
     "bianco/giallo limone",
     "blu chiaro",
     "giallo pastello",
@@ -1052,7 +1634,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "rpnv6syydug9-814"
@@ -1117,7 +1698,6 @@
    "default": "nero",
    "da_togliere": [
     "bianco",
-    "bianco naturale",
     "bianco/giallo limone",
     "blu chiaro",
     "giallo pastello",
@@ -1200,7 +1780,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "rpchukqkagkn-814"
@@ -1235,6 +1814,96 @@
    "sellable": "rpchun7dq1lm-1459"
   },
   {
+   "titolo": "Il nonno mi vizia – Body Neonato Regalo Nonni",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rql1kjt3ibvo-560"
+  },
+  {
+   "titolo": "Il nonno mi vizia – Body Neonato Regalo Nonni",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rql1klk524va-560"
+  },
+  {
+   "titolo": "Il nonno mi vizia – Body Neonato Regalo Nonni",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "rql1kjt3ibvo-816"
+  },
+  {
+   "titolo": "Il nonno mi vizia – Body Neonato Regalo Nonni",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "rql1klk524va-816"
+  },
+  {
+   "titolo": "Il nonno mi vizia – Body Neonato Regalo Nonni",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rql1kjt3ibvo-814"
+  },
+  {
+   "titolo": "Il nonno mi vizia – Body Neonato Regalo Nonni",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rql1klk524va-814"
+  },
+  {
    "titolo": "La Mia Prima Festa del Papà 2027 – Body Neonato",
    "prodotto": "Bavaglino ecologico per neonato",
    "default": "nero",
@@ -1265,7 +1934,6 @@
    "default": "nero",
    "da_togliere": [
     "bianco",
-    "bianco naturale",
     "bianco/giallo limone",
     "blu chiaro",
     "giallo pastello",
@@ -1348,7 +2016,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "rpnvsq8mlci5-814"
@@ -1426,7 +2093,6 @@
    "default": "nero",
    "da_togliere": [
     "bianco",
-    "bianco naturale",
     "bianco/giallo limone",
     "blu chiaro",
     "giallo pastello",
@@ -1516,7 +2182,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "rpnw5a0i1caq-814"
@@ -1561,7 +2226,6 @@
    "default": "nero",
    "da_togliere": [
     "bianco",
-    "bianco naturale",
     "bianco/giallo limone",
     "blu chiaro",
     "giallo pastello",
@@ -1644,7 +2308,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "rpckar81roga-814"
@@ -1677,6 +2340,186 @@
     "trasparente lucido"
    ],
    "sellable": "rpckatei4qso-1459"
+  },
+  {
+   "titolo": "La mia prima Festa della mamma 2027 – Body Neonato",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rql0dkvwb170-560"
+  },
+  {
+   "titolo": "La mia prima Festa della mamma 2027 – Body Neonato",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rql0dl5ngsjd-560"
+  },
+  {
+   "titolo": "La mia prima Festa della mamma 2027 – Body Neonato",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "rql0dkvwb170-816"
+  },
+  {
+   "titolo": "La mia prima Festa della mamma 2027 – Body Neonato",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "rql0dl5ngsjd-816"
+  },
+  {
+   "titolo": "La mia prima Festa della mamma 2027 – Body Neonato",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rql0dkvwb170-814"
+  },
+  {
+   "titolo": "La mia prima Festa della mamma 2027 – Body Neonato",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rql0dl5ngsjd-814"
+  },
+  {
+   "titolo": "La nonna mi vizia – Body Neonato Regalo Nonna",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rqpkj4d94btm-560"
+  },
+  {
+   "titolo": "La nonna mi vizia – Body Neonato Regalo Nonna",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rql1tphh5vfn-560"
+  },
+  {
+   "titolo": "La nonna mi vizia – Body Neonato Regalo Nonna",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "rqpkj4d94btm-816"
+  },
+  {
+   "titolo": "La nonna mi vizia – Body Neonato Regalo Nonna",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "rql1tphh5vfn-816"
+  },
+  {
+   "titolo": "La nonna mi vizia – Body Neonato Regalo Nonna",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rqpkj4d94btm-814"
+  },
+  {
+   "titolo": "La nonna mi vizia – Body Neonato Regalo Nonna",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rql1tphh5vfn-814"
   },
   {
    "titolo": "Mamma Leonessa – Maglietta Coordinata Mamma",
@@ -1745,11 +2588,24 @@
   {
    "titolo": "Mamma di Maschi – Modalità Sopravvivenza ON",
    "prodotto": "Borsa di stoffa",
+   "default": "nero",
+   "da_togliere": [
+    "azalea",
+    "bianco",
+    "celeste",
+    "natura"
+   ],
+   "sellable": "rou3eqtljfca-56"
+  },
+  {
+   "titolo": "Mamma di Maschi – Modalità Sopravvivenza ON",
+   "prodotto": "Borsa di stoffa",
    "default": "bianco",
    "da_togliere": [
     "abete",
     "blu royal",
     "grigio grafite",
+    "nero",
     "rosso borgogna"
    ],
    "sellable": "rou3eqtuc5r8-56"
@@ -1840,7 +2696,6 @@
    "default": "nero",
    "da_togliere": [
     "bianco",
-    "bianco naturale",
     "bianco/giallo limone",
     "blu chiaro",
     "giallo pastello",
@@ -1923,7 +2778,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "rq0ehjaj6snj-814"
@@ -1988,7 +2842,6 @@
    "default": "nero",
    "da_togliere": [
     "bianco",
-    "bianco naturale",
     "bianco/giallo limone",
     "blu chiaro",
     "giallo pastello",
@@ -2049,7 +2902,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "roh800piwoho-814"
@@ -2542,7 +3394,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "rojbsuc98yyn-814"
@@ -2676,7 +3527,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "rojd54fxiue4-814"
@@ -2977,7 +3827,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "roh9dcpsv0sy-814"
@@ -3017,7 +3866,6 @@
    "default": "nero",
    "da_togliere": [
     "bianco",
-    "bianco naturale",
     "bianco/giallo limone",
     "blu chiaro",
     "giallo pastello",
@@ -3076,7 +3924,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "roh9deveb7xd-814"
@@ -3130,7 +3977,6 @@
    "default": "nero",
    "da_togliere": [
     "bianco",
-    "bianco naturale",
     "bianco/giallo limone",
     "blu chiaro",
     "giallo pastello",
@@ -3168,7 +4014,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "rommplbayfrq-814"
@@ -3209,7 +4054,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "romoee1001tn-814"
@@ -3279,7 +4123,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "romtlcckohfq-814"
@@ -3349,7 +4192,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "roqbuwms7cpx-814"
@@ -3419,7 +4261,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "roqd6azn0p6a-814"
@@ -3489,7 +4330,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "rou1uoaajisn-814"
@@ -3617,7 +4457,6 @@
    "default": "nero",
    "da_togliere": [
     "bianco",
-    "bianco naturale",
     "bianco/giallo limone",
     "blu chiaro",
     "giallo pastello",
@@ -3678,7 +4517,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "rommpluu59c7-814"
@@ -3748,7 +4586,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "romoebqs3cnf-814"
@@ -3818,7 +4655,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "roqazno50x09-814"
@@ -3908,7 +4744,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "roqchqv2v91b-814"
@@ -3958,7 +4793,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "rou0zzwvzp9h-814"
@@ -4028,7 +4862,6 @@
     "grigio-azzurro",
     "lavanda",
     "malva",
-    "rosa",
     "rosa/pois bianchi"
    ],
    "sellable": "rou2pslxm4jh-814"
@@ -4061,6 +4894,96 @@
     "trasparente lucido"
    ],
    "sellable": "rou2pulc19co-1459"
+  },
+  {
+   "titolo": "Un anno da leone – Body Primo Compleanno",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo pastello",
+    "grigio melange",
+    "rosa",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rql18y7z3ssu-560"
+  },
+  {
+   "titolo": "Un anno da leone – Body Primo Compleanno",
+   "prodotto": "Body Premium a maniche corte per neonati",
+   "default": "bianco",
+   "da_togliere": [
+    "Body Premium a maniche corte per neonati  menta ",
+    "blu navy",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso"
+   ],
+   "sellable": "rql18y1ioga3-560"
+  },
+  {
+   "titolo": "Un anno da leone – Body Primo Compleanno",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "blu chiaro",
+    "grigio melange",
+    "malva",
+    "rosa"
+   ],
+   "sellable": "rql18y7z3ssu-816"
+  },
+  {
+   "titolo": "Un anno da leone – Body Primo Compleanno",
+   "prodotto": "Body ecologico per neonato a manica lunga",
+   "default": "bianco",
+   "da_togliere": [
+    "blu navy",
+    "nero"
+   ],
+   "sellable": "rql18y1ioga3-816"
+  },
+  {
+   "titolo": "Un anno da leone – Body Primo Compleanno",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "nero",
+   "da_togliere": [
+    "bianco",
+    "bianco naturale",
+    "bianco/giallo limone",
+    "blu chiaro",
+    "giallo sole",
+    "grigio melange",
+    "grigio-azzurro",
+    "lavanda",
+    "malva",
+    "rosa/pois bianchi"
+   ],
+   "sellable": "rql18y7z3ssu-814"
+  },
+  {
+   "titolo": "Un anno da leone – Body Primo Compleanno",
+   "prodotto": "Maglietta ecologica premium per bambini",
+   "default": "bianco",
+   "da_togliere": [
+    "Maglietta ecologica premium per bambini arancione ",
+    "Maglietta ecologica premium per bambini blu jeans ",
+    "Maglietta ecologica premium per bambini menta ",
+    "antracite melange",
+    "blu navy",
+    "blu royal",
+    "borgogna",
+    "kaki",
+    "navy/cuori multicolore",
+    "nero",
+    "rosso",
+    "verde"
+   ],
+   "sellable": "rql18y1ioga3-814"
   },
   {
    "titolo": "Zia Loading 2027 – Maglietta Zia",

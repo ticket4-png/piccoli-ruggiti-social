@@ -1,7 +1,7 @@
 {
  "mesi": {
   "2026-11": 8,
-  "2026-12": 40
+  "2026-12": 48
  },
  "clip": {
   "leoncino-ruggito-1": {
@@ -45,6 +45,18 @@
    "modello": "veo-3.1-fast-generate-001",
    "secondi": 8,
    "alle": "2026-12-06T18:44+00:00"
+  },
+  "gemelli-7": {
+   "esito": "errore",
+   "errore": "bloccato dai filtri: [\"1 videos were filtered out because they violated Vertex AI's usage guidelines. You will not be charged for blocked videos. Try rephrasing the prompt. If you think this was an error, send feedback. Support codes: 17301594\"]",
+   "alle": "2026-12-13T18:42+00:00"
+  },
+  "zia-folle-8": {
+   "esito": "ok",
+   "file": "media/generati/zia-folle-8.mp4",
+   "modello": "veo-3.1-fast-generate-001",
+   "secondi": 8,
+   "alle": "2026-12-13T18:43+00:00"
   }
  }
 }
