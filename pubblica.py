@@ -117,14 +117,51 @@ def ig_post(ig_id, urls, testo):
         c = chiama("POST", f"{ig_id}/media", media_type="CAROUSEL",
                    children=",".join(figli), caption=testo)["id"]
     ig_attendi(c)
-    return chiama("POST", f"{ig_id}/media_publish", creation_id=c)["id"]
+    return ig_pubblica(ig_id, c)
+
+
+def ig_pubblica(ig_id, container_id):
+    """media_publish; se Meta risponde con un errore ma il contenitore risulta
+    già pubblicato (succede con 'Application request limit reached'), non è un errore."""
+    try:
+        return chiama("POST", f"{ig_id}/media_publish", creation_id=container_id)["id"]
+    except ErroreMeta as e:
+        time.sleep(20)
+        try:
+            st = chiama("GET", container_id, fields="status_code")
+        except ErroreMeta:
+            raise e
+        if st.get("status_code") == "PUBLISHED":
+            print(f"media_publish ha dato errore ({e}) ma il contenitore risulta PUBLISHED")
+            return f"container:{container_id}"
+        raise
+
+
+def ig_gia_pubblicato(ig_id, testo, da):
+    """Cerca tra gli ultimi post IG uno con la stessa didascalia pubblicato dopo 'da':
+    evita i doppioni quando un tentativo precedente è andato a buon fine nonostante l'errore."""
+    if not testo:
+        return None
+    try:
+        r = chiama("GET", f"{ig_id}/media", fields="id,caption,timestamp", limit=10)
+    except ErroreMeta:
+        return None
+    inizio = testo.strip()[:80]
+    for m in r.get("data", []):
+        try:
+            t = datetime.strptime(m.get("timestamp", ""), "%Y-%m-%dT%H:%M:%S%z")
+        except ValueError:
+            continue
+        if t >= da - timedelta(minutes=5) and (m.get("caption") or "").strip()[:80] == inizio:
+            return m["id"]
+    return None
 
 
 def ig_reel(ig_id, url, testo):
     c = chiama("POST", f"{ig_id}/media", media_type="REELS", video_url=url,
                caption=testo, share_to_feed="true")["id"]
     ig_attendi(c, secondi=600)
-    return chiama("POST", f"{ig_id}/media_publish", creation_id=c)["id"]
+    return ig_pubblica(ig_id, c)
 
 
 def ig_storia(ig_id, url):
@@ -134,7 +171,7 @@ def ig_storia(ig_id, url):
     else:
         c = chiama("POST", f"{ig_id}/media", image_url=url, media_type="STORIES")["id"]
         ig_attendi(c)
-    return chiama("POST", f"{ig_id}/media_publish", creation_id=c)["id"]
+    return ig_pubblica(ig_id, c)
 
 
 # ---------------------------------------------------------------- Facebook
@@ -421,7 +458,13 @@ def passaggio(cal, stato, problemi, page_id, ig_id):
                 salva_stato(stato)
                 continue
             try:
-                mid = pubblica_voce(v, canale, page_id, ig_id)
+                mid = None
+                if canale == "instagram" and s.get("tentativi") and v.get("tipo") != "storia":
+                    mid = ig_gia_pubblicato(ig_id, v.get("testo", ""), quando)
+                    if mid:
+                        print(f"GIA' PUBBLICATO {v['id']} {canale}: trovato {mid}, niente doppione")
+                if not mid:
+                    mid = pubblica_voce(v, canale, page_id, ig_id)
                 s.clear()
                 s.update(esito="pubblicato", id=mid, alle=datetime.now(ROMA).isoformat(timespec="minutes"))
                 print(f"OK {v['id']} {canale} -> {mid}")
