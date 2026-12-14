@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T21:15+01:00",
+ "aggiornato": "2026-12-14T10:00+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -344,6 +344,15 @@
     "impressions": 2,
     "ctr": 0,
     "position": 7
+   },
+   {
+    "keys": [
+     "2026-12-12"
+    ],
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
    }
   ],
   "query": [],
@@ -368,15 +377,13 @@
   }
  },
  "merchant": {
-  "prodotti_totali": 4359,
+  "prodotti_totali": 4422,
   "stati": {
-   "ELIGIBLE": 4347,
-   "PENDING": 8,
-   "NOT_ELIGIBLE_OR_DISAPPROVED": 4
+   "ELIGIBLE": 4413,
+   "PENDING": 9
   },
   "problemi_principali": {
-   "image_link_pending_crawl": 8,
-   "image_link_internal_error": 4
+   "image_link_pending_crawl": 9
   },
   "prestazioni_per_giorno": {},
   "clic_28g": 0,
