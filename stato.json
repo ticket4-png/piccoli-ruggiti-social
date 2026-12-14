@@ -515,5 +515,16 @@
    "id": "1561005292492304",
    "alle": "2026-12-13T20:30+01:00"
   }
+ },
+ "2026-12-14-post-battesimo": {
+  "instagram": {
+   "tentativi": 1,
+   "ultimo_errore": "Application request limit reached (codice 4/2207051)"
+  },
+  "facebook": {
+   "esito": "pubblicato",
+   "id": "1381882278350926_122118615747547312",
+   "alle": "2026-12-14T12:45+01:00"
+  }
  }
 }
