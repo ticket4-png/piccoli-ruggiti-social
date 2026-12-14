@@ -539,5 +539,16 @@
    "id": "27921011444263824",
    "alle": "2026-12-14T18:31+01:00"
   }
+ },
+ "2026-12-14-storia": {
+  "instagram": {
+   "tentativi": 1,
+   "ultimo_errore": "Media ID is not available (codice 9007/2207027)"
+  },
+  "facebook": {
+   "esito": "pubblicato",
+   "id": "983736394616640",
+   "alle": "2026-12-14T20:30+01:00"
+  }
  }
 }
