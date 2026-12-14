@@ -518,8 +518,9 @@
  },
  "2026-12-14-post-battesimo": {
   "instagram": {
-   "tentativi": 2,
-   "ultimo_errore": "Application request limit reached (codice 4/2207051)"
+   "tentativi": 3,
+   "ultimo_errore": "Application request limit reached (codice 4/2207051)",
+   "esito": "fallito"
   },
   "facebook": {
    "esito": "pubblicato",
