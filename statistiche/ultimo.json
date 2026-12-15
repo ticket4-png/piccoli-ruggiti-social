@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T21:15+01:00",
+ "aggiornato": "2026-12-15T15:59+01:00",
  "facebook": {
   "pagina": "Piccoli Ruggiti",
   "follower": 0,
@@ -27,6 +27,18 @@
    ]
   },
   "post": [
+   {
+    "data": "2026-12-15T11:31:57+0000",
+    "testo": "Nonno loading... 80% 🦁 Magliette e felpe per nonni e zii che aspettano un nipoti",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/1522621896426555/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
    {
     "data": "2026-12-14T17:31:38+0000",
     "testo": "Mangio, dormo, ruggisco, ripeto 😴🦁 La routine di ogni piccolo leone, su body e m",
@@ -186,16 +198,6 @@
     "post_clicks": 0,
     "reel_blue_reels_play_count": 0,
     "reel_fb_reels_total_plays": 0
-   },
-   {
-    "data": "2026-12-06T11:45:37+0000",
-    "testo": "Zia, zio, nonna in arrivo nel 2027? 🍼 Magliette, felpe e tazze \"loading\" da abbi",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/122107463697547312/posts/122115482175547312",
-    "post_media_view": 2,
-    "post_clicks": 1
    }
   ]
  },
@@ -203,8 +205,20 @@
   "account": "piccoliruggiti",
   "follower": 1,
   "seguiti": 0,
-  "post_totali": 34,
+  "post_totali": 33,
   "post": [
+   {
+    "data": "2026-12-15T11:31:20+0000",
+    "tipo": "REELS",
+    "testo": "Nonno loading... 80% 🦁 Magliette e felpe per nonni e zii che aspettano un nipoti",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/Dg97RJeJ7HX/",
+    "reach": 12,
+    "saved": 0,
+    "shares": 0,
+    "views": 13
+   },
    {
     "data": "2026-12-14T17:31:08+0000",
     "tipo": "REELS",
@@ -212,30 +226,6 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/Dg7_po4Bz_z/",
-    "reach": 0,
-    "saved": 0,
-    "shares": 0,
-    "views": 0
-   },
-   {
-    "data": "2026-12-14T12:16:24+0000",
-    "tipo": "FEED",
-    "testo": "Un regalo da ricordare per il Battesimo 🕊️ Body neonato e maglietta \"Il mio Batt",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/p/Dg7braJAM0-/",
-    "reach": 0,
-    "saved": 0,
-    "shares": 0,
-    "views": 0
-   },
-   {
-    "data": "2026-12-14T12:00:56+0000",
-    "tipo": "FEED",
-    "testo": "Un regalo da ricordare per il Battesimo 🕊️ Body neonato e maglietta \"Il mio Batt",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/p/Dg7Z6GgkXRZ/",
     "reach": 0,
     "saved": 0,
     "shares": 0,
@@ -260,7 +250,7 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/Dg4quhgTnX1/",
-    "reach": 184,
+    "reach": 185,
     "saved": 0,
     "shares": 0,
     "views": 188
@@ -384,6 +374,18 @@
     "saved": 0,
     "shares": 0,
     "views": 3
+   },
+   {
+    "data": "2026-12-06T19:45:34+0000",
+    "tipo": "REELS",
+    "testo": "Zia loading... 80% 🦁 Magliette e felpe per zii e nonni in arrivo nel 2027.\n\n🏷️ -",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/DgnorYLuW_o/",
+    "reach": 11,
+    "saved": 0,
+    "shares": 0,
+    "views": 11
    }
   ]
  },

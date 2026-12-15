@@ -23,3 +23,4 @@ data,ga_utenti_ieri,ga_sessioni_ieri,sc_clic_28g,sc_impressioni_28g,merchant_pro
 2026-12-12,1,1,0,0,4359,"{""ELIGIBLE"": 4347, ""PENDING"": 8, ""NOT_ELIGIBLE_OR_DISAPPROVED"": 4}",0,0
 2026-12-13,,,0,2,4359,"{""ELIGIBLE"": 4347, ""PENDING"": 8, ""NOT_ELIGIBLE_OR_DISAPPROVED"": 4}",0,0
 2026-12-14,,,0,2,4422,"{""ELIGIBLE"": 4413, ""PENDING"": 9}",0,0
+2026-12-15,,,0,2,4422,"{""ELIGIBLE"": 4420, ""PENDING"": 1, ""NOT_ELIGIBLE_OR_DISAPPROVED"": 1}",0,0
