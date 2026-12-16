@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-15T21:15+01:00",
+ "aggiornato": "2026-12-16T10:13+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -115,20 +115,11 @@
  "search_console": {
   "totale_28g": {
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 4,
    "ctr": 0,
-   "position": 7
+   "position": 6.25
   },
   "per_giorno": [
-   {
-    "keys": [
-     "2026-11-17"
-    ],
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
    {
     "keys": [
      "2026-11-18"
@@ -362,18 +353,36 @@
     "impressions": 0,
     "ctr": 0,
     "position": 0
+   },
+   {
+    "keys": [
+     "2026-12-14"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 5.5
    }
   ],
   "query": [],
   "pagine": [
    {
     "keys": [
+     "https://piccoli-ruggiti.myspreadshop.it/la+mia+prima+pasqua+2027+body+neonato-A32a20093096451cf?sellable=rpwdyqeiyzf3-814"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 5
+   },
+   {
+    "keys": [
      "https://piccoli-ruggiti.myspreadshop.it/promoted+to+big+brother+2027+baby+announcement-A328f8e01ee3d55ab?sellable=roh9dcypazzf-1434"
     ],
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 3,
     "ctr": 0,
-    "position": 7
+    "position": 6.666666666666667
    }
   ],
   "home_indicizzazione": {
