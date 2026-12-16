@@ -580,5 +580,16 @@
    "id": "1421283809874885",
    "alle": "2026-12-15T20:30+01:00"
   }
+ },
+ "2026-12-16-post-loading": {
+  "instagram": {
+   "tentativi": 1,
+   "ultimo_errore": "Application request limit reached (codice 4/2207051)"
+  },
+  "facebook": {
+   "esito": "pubblicato",
+   "id": "1381882278350926_122119367451547312",
+   "alle": "2026-12-16T12:46+01:00"
+  }
  }
 }
