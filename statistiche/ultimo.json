@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T02:25+01:00",
+ "aggiornato": "2026-12-17T21:15+01:00",
  "facebook": {
   "pagina": "Piccoli Ruggiti",
   "follower": 0,
@@ -27,6 +27,18 @@
    ]
   },
   "post": [
+   {
+    "data": "2026-12-17T11:31:39+0000",
+    "testo": "Regali di nascita per il 2027 🍼 Body e magliette in cotone bio con il leoncino: ",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/29565443683114455/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
    {
     "data": "2026-12-16T17:31:03+0000",
     "testo": "Annuncialo a Natale 🎄🦁 \"Nonni, siete pronti? Arrivo nel 2027\": il body per dare ",
@@ -186,16 +198,6 @@
     "post_clicks": 0,
     "reel_blue_reels_play_count": 0,
     "reel_fb_reels_total_plays": 0
-   },
-   {
-    "data": "2026-12-08T11:45:42+0000",
-    "testo": "Il suo primo Natale 🎄 Body \"Il mio primo Natale 2026\": aggiungi il nome con Pers",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/122107463697547312/posts/122116274343547312",
-    "post_media_view": 0,
-    "post_clicks": 0
    }
   ]
  },
@@ -203,8 +205,20 @@
   "account": "piccoliruggiti",
   "follower": 1,
   "seguiti": 0,
-  "post_totali": 35,
+  "post_totali": 36,
   "post": [
+   {
+    "data": "2026-12-17T11:31:02+0000",
+    "tipo": "REELS",
+    "testo": "Regali di nascita per il 2027 🍼 Body e magliette in cotone bio con il leoncino: ",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/DhDE07eBzaS/",
+    "reach": 3,
+    "saved": 0,
+    "shares": 0,
+    "views": 3
+   },
    {
     "data": "2026-12-16T17:30:35+0000",
     "tipo": "REELS",
@@ -212,10 +226,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DhBJLhGotBI/",
-    "reach": 1,
+    "reach": 2,
     "saved": 0,
     "shares": 0,
-    "views": 1
+    "views": 2
    },
    {
     "data": "2026-12-16T11:45:32+0000",
@@ -372,18 +386,6 @@
     "saved": 0,
     "shares": 0,
     "views": 7
-   },
-   {
-    "data": "2026-12-08T11:45:29+0000",
-    "tipo": "FEED",
-    "testo": "Il suo primo Natale 🎄 Body \"Il mio primo Natale 2026\": aggiungi il nome con Pers",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/p/Dgr7XvCDHQC/",
-    "reach": 0,
-    "saved": 0,
-    "shares": 0,
-    "views": 0
    }
   ]
  },

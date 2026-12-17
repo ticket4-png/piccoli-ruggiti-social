@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T02:26+01:00",
+ "aggiornato": "2026-12-17T21:16+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -32,16 +32,26 @@
     "activeUsers": 1,
     "sessions": 1,
     "screenPageViews": 23
+   },
+   {
+    "date": "20261217",
+    "activeUsers": 1,
+    "sessions": 1,
+    "screenPageViews": 4
    }
   ],
   "sorgenti_7g": [
    {
     "sessionSourceMedium": "(direct) / (none)",
-    "sessions": 2,
-    "activeUsers": 1
+    "sessions": 3,
+    "activeUsers": 2
    }
   ],
   "citta_7g": [
+   {
+    "city": "Avellino",
+    "activeUsers": 1
+   },
    {
     "city": "Naples",
     "activeUsers": 1
@@ -55,12 +65,16 @@
    {
     "deviceCategory": "desktop",
     "activeUsers": 1
+   },
+   {
+    "deviceCategory": "mobile",
+    "activeUsers": 1
    }
   ],
   "pagine_7g": [
    {
     "pageTitle": "tracking iframe for shop 1597242",
-    "screenPageViews": 18
+    "screenPageViews": 19
    },
    {
     "pageTitle": "Piccoli Ruggiti | Spreadshop",
@@ -79,6 +93,10 @@
     "screenPageViews": 3
    },
    {
+    "pageTitle": "La Mia Prima Pasqua 2027 – Body Neonato Body Premium a maniche corte per neonati | Spreadshop",
+    "screenPageViews": 3
+   },
+   {
     "pageTitle": "La nonna mi vizia – Body Neonato Regalo Nonna Body Premium a maniche corte per neonati | Spreadshop",
     "screenPageViews": 3
    },
@@ -93,24 +111,20 @@
    {
     "pageTitle": "Vuoi essere il mio padrino? – Body Battesimo Body Premium a maniche corte per neonati | Spreadshop",
     "screenPageViews": 3
-   },
-   {
-    "pageTitle": "Vuoi essere la mia madrina? – Body Battesimo Body Premium a maniche corte per neonati | Spreadshop",
-    "screenPageViews": 3
    }
   ],
   "eventi_7g": [
    {
     "eventName": "page_view",
-    "eventCount": 65
+    "eventCount": 69
    },
    {
     "eventName": "view_item",
-    "eventCount": 37
+    "eventCount": 40
    },
    {
     "eventName": "scroll",
-    "eventCount": 18
+    "eventCount": 19
    },
    {
     "eventName": "view_item_list",
@@ -118,7 +132,11 @@
    },
    {
     "eventName": "session_start",
-    "eventCount": 2
+    "eventCount": 3
+   },
+   {
+    "eventName": "first_visit",
+    "eventCount": 1
    }
   ]
  },
@@ -363,6 +381,15 @@
     "impressions": 2,
     "ctr": 0,
     "position": 5.5
+   },
+   {
+    "keys": [
+     "2026-12-15"
+    ],
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
    }
   ],
   "query": [],
@@ -398,14 +425,16 @@
  "merchant": {
   "prodotti_totali": 4422,
   "stati": {
-   "ELIGIBLE": 4421,
-   "NOT_ELIGIBLE_OR_DISAPPROVED": 1
+   "ELIGIBLE": 4422
   },
-  "problemi_principali": {
-   "image_link_internal_error": 1
+  "problemi_principali": {},
+  "prestazioni_per_giorno": {
+   "2026-12-17": {
+    "clic": 1,
+    "impressioni": 34
+   }
   },
-  "prestazioni_per_giorno": {},
-  "clic_28g": 0,
-  "impressioni_28g": 0
+  "clic_28g": 1,
+  "impressioni_28g": 34
  }
 }
