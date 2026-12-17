@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T21:15+01:00",
+ "aggiornato": "2026-12-17T02:26+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -26,16 +26,26 @@
     "activeUsers": 1,
     "sessions": 1,
     "screenPageViews": 42
+   },
+   {
+    "date": "20261216",
+    "activeUsers": 1,
+    "sessions": 1,
+    "screenPageViews": 23
    }
   ],
   "sorgenti_7g": [
    {
     "sessionSourceMedium": "(direct) / (none)",
-    "sessions": 1,
+    "sessions": 2,
     "activeUsers": 1
    }
   ],
   "citta_7g": [
+   {
+    "city": "Naples",
+    "activeUsers": 1
+   },
    {
     "city": "Rome",
     "activeUsers": 1
@@ -50,7 +60,11 @@
   "pagine_7g": [
    {
     "pageTitle": "tracking iframe for shop 1597242",
-    "screenPageViews": 12
+    "screenPageViews": 18
+   },
+   {
+    "pageTitle": "Piccoli Ruggiti | Spreadshop",
+    "screenPageViews": 10
    },
    {
     "pageTitle": "6 mesi da leone – Body Neonato Mesiversario Body Premium a maniche corte per neonati | Spreadshop",
@@ -69,10 +83,6 @@
     "screenPageViews": 3
    },
    {
-    "pageTitle": "Piccoli Ruggiti | Spreadshop",
-    "screenPageViews": 3
-   },
-   {
     "pageTitle": "Un anno da leone – Body Primo Compleanno Body Premium a maniche corte per neonati | Spreadshop",
     "screenPageViews": 3
    },
@@ -81,34 +91,34 @@
     "screenPageViews": 3
    },
    {
-    "pageTitle": "Gemello 1 – Body Gemelli Body Premium a maniche corte per neonati | Spreadshop",
-    "screenPageViews": 2
+    "pageTitle": "Vuoi essere il mio padrino? – Body Battesimo Body Premium a maniche corte per neonati | Spreadshop",
+    "screenPageViews": 3
    },
    {
-    "pageTitle": "Il nonno mi vizia – Body Neonato Regalo Nonni Body Premium a maniche corte per neonati | Spreadshop",
-    "screenPageViews": 2
+    "pageTitle": "Vuoi essere la mia madrina? – Body Battesimo Body Premium a maniche corte per neonati | Spreadshop",
+    "screenPageViews": 3
    }
   ],
   "eventi_7g": [
    {
     "eventName": "page_view",
-    "eventCount": 42
+    "eventCount": 65
    },
    {
     "eventName": "view_item",
-    "eventCount": 27
+    "eventCount": 37
    },
    {
     "eventName": "scroll",
-    "eventCount": 12
-   },
-   {
-    "eventName": "session_start",
-    "eventCount": 1
+    "eventCount": 18
    },
    {
     "eventName": "view_item_list",
-    "eventCount": 1
+    "eventCount": 5
+   },
+   {
+    "eventName": "session_start",
+    "eventCount": 2
    }
   ]
  },
@@ -120,15 +130,6 @@
    "position": 6.25
   },
   "per_giorno": [
-   {
-    "keys": [
-     "2026-11-18"
-    ],
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
    {
     "keys": [
      "2026-11-19"
