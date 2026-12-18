@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T00:39+01:00",
+ "aggiornato": "2026-12-18T21:15+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -142,15 +142,6 @@
    "position": 6.25
   },
   "per_giorno": [
-   {
-    "keys": [
-     "2026-11-19"
-    ],
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
    {
     "keys": [
      "2026-11-20"
@@ -384,6 +375,15 @@
     "impressions": 0,
     "ctr": 0,
     "position": 0
+   },
+   {
+    "keys": [
+     "2026-12-16"
+    ],
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
    }
   ],
   "query": [],
@@ -426,9 +426,13 @@
    "2026-12-17": {
     "clic": 1,
     "impressioni": 34
+   },
+   "2026-12-18": {
+    "clic": 0,
+    "impressioni": 31
    }
   },
   "clic_28g": 1,
-  "impressioni_28g": 34
+  "impressioni_28g": 65
  }
 }

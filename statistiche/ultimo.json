@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T00:39+01:00",
+ "aggiornato": "2026-12-18T21:15+01:00",
  "facebook": {
   "pagina": "Piccoli Ruggiti",
   "follower": 0,
@@ -27,6 +27,18 @@
    ]
   },
   "post": [
+   {
+    "data": "2026-12-18T11:31:07+0000",
+    "testo": "Dormire? Non è nei miei piani 🦁🌙 Il body per chi fa le ore piccole (e per i geni",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/1793655402105765/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
    {
     "data": "2026-12-17T11:31:39+0000",
     "testo": "Regali di nascita per il 2027 🍼 Body e magliette in cotone bio con il leoncino: ",
@@ -186,18 +198,6 @@
     "post_clicks": 0,
     "reel_blue_reels_play_count": 0,
     "reel_fb_reels_total_plays": 0
-   },
-   {
-    "data": "2026-12-08T17:31:32+0000",
-    "testo": "Buon Natale dalla famiglia Leone 🎄🦁 Body, magliette e felpe per tutta la famigli",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/reel/1192660996848028/",
-    "post_media_view": 0,
-    "post_clicks": 0,
-    "reel_blue_reels_play_count": 0,
-    "reel_fb_reels_total_plays": 0
    }
   ]
  },
@@ -205,8 +205,20 @@
   "account": "piccoliruggiti",
   "follower": 1,
   "seguiti": 0,
-  "post_totali": 36,
+  "post_totali": 37,
   "post": [
+   {
+    "data": "2026-12-18T11:30:34+0000",
+    "tipo": "REELS",
+    "testo": "Dormire? Non è nei miei piani 🦁🌙 Il body per chi fa le ore piccole (e per i geni",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/DhFpkVDOmel/",
+    "reach": 6,
+    "saved": 0,
+    "shares": 0,
+    "views": 7
+   },
    {
     "data": "2026-12-17T11:31:02+0000",
     "tipo": "REELS",
@@ -374,18 +386,6 @@
     "saved": 0,
     "shares": 0,
     "views": 1
-   },
-   {
-    "data": "2026-12-08T17:31:01+0000",
-    "tipo": "REELS",
-    "testo": "Buon Natale dalla famiglia Leone 🎄🦁 Body, magliette e felpe per tutta la famigli",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/reel/Dgsi3oKOQK0/",
-    "reach": 6,
-    "saved": 0,
-    "shares": 0,
-    "views": 7
    }
   ]
  },
