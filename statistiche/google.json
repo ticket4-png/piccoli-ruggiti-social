@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-18T21:15+01:00",
+ "aggiornato": "2026-12-19T00:44+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
-   {
-    "date": "20261204",
-    "activeUsers": 2,
-    "sessions": 2,
-    "screenPageViews": 23
-   },
    {
     "date": "20261205",
     "activeUsers": 1,
@@ -37,7 +31,7 @@
   "sorgenti_7g": [
    {
     "sessionSourceMedium": "(direct) / (none)",
-    "sessions": 3,
+    "sessions": 2,
     "activeUsers": 2
    }
   ],
@@ -48,10 +42,6 @@
    },
    {
     "city": "Naples",
-    "activeUsers": 1
-   },
-   {
-    "city": "Rome",
     "activeUsers": 1
    }
   ],
@@ -67,66 +57,54 @@
   ],
   "pagine_7g": [
    {
-    "pageTitle": "tracking iframe for shop 1597242",
-    "screenPageViews": 19
-   },
-   {
     "pageTitle": "Piccoli Ruggiti | Spreadshop",
-    "screenPageViews": 10
+    "screenPageViews": 7
    },
    {
-    "pageTitle": "6 mesi da leone – Body Neonato Mesiversario Body Premium a maniche corte per neonati | Spreadshop",
-    "screenPageViews": 3
-   },
-   {
-    "pageTitle": "Dormire? Non è nei miei piani – Body Neonato Body Premium a maniche corte per neonati | Spreadshop",
-    "screenPageViews": 3
-   },
-   {
-    "pageTitle": "Gemello 2 – Body Gemelli Body Premium a maniche corte per neonati | Spreadshop",
-    "screenPageViews": 3
+    "pageTitle": "tracking iframe for shop 1597242",
+    "screenPageViews": 7
    },
    {
     "pageTitle": "La Mia Prima Pasqua 2027 – Body Neonato Body Premium a maniche corte per neonati | Spreadshop",
     "screenPageViews": 3
    },
    {
-    "pageTitle": "La nonna mi vizia – Body Neonato Regalo Nonna Body Premium a maniche corte per neonati | Spreadshop",
-    "screenPageViews": 3
-   },
-   {
-    "pageTitle": "Un anno da leone – Body Primo Compleanno Body Premium a maniche corte per neonati | Spreadshop",
-    "screenPageViews": 3
-   },
-   {
-    "pageTitle": "Un anno da leone – Body Primo Compleanno Maglietta ecologica premium per bambini | Spreadshop",
-    "screenPageViews": 3
-   },
-   {
     "pageTitle": "Vuoi essere il mio padrino? – Body Battesimo Body Premium a maniche corte per neonati | Spreadshop",
     "screenPageViews": 3
+   },
+   {
+    "pageTitle": "Vuoi essere la mia madrina? – Body Battesimo Body Premium a maniche corte per neonati | Spreadshop",
+    "screenPageViews": 3
+   },
+   {
+    "pageTitle": "Ho la madrina più bella del mondo – Body Battesimo Body Premium a maniche corte per neonati | Spreadshop",
+    "screenPageViews": 2
+   },
+   {
+    "pageTitle": "Il mio padrino è il più forte – Body Battesimo Body Premium a maniche corte per neonati | Spreadshop",
+    "screenPageViews": 2
    }
   ],
   "eventi_7g": [
    {
     "eventName": "page_view",
-    "eventCount": 69
+    "eventCount": 27
    },
    {
     "eventName": "view_item",
-    "eventCount": 40
+    "eventCount": 13
    },
    {
     "eventName": "scroll",
-    "eventCount": 19
+    "eventCount": 7
    },
    {
     "eventName": "view_item_list",
-    "eventCount": 5
+    "eventCount": 4
    },
    {
     "eventName": "session_start",
-    "eventCount": 3
+    "eventCount": 2
    },
    {
     "eventName": "first_visit",
@@ -417,11 +395,14 @@
   }
  },
  "merchant": {
-  "prodotti_totali": 4422,
+  "prodotti_totali": 4826,
   "stati": {
-   "ELIGIBLE": 4422
+   "ELIGIBLE": 4823,
+   "PENDING": 3
   },
-  "problemi_principali": {},
+  "problemi_principali": {
+   "image_link_pending_crawl": 3
+  },
   "prestazioni_per_giorno": {
    "2026-12-17": {
     "clic": 1,
@@ -429,10 +410,10 @@
    },
    "2026-12-18": {
     "clic": 0,
-    "impressioni": 31
+    "impressioni": 36
    }
   },
   "clic_28g": 1,
-  "impressioni_28g": 65
+  "impressioni_28g": 70
  }
 }
