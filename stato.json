@@ -664,5 +664,16 @@
    "id": "1927076831810690",
    "alle": "2026-12-18T20:30+01:00"
   }
+ },
+ "2026-12-19-post-nonni": {
+  "instagram": {
+   "tentativi": 1,
+   "ultimo_errore": "Application request limit reached (codice 4/2207051)"
+  },
+  "facebook": {
+   "esito": "pubblicato",
+   "id": "1381882278350926_122120462475547312",
+   "alle": "2026-12-19T12:46+01:00"
+  }
  }
 }
