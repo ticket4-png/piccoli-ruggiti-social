@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-19T21:15+01:00",
+ "aggiornato": "2026-12-20T00:04+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
-   {
-    "date": "20261205",
-    "activeUsers": 1,
-    "sessions": 1,
-    "screenPageViews": 13
-   },
    {
     "date": "20261211",
     "activeUsers": 1,
@@ -432,10 +426,10 @@
    },
    "2026-12-19": {
     "clic": 0,
-    "impressioni": 23
+    "impressioni": 24
    }
   },
   "clic_28g": 1,
-  "impressioni_28g": 93
+  "impressioni_28g": 94
  }
 }
