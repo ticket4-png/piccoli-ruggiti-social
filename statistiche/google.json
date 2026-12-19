@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T00:44+01:00",
+ "aggiornato": "2026-12-19T21:15+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -114,21 +114,12 @@
  },
  "search_console": {
   "totale_28g": {
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 6.25
+   "clicks": 1,
+   "impressions": 6,
+   "ctr": 0.16666666666666666,
+   "position": 6.333333333333333
   },
   "per_giorno": [
-   {
-    "keys": [
-     "2026-11-20"
-    ],
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
    {
     "keys": [
      "2026-11-21"
@@ -362,10 +353,37 @@
     "impressions": 0,
     "ctr": 0,
     "position": 0
+   },
+   {
+    "keys": [
+     "2026-12-17"
+    ],
+    "clicks": 1,
+    "impressions": 2,
+    "ctr": 0.5,
+    "position": 6.5
    }
   ],
   "query": [],
   "pagine": [
+   {
+    "keys": [
+     "https://piccoli-ruggiti.myspreadshop.it/la+mia+prima+pasqua+2027+body+neonato-A329eefe927482682?sellable=rpnw5a0i1caq-560"
+    ],
+    "clicks": 1,
+    "impressions": 1,
+    "ctr": 1,
+    "position": 7
+   },
+   {
+    "keys": [
+     "https://piccoli-ruggiti.myspreadshop.it/annuncio+gravidanza+nonni+2027+body+neonato-A329cc3c909c247f1?sellable=rphvee87hdyp-816"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 6
+   },
    {
     "keys": [
      "https://piccoli-ruggiti.myspreadshop.it/la+mia+prima+pasqua+2027+body+neonato-A32a20093096451cf?sellable=rpwdyqeiyzf3-814"
@@ -411,9 +429,13 @@
    "2026-12-18": {
     "clic": 0,
     "impressioni": 36
+   },
+   "2026-12-19": {
+    "clic": 0,
+    "impressioni": 23
    }
   },
   "clic_28g": 1,
-  "impressioni_28g": 70
+  "impressioni_28g": 93
  }
 }
