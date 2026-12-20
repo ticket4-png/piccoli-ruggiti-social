@@ -712,5 +712,15 @@
    "id": "2074463963253257",
    "alle": "2026-12-20T11:30+01:00"
   }
+ },
+ "2026-12-20-post-mangio-dormo-ruggisco": {
+  "instagram": {
+   "tentativi": 1,
+   "ultimo_errore": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (codice 190/460)"
+  },
+  "facebook": {
+   "tentativi": 1,
+   "ultimo_errore": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (codice 190/460)"
+  }
  }
 }
