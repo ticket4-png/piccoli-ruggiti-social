@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T00:04+01:00",
+ "aggiornato": "2026-12-20T21:15+01:00",
  "facebook": {
   "pagina": "Piccoli Ruggiti",
   "follower": 0,
@@ -27,6 +27,30 @@
    ]
   },
   "post": [
+   {
+    "data": "2026-12-20T19:51:49+0000",
+    "testo": "La Famiglia Leone, episodio 1 🦁🍦 La mamma dice \"niente dolci\"... ma la zia folle",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/29404314369262281/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
+   {
+    "data": "2026-12-20T10:31:02+0000",
+    "testo": "Gemelli in arrivo? 👶👶 Gemello 1 e Gemello 2: i body da regalare in coppia, per u",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/2074463963253257/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
    {
     "data": "2026-12-19T17:00:17+0000",
     "testo": "Vuoi essere il mio padrino? 🦁💛 Il modo più dolce per chiederglielo: un body da r",
@@ -172,28 +196,6 @@
     "post_clicks": 0,
     "reel_blue_reels_play_count": 0,
     "reel_fb_reels_total_plays": 0
-   },
-   {
-    "data": "2026-12-10T17:31:44+0000",
-    "testo": "Oggi ultimo giorno per riceverlo a Natale! 🎁 Regali per mamma, papà e futuri non",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/reel/1861013061901627/",
-    "post_media_view": 0,
-    "post_clicks": 0,
-    "reel_blue_reels_play_count": 0,
-    "reel_fb_reels_total_plays": 0
-   },
-   {
-    "data": "2026-12-10T11:46:01+0000",
-    "testo": "Oggi ultimo giorno ⏰ Ordina entro stasera per ricevere i regali a Natale: annunc",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/122107463697547312/posts/122117139099547312",
-    "post_media_view": 0,
-    "post_clicks": 0
    }
   ]
  },
@@ -201,8 +203,32 @@
   "account": "piccoliruggiti",
   "follower": 1,
   "seguiti": 0,
-  "post_totali": 39,
+  "post_totali": 41,
   "post": [
+   {
+    "data": "2026-12-20T19:51:22+0000",
+    "tipo": "REELS",
+    "testo": "La Famiglia Leone, episodio 1 🦁🍦 La mamma dice \"niente dolci\"... ma la zia folle",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/DhLseDSPNSx/",
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0
+   },
+   {
+    "data": "2026-12-20T10:30:32+0000",
+    "tipo": "REELS",
+    "testo": "Gemelli in arrivo? 👶👶 Gemello 1 e Gemello 2: i body da regalare in coppia, per u",
+    "like": 1,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/DhKsSvIhc_d/",
+    "reach": 10,
+    "saved": 0,
+    "shares": 0,
+    "views": 10
+   },
    {
     "data": "2026-12-19T17:00:11+0000",
     "tipo": "FEED",
@@ -222,10 +248,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/p/DhIQHC8GuPq/",
-    "reach": 0,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
-    "views": 0
+    "views": 1
    },
    {
     "data": "2026-12-18T11:30:34+0000",
@@ -358,30 +384,6 @@
     "saved": 0,
     "shares": 0,
     "views": 46
-   },
-   {
-    "data": "2026-12-10T17:31:11+0000",
-    "tipo": "REELS",
-    "testo": "Oggi ultimo giorno per riceverlo a Natale! 🎁 Regali per mamma, papà e futuri non",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/reel/Dgxsef0MrO_/",
-    "reach": 3,
-    "saved": 0,
-    "shares": 0,
-    "views": 3
-   },
-   {
-    "data": "2026-12-10T11:45:47+0000",
-    "tipo": "FEED",
-    "testo": "Oggi ultimo giorno ⏰ Ordina entro stasera per ricevere i regali a Natale: annunc",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/p/DgxE-8IjCjk/",
-    "reach": 0,
-    "saved": 0,
-    "shares": 0,
-    "views": 0
    }
   ]
  },
