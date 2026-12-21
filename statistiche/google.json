@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T00:36+01:00",
+ "aggiornato": "2026-12-21T21:15+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -119,20 +119,11 @@
  "search_console": {
   "totale_28g": {
    "clicks": 1,
-   "impressions": 6,
-   "ctr": 0.16666666666666666,
-   "position": 6.333333333333333
+   "impressions": 9,
+   "ctr": 0.1111111111111111,
+   "position": 6.666666666666667
   },
   "per_giorno": [
-   {
-    "keys": [
-     "2026-11-22"
-    ],
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
    {
     "keys": [
      "2026-11-23"
@@ -366,6 +357,15 @@
     "impressions": 0,
     "ctr": 0,
     "position": 0
+   },
+   {
+    "keys": [
+     "2026-12-19"
+    ],
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 7.333333333333333
    }
   ],
   "query": [],
@@ -384,9 +384,9 @@
      "https://piccoli-ruggiti.myspreadshop.it/annuncio+gravidanza+nonni+2027+body+neonato-A329cc3c909c247f1?sellable=rphvee87hdyp-816"
     ],
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 6
+    "position": 7.5
    },
    {
     "keys": [
@@ -402,9 +402,18 @@
      "https://piccoli-ruggiti.myspreadshop.it/promoted+to+big+brother+2027+baby+announcement-A328f8e01ee3d55ab?sellable=roh9dcypazzf-1434"
     ],
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 4,
     "ctr": 0,
-    "position": 6.666666666666667
+    "position": 6.75
+   },
+   {
+    "keys": [
+     "https://piccoli-ruggiti.myspreadshop.it/zio+loading+2027+maglietta+zio-A32a205dfe7c498c8?sellable=rpwg13m4yhfs-6"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 6
    }
   ],
   "home_indicizzazione": {
@@ -412,7 +421,7 @@
    "coverageState": "Inviata e indicizzata",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED",
-   "lastCrawlTime": "2026-11-20T23:17:35Z",
+   "lastCrawlTime": "2026-12-20T23:39:58Z",
    "pageFetchState": "SUCCESSFUL"
   }
  },
@@ -437,9 +446,13 @@
    "2026-12-19": {
     "clic": 0,
     "impressioni": 53
+   },
+   "2026-12-21": {
+    "clic": 0,
+    "impressioni": 21
    }
   },
   "clic_28g": 1,
-  "impressioni_28g": 123
+  "impressioni_28g": 144
  }
 }

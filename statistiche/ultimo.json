@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T00:36+01:00",
+ "aggiornato": "2026-12-21T21:15+01:00",
  "facebook": {
   "pagina": "Piccoli Ruggiti",
   "follower": 0,
@@ -27,6 +27,38 @@
    ]
   },
   "post": [
+   {
+    "data": "2026-12-21T17:00:17+0000",
+    "testo": "Vuoi essere la mia madrina? 🤍 Una scatola, un body e una domanda che fa emoziona",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/122107463697547312/posts/122121265923547312",
+    "post_media_view": 0,
+    "post_clicks": 0
+   },
+   {
+    "data": "2026-12-21T11:31:20+0000",
+    "testo": "Nonni, ammettetelo 😄 Il nonno mi vizia, la nonna pure, e poi c'è la zia folle. I",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/29423565027338243/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
+   {
+    "data": "2026-12-21T09:30:16+0000",
+    "testo": "Mangio, dormo, ruggisco, ripeto 🍼😴🦁 La routine di ogni piccolo leone, stampata s",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/122107463697547312/posts/122121079095547312",
+    "post_media_view": 0,
+    "post_clicks": 0
+   },
    {
     "data": "2026-12-20T19:51:49+0000",
     "testo": "La Famiglia Leone, episodio 1 🦁🍦 La mamma dice \"niente dolci\"... ma la zia folle",
@@ -162,40 +194,6 @@
     "post_clicks": 0,
     "reel_blue_reels_play_count": 0,
     "reel_fb_reels_total_plays": 0
-   },
-   {
-    "data": "2026-12-12T17:31:09+0000",
-    "testo": "Comando io (e lo sanno tutti) 👑🦁 Il body per il piccolo re di casa.\n\n🏷️ -20% su ",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/reel/3711181222362655/",
-    "post_media_view": 0,
-    "post_clicks": 0,
-    "reel_blue_reels_play_count": 0,
-    "reel_fb_reels_total_plays": 0
-   },
-   {
-    "data": "2026-12-12T11:46:06+0000",
-    "testo": "Body divertenti per piccoli capi 👑 \"Comando io (e lo sanno tutti)\" e \"Mangio, do",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/122107463697547312/posts/122117933505547312",
-    "post_media_view": 0,
-    "post_clicks": 0
-   },
-   {
-    "data": "2026-12-11T11:31:55+0000",
-    "testo": "Mangio, dormo, ruggisco, ripeto 🦁 La giornata di ogni piccolo leone, su un body ",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/reel/1851138746215590/",
-    "post_media_view": 0,
-    "post_clicks": 0,
-    "reel_blue_reels_play_count": 0,
-    "reel_fb_reels_total_plays": 0
    }
   ]
  },
@@ -203,8 +201,44 @@
   "account": "piccoliruggiti",
   "follower": 1,
   "seguiti": 0,
-  "post_totali": 41,
+  "post_totali": 44,
   "post": [
+   {
+    "data": "2026-12-21T17:00:11+0000",
+    "tipo": "FEED",
+    "testo": "Vuoi essere la mia madrina? 🤍 Una scatola, un body e una domanda che fa emoziona",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/p/DhN9tyqlpq5/",
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0
+   },
+   {
+    "data": "2026-12-21T11:30:53+0000",
+    "tipo": "REELS",
+    "testo": "Nonni, ammettetelo 😄 Il nonno mi vizia, la nonna pure, e poi c'è la zia folle. I",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/DhNX_DXyZ8c/",
+    "reach": 9,
+    "saved": 0,
+    "shares": 0,
+    "views": 9
+   },
+   {
+    "data": "2026-12-21T09:30:10+0000",
+    "tipo": "FEED",
+    "testo": "Mangio, dormo, ruggisco, ripeto 🍼😴🦁 La routine di ogni piccolo leone, stampata s",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/p/DhNKN9MlO-9/",
+    "reach": 1,
+    "saved": 0,
+    "shares": 0,
+    "views": 1
+   },
    {
     "data": "2026-12-20T19:51:22+0000",
     "tipo": "REELS",
@@ -212,10 +246,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DhLseDSPNSx/",
-    "reach": 119,
+    "reach": 122,
     "saved": 0,
     "shares": 0,
-    "views": 132
+    "views": 134
    },
    {
     "data": "2026-12-20T10:30:32+0000",
@@ -224,10 +258,10 @@
     "like": 1,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DhKsSvIhc_d/",
-    "reach": 14,
+    "reach": 15,
     "saved": 0,
     "shares": 0,
-    "views": 14
+    "views": 16
    },
    {
     "data": "2026-12-19T17:00:11+0000",
@@ -236,10 +270,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/p/DhI0ICAmqIk/",
-    "reach": 1,
+    "reach": 2,
     "saved": 0,
     "shares": 0,
-    "views": 1
+    "views": 2
    },
    {
     "data": "2026-12-19T11:45:33+0000",
@@ -248,10 +282,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/p/DhIQHC8GuPq/",
-    "reach": 1,
+    "reach": 2,
     "saved": 0,
     "shares": 0,
-    "views": 1
+    "views": 2
    },
    {
     "data": "2026-12-18T11:30:34+0000",
@@ -348,42 +382,6 @@
     "saved": 0,
     "shares": 0,
     "views": 188
-   },
-   {
-    "data": "2026-12-12T17:30:37+0000",
-    "tipo": "REELS",
-    "testo": "Comando io (e lo sanno tutti) 👑🦁 Il body per il piccolo re di casa.\n\n🏷️ -20% su ",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/reel/Dg22AAnieOI/",
-    "reach": 5,
-    "saved": 0,
-    "shares": 0,
-    "views": 7
-   },
-   {
-    "data": "2026-12-12T11:45:50+0000",
-    "tipo": "FEED",
-    "testo": "Body divertenti per piccoli capi 👑 \"Comando io (e lo sanno tutti)\" e \"Mangio, do",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/p/Dg2OlziDGMU/",
-    "reach": 1,
-    "saved": 0,
-    "shares": 0,
-    "views": 2
-   },
-   {
-    "data": "2026-12-11T11:31:24+0000",
-    "tipo": "REELS",
-    "testo": "Mangio, dormo, ruggisco, ripeto 🦁 La giornata di ogni piccolo leone, su un body ",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/reel/DgzoGoFMorg/",
-    "reach": 45,
-    "saved": 0,
-    "shares": 0,
-    "views": 46
    }
   ]
  },
