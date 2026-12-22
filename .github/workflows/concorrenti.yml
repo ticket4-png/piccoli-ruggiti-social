@@ -1,0 +1,26 @@
+name: Ricerca concorrenti (sola lettura)
+on:
+  workflow_dispatch:
+    inputs:
+      profili:
+        description: "Nomi utente Instagram separati da spazio"
+        required: true
+permissions:
+  contents: read
+jobs:
+  leggi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          GRAPH_VERSION: ${{ vars.GRAPH_VERSION }}
+          MEDIA_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/main/media
+          PROFILI: ${{ inputs.profili }}
+        run: python concorrenti.py
