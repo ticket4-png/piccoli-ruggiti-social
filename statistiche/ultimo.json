@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T03:10+01:00",
+ "aggiornato": "2026-12-22T21:15+01:00",
  "facebook": {
   "pagina": "Piccoli Ruggiti",
   "follower": 0,
@@ -7,7 +7,7 @@
   "insights": {
    "page_media_view": [
     0,
-    0
+    2
    ],
    "page_views_total": [
     0,
@@ -27,6 +27,38 @@
    ]
   },
   "post": [
+   {
+    "data": "2026-12-22T17:31:00+0000",
+    "testo": "Ho una zia folle (e la adoro) 😎💜 Tagga la zia che lo merita!\n\n👉 Negozio: https:/",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/1218685070489718/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
+   {
+    "data": "2026-12-22T15:30:22+0000",
+    "testo": "Dormire? Non è nei miei piani 🌙⏰ Per i genitori che conoscono bene le notti in b",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/122107463697547312/posts/122121588837547312",
+    "post_media_view": 0,
+    "post_clicks": 0
+   },
+   {
+    "data": "2026-12-22T11:45:46+0000",
+    "testo": "Doppia festa in arrivo? 💛 Body Gemello 1 e Gemello 2, coordinati per le prime fo",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/122107463697547312/posts/122121530265547312",
+    "post_media_view": 0,
+    "post_clicks": 0
+   },
    {
     "data": "2026-12-21T17:00:17+0000",
     "testo": "Vuoi essere la mia madrina? 🤍 Una scatola, un body e una domanda che fa emoziona",
@@ -160,40 +192,6 @@
     "post_clicks": 0,
     "reel_blue_reels_play_count": 0,
     "reel_fb_reels_total_plays": 0
-   },
-   {
-    "data": "2026-12-14T17:31:38+0000",
-    "testo": "Mangio, dormo, ruggisco, ripeto 😴🦁 La routine di ogni piccolo leone, su body e m",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/reel/27921011444263824/",
-    "post_media_view": 0,
-    "post_clicks": 0,
-    "reel_blue_reels_play_count": 0,
-    "reel_fb_reels_total_plays": 0
-   },
-   {
-    "data": "2026-12-14T11:45:29+0000",
-    "testo": "Un regalo da ricordare per il Battesimo 🕊️ Body neonato e maglietta \"Il mio Batt",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/122107463697547312/posts/122118615747547312",
-    "post_media_view": 0,
-    "post_clicks": 0
-   },
-   {
-    "data": "2026-12-13T10:30:56+0000",
-    "testo": "Il mio Battesimo 🕊️ Body e maglietta eleganti con il leoncino tra i rami d'ulivo",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/reel/2699920324104890/",
-    "post_media_view": 0,
-    "post_clicks": 0,
-    "reel_blue_reels_play_count": 0,
-    "reel_fb_reels_total_plays": 0
    }
   ]
  },
@@ -201,8 +199,44 @@
   "account": "piccoliruggiti",
   "follower": 1,
   "seguiti": 0,
-  "post_totali": 44,
+  "post_totali": 47,
   "post": [
+   {
+    "data": "2026-12-22T17:30:31+0000",
+    "tipo": "REELS",
+    "testo": "Ho una zia folle (e la adoro) 😎💜 Tagga la zia che lo merita!\n\n👉 Link in bio\n\n#zi",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/DhQl8tuAq-b/",
+    "reach": 1,
+    "saved": 0,
+    "shares": 0,
+    "views": 1
+   },
+   {
+    "data": "2026-12-22T15:30:16+0000",
+    "tipo": "FEED",
+    "testo": "Dormire? Non è nei miei piani 🌙⏰ Per i genitori che conoscono bene le notti in b",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/p/DhQYNnfJXc-/",
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0
+   },
+   {
+    "data": "2026-12-22T11:45:35+0000",
+    "tipo": "FEED",
+    "testo": "Doppia festa in arrivo? 💛 Body Gemello 1 e Gemello 2, coordinati per le prime fo",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/p/DhP-gHUmphS/",
+    "reach": 1,
+    "saved": 0,
+    "shares": 0,
+    "views": 3
+   },
    {
     "data": "2026-12-21T17:00:11+0000",
     "tipo": "FEED",
@@ -222,10 +256,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DhNX_DXyZ8c/",
-    "reach": 39,
+    "reach": 87,
     "saved": 0,
     "shares": 0,
-    "views": 38
+    "views": 87
    },
    {
     "data": "2026-12-21T09:30:10+0000",
@@ -346,42 +380,6 @@
     "saved": 0,
     "shares": 0,
     "views": 15
-   },
-   {
-    "data": "2026-12-14T17:31:08+0000",
-    "tipo": "REELS",
-    "testo": "Mangio, dormo, ruggisco, ripeto 😴🦁 La routine di ogni piccolo leone, su body e m",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/reel/Dg7_po4Bz_z/",
-    "reach": 1,
-    "saved": 0,
-    "shares": 0,
-    "views": 1
-   },
-   {
-    "data": "2026-12-14T11:45:20+0000",
-    "tipo": "FEED",
-    "testo": "Un regalo da ricordare per il Battesimo 🕊️ Body neonato e maglietta \"Il mio Batt",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/p/Dg7YHyRDisJ/",
-    "reach": 1,
-    "saved": 0,
-    "shares": 0,
-    "views": 1
-   },
-   {
-    "data": "2026-12-13T10:30:22+0000",
-    "tipo": "REELS",
-    "testo": "Il mio Battesimo 🕊️ Body e maglietta eleganti con il leoncino tra i rami d'ulivo",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/reel/Dg4quhgTnX1/",
-    "reach": 185,
-    "saved": 0,
-    "shares": 0,
-    "views": 188
    }
   ]
  },
