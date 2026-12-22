@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T21:15+01:00",
+ "aggiornato": "2026-12-22T03:10+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -119,20 +119,11 @@
  "search_console": {
   "totale_28g": {
    "clicks": 1,
-   "impressions": 9,
-   "ctr": 0.1111111111111111,
-   "position": 6.666666666666667
+   "impressions": 10,
+   "ctr": 0.1,
+   "position": 6.9
   },
   "per_giorno": [
-   {
-    "keys": [
-     "2026-11-23"
-    ],
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
    {
     "keys": [
      "2026-11-24"
@@ -366,6 +357,15 @@
     "impressions": 3,
     "ctr": 0,
     "position": 7.333333333333333
+   },
+   {
+    "keys": [
+     "2026-12-20"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 9
    }
   ],
   "query": [],
@@ -396,6 +396,15 @@
     "impressions": 1,
     "ctr": 0,
     "position": 5
+   },
+   {
+    "keys": [
+     "https://piccoli-ruggiti.myspreadshop.it/promossa+sorella+maggiore+2027+annuncio+nascita-A32904cfaa3fc2349?sellable=rojbsuc37znt-1459"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 9
    },
    {
     "keys": [
