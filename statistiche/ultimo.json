@@ -1,13 +1,13 @@
 {
- "aggiornato": "2026-12-23T01:30+01:00",
+ "aggiornato": "2026-12-23T21:15+01:00",
  "facebook": {
   "pagina": "Piccoli Ruggiti",
   "follower": 0,
   "mi_piace": 0,
   "insights": {
    "page_media_view": [
-    0,
-    2
+    2,
+    0
    ],
    "page_views_total": [
     0,
@@ -27,6 +27,40 @@
    ]
   },
   "post": [
+   {
+    "data": "2026-12-23T18:31:16+0000",
+    "testo": "La Famiglia Leone, episodio 2 🦁🍭 Il nonno, appena la mamma si gira. Mandalo al n",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/1646756633363490/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
+   {
+    "data": "2026-12-23T17:00:19+0000",
+    "testo": "Promosso a papà 2027 ⭐ Un'idea per annunciare la gravidanza durante le feste: lu",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/122107463697547312/posts/122121874419547312",
+    "post_media_view": 0,
+    "post_clicks": 0
+   },
+   {
+    "data": "2026-12-23T11:31:02+0000",
+    "testo": "Un anno da leone 🎂🦁 Il body per il primo compleanno, e per i mesiversari c'è anc",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/30068306239448920/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
    {
     "data": "2026-12-22T17:31:00+0000",
     "testo": "Ho una zia folle (e la adoro) 😎💜 Tagga la zia che lo merita!\n\n👉 Negozio: https:/",
@@ -158,40 +192,6 @@
     "post_clicks": 0,
     "reel_blue_reels_play_count": 0,
     "reel_fb_reels_total_plays": 0
-   },
-   {
-    "data": "2026-12-16T17:31:03+0000",
-    "testo": "Annuncialo a Natale 🎄🦁 \"Nonni, siete pronti? Arrivo nel 2027\": il body per dare ",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/reel/1879977703331850/",
-    "post_media_view": 0,
-    "post_clicks": 0,
-    "reel_blue_reels_play_count": 0,
-    "reel_fb_reels_total_plays": 0
-   },
-   {
-    "data": "2026-12-16T11:46:06+0000",
-    "testo": "Nonni e zii in arrivo nel 2027? ⏳ Magliette, felpe e tazze \"loading\" per tutta l",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/122107463697547312/posts/122119367451547312",
-    "post_media_view": 0,
-    "post_clicks": 0
-   },
-   {
-    "data": "2026-12-15T11:31:57+0000",
-    "testo": "Nonno loading... 80% 🦁 Magliette e felpe per nonni e zii che aspettano un nipoti",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/reel/1522621896426555/",
-    "post_media_view": 0,
-    "post_clicks": 0,
-    "reel_blue_reels_play_count": 0,
-    "reel_fb_reels_total_plays": 0
    }
   ]
  },
@@ -199,8 +199,44 @@
   "account": "piccoliruggiti",
   "follower": 1,
   "seguiti": 0,
-  "post_totali": 47,
+  "post_totali": 50,
   "post": [
+   {
+    "data": "2026-12-23T18:30:38+0000",
+    "tipo": "REELS",
+    "testo": "La Famiglia Leone, episodio 2 🦁🍭 Il nonno, appena la mamma si gira. Mandalo al n",
+    "like": 2,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/DhTRnBBqRpE/",
+    "reach": 114,
+    "saved": 0,
+    "shares": 0,
+    "views": 133
+   },
+   {
+    "data": "2026-12-23T17:00:14+0000",
+    "tipo": "FEED",
+    "testo": "Promosso a papà 2027 ⭐ Un'idea per annunciare la gravidanza durante le feste: lu",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/p/DhTHTgWjZ4G/",
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0
+   },
+   {
+    "data": "2026-12-23T11:30:31+0000",
+    "tipo": "REELS",
+    "testo": "Un anno da leone 🎂🦁 Il body per il primo compleanno, e per i mesiversari c'è anc",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/DhShizKJVcv/",
+    "reach": 1,
+    "saved": 0,
+    "shares": 0,
+    "views": 3
+   },
    {
     "data": "2026-12-22T17:30:31+0000",
     "tipo": "REELS",
@@ -208,10 +244,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DhQl8tuAq-b/",
-    "reach": 4,
+    "reach": 12,
     "saved": 0,
     "shares": 0,
-    "views": 4
+    "views": 13
    },
    {
     "data": "2026-12-22T15:30:16+0000",
@@ -256,10 +292,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DhNX_DXyZ8c/",
-    "reach": 87,
+    "reach": 88,
     "saved": 0,
     "shares": 0,
-    "views": 87
+    "views": 88
    },
    {
     "data": "2026-12-21T09:30:10+0000",
@@ -280,10 +316,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DhLseDSPNSx/",
-    "reach": 122,
+    "reach": 123,
     "saved": 0,
     "shares": 0,
-    "views": 134
+    "views": 135
    },
    {
     "data": "2026-12-20T10:30:32+0000",
@@ -292,10 +328,10 @@
     "like": 1,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DhKsSvIhc_d/",
-    "reach": 15,
+    "reach": 16,
     "saved": 0,
     "shares": 0,
-    "views": 16
+    "views": 17
    },
    {
     "data": "2026-12-19T17:00:11+0000",
@@ -328,10 +364,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DhFpkVDOmel/",
-    "reach": 7,
+    "reach": 8,
     "saved": 0,
     "shares": 0,
-    "views": 8
+    "views": 9
    },
    {
     "data": "2026-12-17T11:31:02+0000",
@@ -340,46 +376,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DhDE07eBzaS/",
-    "reach": 4,
+    "reach": 5,
     "saved": 0,
     "shares": 0,
-    "views": 4
-   },
-   {
-    "data": "2026-12-16T17:30:35+0000",
-    "tipo": "REELS",
-    "testo": "Annuncialo a Natale 🎄🦁 \"Nonni, siete pronti? Arrivo nel 2027\": il body per dare ",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/reel/DhBJLhGotBI/",
-    "reach": 2,
-    "saved": 0,
-    "shares": 0,
-    "views": 2
-   },
-   {
-    "data": "2026-12-16T11:45:32+0000",
-    "tipo": "FEED",
-    "testo": "Nonni e zii in arrivo nel 2027? ⏳ Magliette, felpe e tazze \"loading\" per tutta l",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/p/DhAhu9sG6WW/",
-    "reach": 1,
-    "saved": 0,
-    "shares": 0,
-    "views": 1
-   },
-   {
-    "data": "2026-12-15T11:31:20+0000",
-    "tipo": "REELS",
-    "testo": "Nonno loading... 80% 🦁 Magliette e felpe per nonni e zii che aspettano un nipoti",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/reel/Dg97RJeJ7HX/",
-    "reach": 14,
-    "saved": 0,
-    "shares": 0,
-    "views": 15
+    "views": 5
    }
   ]
  },
