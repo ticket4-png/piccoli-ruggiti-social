@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T21:16+01:00",
+ "aggiornato": "2026-12-23T01:31+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -26,22 +26,28 @@
     "activeUsers": 1,
     "sessions": 1,
     "screenPageViews": 3
+   },
+   {
+    "date": "20261222",
+    "activeUsers": 1,
+    "sessions": 1,
+    "screenPageViews": 4
    }
   ],
   "sorgenti_7g": [
    {
     "sessionSourceMedium": "(direct) / (none)",
-    "sessions": 3,
+    "sessions": 4,
     "activeUsers": 3
    }
   ],
   "citta_7g": [
    {
-    "city": "Avellino",
-    "activeUsers": 1
+    "city": "Formello",
+    "activeUsers": 2
    },
    {
-    "city": "Formello",
+    "city": "Avellino",
     "activeUsers": 1
    },
    {
@@ -62,11 +68,11 @@
   "pagine_7g": [
    {
     "pageTitle": "Piccoli Ruggiti | Spreadshop",
-    "screenPageViews": 9
+    "screenPageViews": 12
    },
    {
     "pageTitle": "tracking iframe for shop 1597242",
-    "screenPageViews": 8
+    "screenPageViews": 9
    },
    {
     "pageTitle": "La Mia Prima Pasqua 2027 – Body Neonato Body Premium a maniche corte per neonati | Spreadshop",
@@ -92,7 +98,7 @@
   "eventi_7g": [
    {
     "eventName": "page_view",
-    "eventCount": 30
+    "eventCount": 34
    },
    {
     "eventName": "view_item",
@@ -100,15 +106,15 @@
    },
    {
     "eventName": "scroll",
-    "eventCount": 8
+    "eventCount": 9
    },
    {
     "eventName": "view_item_list",
-    "eventCount": 4
+    "eventCount": 7
    },
    {
     "eventName": "session_start",
-    "eventCount": 3
+    "eventCount": 4
    },
    {
     "eventName": "first_visit",
@@ -124,15 +130,6 @@
    "position": 6.9
   },
   "per_giorno": [
-   {
-    "keys": [
-     "2026-11-24"
-    ],
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
    {
     "keys": [
      "2026-11-25"
@@ -437,12 +434,9 @@
  "merchant": {
   "prodotti_totali": 4827,
   "stati": {
-   "ELIGIBLE": 4824,
-   "PENDING": 3
+   "ELIGIBLE": 4827
   },
-  "problemi_principali": {
-   "image_link_pending_crawl": 3
-  },
+  "problemi_principali": {},
   "prestazioni_per_giorno": {
    "2026-12-17": {
     "clic": 1,
