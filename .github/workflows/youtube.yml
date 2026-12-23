@@ -6,6 +6,10 @@ on:
         description: "Solo prova, senza caricare"
         type: boolean
         default: true
+      controllo:
+        description: "Controlla solo il collegamento al canale"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -24,7 +28,7 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python youtube.py ${{ inputs.prova && '--prova' || '' }}
+        run: python youtube.py ${{ inputs.controllo && '--controllo' || (inputs.prova && '--prova' || '') }}
       - name: Salva lo stato
         if: always()
         run: |

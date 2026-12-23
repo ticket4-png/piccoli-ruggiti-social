@@ -9,6 +9,8 @@ import requests
 
 ROMA = ZoneInfo("Europe/Rome")
 STATO = "youtube_stato.json"
+CANALE = "UC0wfK4yLMFR-Cb4PytKujGg"  # Piccoli Ruggiti: si carica solo qui
+FILE = {"2026-12-20-reel-famiglia-leone-ep1": "2026-12-famiglia-leone/ep1-zia-gelato-musica.mp4"}
 NEGOZIO = "https://piccoli-ruggiti.myspreadshop.it/?utm_source=youtube&utm_medium=social&utm_campaign="
 
 
@@ -44,11 +46,22 @@ def token():
     return r.json()["access_token"]
 
 
+def controlla_canale(tok):
+    r = requests.get("https://www.googleapis.com/youtube/v3/channels", timeout=60,
+                     params={"part": "snippet", "mine": "true"}, headers={"Authorization": f"Bearer {tok}"})
+    if r.status_code != 200:
+        sys.exit(f"Lettura canale fallita: {r.status_code} {r.text[:300]}")
+    ids = {c["id"]: c["snippet"]["title"] for c in r.json().get("items", [])}
+    if CANALE not in ids:
+        sys.exit(f"Canale sbagliato: il collegamento punta a {list(ids.values())}. Nessun video caricato.")
+    print("Canale collegato:", ids[CANALE])
+
+
 def carica(tok, v, titolo, desc, tag, quando):
     stato = {"selfDeclaredMadeForKids": False, "privacyStatus": "public"}
     if quando > datetime.now(timezone.utc) + timedelta(minutes=10):
         stato.update(privacyStatus="private", publishAt=quando.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
-    file = os.path.join("media", v["immagini"][0]); peso = os.path.getsize(file)
+    file = os.path.join("media", FILE.get(v["id"], v["immagini"][0])); peso = os.path.getsize(file)
     h = {"Authorization": f"Bearer {tok}"}
     r = requests.post("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
                       headers={**h, "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(peso)}, timeout=60,
@@ -70,6 +83,10 @@ def main():
     if not prova and not all(os.environ.get(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")):
         print("YouTube non ancora collegato: niente da fare."); return
     tok = None if prova else token()
+    if tok:
+        controlla_canale(tok)
+    if "--controllo" in sys.argv:
+        return
     errori = 0
     for v in voci:
         quando = datetime.strptime(v["quando"], "%Y-%m-%d %H:%M").replace(tzinfo=ROMA)
