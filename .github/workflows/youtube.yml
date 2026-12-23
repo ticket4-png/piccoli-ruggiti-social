@@ -1,0 +1,38 @@
+name: Episodi su YouTube
+on:
+  workflow_dispatch:
+    inputs:
+      prova:
+        description: "Solo prova, senza caricare"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: youtube
+jobs:
+  carica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python youtube.py ${{ inputs.prova && '--prova' || '' }}
+      - name: Salva lo stato
+        if: always()
+        run: |
+          [ -f youtube_stato.json ] || exit 0
+          git config user.name "piccoli-ruggiti-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add youtube_stato.json
+          git diff --cached --quiet && exit 0
+          git commit -m "stato YouTube"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1
