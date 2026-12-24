@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-24T01:24+01:00",
+ "aggiornato": "2026-12-24T21:15+01:00",
  "facebook": {
   "pagina": "Piccoli Ruggiti",
   "follower": 0,
   "mi_piace": 0,
   "insights": {
    "page_media_view": [
-    2,
+    0,
     0
    ],
    "page_views_total": [
@@ -27,6 +27,28 @@
    ]
   },
   "post": [
+   {
+    "data": "2026-12-24T16:00:21+0000",
+    "testo": "Nonni, siete pronti? Arrivo nel 2027 🎁 Il pacchetto più bello da far aprire ai n",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/122107463697547312/posts/122122181085547312",
+    "post_media_view": 0,
+    "post_clicks": 0
+   },
+   {
+    "data": "2026-12-24T10:31:07+0000",
+    "testo": "Buona Vigilia dalla famiglia Leone 🎄🦁 Grazie a chi ci segue: auguri di cuore a v",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/3615630378609356/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
    {
     "data": "2026-12-23T18:31:16+0000",
     "testo": "La Famiglia Leone, episodio 2 🦁🍭 Il nonno, appena la mamma si gira. Mandalo al n",
@@ -168,30 +190,6 @@
     "link": "https://www.facebook.com/122107463697547312/posts/122120462475547312",
     "post_media_view": 0,
     "post_clicks": 0
-   },
-   {
-    "data": "2026-12-18T11:31:07+0000",
-    "testo": "Dormire? Non è nei miei piani 🦁🌙 Il body per chi fa le ore piccole (e per i geni",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/reel/1793655402105765/",
-    "post_media_view": 0,
-    "post_clicks": 0,
-    "reel_blue_reels_play_count": 0,
-    "reel_fb_reels_total_plays": 0
-   },
-   {
-    "data": "2026-12-17T11:31:39+0000",
-    "testo": "Regali di nascita per il 2027 🍼 Body e magliette in cotone bio con il leoncino: ",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/reel/29565443683114455/",
-    "post_media_view": 0,
-    "post_clicks": 0,
-    "reel_blue_reels_play_count": 0,
-    "reel_fb_reels_total_plays": 0
    }
   ]
  },
@@ -199,8 +197,32 @@
   "account": "piccoliruggiti",
   "follower": 1,
   "seguiti": 0,
-  "post_totali": 50,
+  "post_totali": 52,
   "post": [
+   {
+    "data": "2026-12-24T16:00:15+0000",
+    "tipo": "FEED",
+    "testo": "Nonni, siete pronti? Arrivo nel 2027 🎁 Il pacchetto più bello da far aprire ai n",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/p/DhVlO-roL7o/",
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0
+   },
+   {
+    "data": "2026-12-24T10:30:35+0000",
+    "tipo": "REELS",
+    "testo": "Buona Vigilia dalla famiglia Leone 🎄🦁 Grazie a chi ci segue: auguri di cuore a v",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/DhU_eP7B41_/",
+    "reach": 3,
+    "saved": 0,
+    "shares": 0,
+    "views": 3
+   },
    {
     "data": "2026-12-23T18:30:38+0000",
     "tipo": "REELS",
@@ -208,10 +230,10 @@
     "like": 2,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DhTRnBBqRpE/",
-    "reach": 116,
+    "reach": 121,
     "saved": 0,
     "shares": 0,
-    "views": 133
+    "views": 138
    },
    {
     "data": "2026-12-23T17:00:14+0000",
@@ -353,30 +375,6 @@
     "commenti": 0,
     "link": "https://www.instagram.com/p/DhIQHC8GuPq/",
     "reach": 2,
-    "saved": 0,
-    "shares": 0,
-    "views": 5
-   },
-   {
-    "data": "2026-12-18T11:30:34+0000",
-    "tipo": "REELS",
-    "testo": "Dormire? Non è nei miei piani 🦁🌙 Il body per chi fa le ore piccole (e per i geni",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/reel/DhFpkVDOmel/",
-    "reach": 8,
-    "saved": 0,
-    "shares": 0,
-    "views": 9
-   },
-   {
-    "data": "2026-12-17T11:31:02+0000",
-    "tipo": "REELS",
-    "testo": "Regali di nascita per il 2027 🍼 Body e magliette in cotone bio con il leoncino: ",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/reel/DhDE07eBzaS/",
-    "reach": 5,
     "saved": 0,
     "shares": 0,
     "views": 5

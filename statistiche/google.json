@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T01:25+01:00",
+ "aggiornato": "2026-12-24T21:16+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -45,11 +45,6 @@
     "sessionSourceMedium": "(direct) / (none)",
     "sessions": 5,
     "activeUsers": 3
-   },
-   {
-    "sessionSourceMedium": "(not set)",
-    "sessions": 1,
-    "activeUsers": 1
    }
   ],
   "citta_7g": [
@@ -104,12 +99,12 @@
     "eventCount": 6
    },
    {
-    "eventName": "session_start",
+    "eventName": "scroll",
     "eventCount": 5
    },
    {
-    "eventName": "scroll",
-    "eventCount": 4
+    "eventName": "session_start",
+    "eventCount": 5
    },
    {
     "eventName": "view_item",
@@ -480,9 +475,13 @@
    "2026-12-21": {
     "clic": 0,
     "impressioni": 21
+   },
+   "2026-12-24": {
+    "clic": 0,
+    "impressioni": 33
    }
   },
   "clic_28g": 1,
-  "impressioni_28g": 144
+  "impressioni_28g": 177
  }
 }
