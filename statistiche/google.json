@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T21:16+01:00",
+ "aggiornato": "2026-12-24T01:25+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -32,13 +32,24 @@
     "activeUsers": 1,
     "sessions": 1,
     "screenPageViews": 4
+   },
+   {
+    "date": "20261223",
+    "activeUsers": 1,
+    "sessions": 2,
+    "screenPageViews": 7
    }
   ],
   "sorgenti_7g": [
    {
     "sessionSourceMedium": "(direct) / (none)",
-    "sessions": 4,
+    "sessions": 5,
     "activeUsers": 3
+   },
+   {
+    "sessionSourceMedium": "(not set)",
+    "sessions": 1,
+    "activeUsers": 1
    }
   ],
   "citta_7g": [
@@ -51,7 +62,7 @@
     "activeUsers": 1
    },
    {
-    "city": "Naples",
+    "city": "Rome",
     "activeUsers": 1
    }
   ],
@@ -68,53 +79,41 @@
   "pagine_7g": [
    {
     "pageTitle": "Piccoli Ruggiti | Spreadshop",
-    "screenPageViews": 12
+    "screenPageViews": 8
    },
    {
     "pageTitle": "tracking iframe for shop 1597242",
-    "screenPageViews": 9
+    "screenPageViews": 5
    },
    {
     "pageTitle": "La Mia Prima Pasqua 2027 – Body Neonato Body Premium a maniche corte per neonati | Spreadshop",
     "screenPageViews": 3
    },
    {
-    "pageTitle": "Vuoi essere il mio padrino? – Body Battesimo Body Premium a maniche corte per neonati | Spreadshop",
-    "screenPageViews": 3
-   },
-   {
-    "pageTitle": "Vuoi essere la mia madrina? – Body Battesimo Body Premium a maniche corte per neonati | Spreadshop",
-    "screenPageViews": 3
-   },
-   {
-    "pageTitle": "Ho la madrina più bella del mondo – Body Battesimo Body Premium a maniche corte per neonati | Spreadshop",
-    "screenPageViews": 2
-   },
-   {
-    "pageTitle": "Il mio padrino è il più forte – Body Battesimo Body Premium a maniche corte per neonati | Spreadshop",
+    "pageTitle": "Design Tool | Piccoli Ruggiti | Spreadshop",
     "screenPageViews": 2
    }
   ],
   "eventi_7g": [
    {
     "eventName": "page_view",
-    "eventCount": 34
-   },
-   {
-    "eventName": "view_item",
-    "eventCount": 13
-   },
-   {
-    "eventName": "scroll",
-    "eventCount": 9
+    "eventCount": 18
    },
    {
     "eventName": "view_item_list",
-    "eventCount": 7
+    "eventCount": 6
    },
    {
     "eventName": "session_start",
+    "eventCount": 5
+   },
+   {
+    "eventName": "scroll",
     "eventCount": 4
+   },
+   {
+    "eventName": "view_item",
+    "eventCount": 3
    },
    {
     "eventName": "first_visit",
@@ -125,20 +124,11 @@
  "search_console": {
   "totale_28g": {
    "clicks": 1,
-   "impressions": 10,
-   "ctr": 0.1,
-   "position": 6.9
+   "impressions": 11,
+   "ctr": 0.09090909090909091,
+   "position": 7
   },
   "per_giorno": [
-   {
-    "keys": [
-     "2026-11-25"
-    ],
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
    {
     "keys": [
      "2026-11-26"
@@ -372,9 +362,28 @@
     "impressions": 0,
     "ctr": 0,
     "position": 0
+   },
+   {
+    "keys": [
+     "2026-12-22"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 8
    }
   ],
-  "query": [],
+  "query": [
+   {
+    "keys": [
+     "maglietta vuoi essere la mia madrina"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 8
+   }
+  ],
   "pagine": [
    {
     "keys": [
@@ -423,6 +432,15 @@
    },
    {
     "keys": [
+     "https://piccoli-ruggiti.myspreadshop.it/vuoi+essere+la+mia+madrina+body+battesimo-A32b5c61ccc792c41?productType=814&sellable=rrf6o56w2nnl-814&appearance=1256&src=productFeed&affiliateid=1259915"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 8
+   },
+   {
+    "keys": [
      "https://piccoli-ruggiti.myspreadshop.it/zio+loading+2027+maglietta+zio-A32a205dfe7c498c8?sellable=rpwg13m4yhfs-6"
     ],
     "clicks": 0,
@@ -441,9 +459,9 @@
   }
  },
  "merchant": {
-  "prodotti_totali": 4827,
+  "prodotti_totali": 4765,
   "stati": {
-   "ELIGIBLE": 4827
+   "ELIGIBLE": 4765
   },
   "problemi_principali": {},
   "prestazioni_per_giorno": {
