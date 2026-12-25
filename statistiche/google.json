@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T21:16+01:00",
+ "aggiornato": "2026-12-25T01:17+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -43,18 +43,14 @@
   "sorgenti_7g": [
    {
     "sessionSourceMedium": "(direct) / (none)",
-    "sessions": 5,
-    "activeUsers": 3
+    "sessions": 4,
+    "activeUsers": 2
    }
   ],
   "citta_7g": [
    {
     "city": "Formello",
     "activeUsers": 2
-   },
-   {
-    "city": "Avellino",
-    "activeUsers": 1
    },
    {
     "city": "Rome",
@@ -65,10 +61,6 @@
    {
     "deviceCategory": "desktop",
     "activeUsers": 2
-   },
-   {
-    "deviceCategory": "mobile",
-    "activeUsers": 1
    }
   ],
   "pagine_7g": [
@@ -78,11 +70,7 @@
    },
    {
     "pageTitle": "tracking iframe for shop 1597242",
-    "screenPageViews": 5
-   },
-   {
-    "pageTitle": "La Mia Prima Pasqua 2027 – Body Neonato Body Premium a maniche corte per neonati | Spreadshop",
-    "screenPageViews": 3
+    "screenPageViews": 4
    },
    {
     "pageTitle": "Design Tool | Piccoli Ruggiti | Spreadshop",
@@ -92,7 +80,7 @@
   "eventi_7g": [
    {
     "eventName": "page_view",
-    "eventCount": 18
+    "eventCount": 14
    },
    {
     "eventName": "view_item_list",
@@ -100,19 +88,11 @@
    },
    {
     "eventName": "scroll",
-    "eventCount": 5
+    "eventCount": 4
    },
    {
     "eventName": "session_start",
-    "eventCount": 5
-   },
-   {
-    "eventName": "view_item",
-    "eventCount": 3
-   },
-   {
-    "eventName": "first_visit",
-    "eventCount": 1
+    "eventCount": 4
    }
   ]
  },
@@ -124,15 +104,6 @@
    "position": 7
   },
   "per_giorno": [
-   {
-    "keys": [
-     "2026-11-26"
-    ],
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
    {
     "keys": [
      "2026-11-27"
@@ -366,6 +337,15 @@
     "impressions": 1,
     "ctr": 0,
     "position": 8
+   },
+   {
+    "keys": [
+     "2026-12-23"
+    ],
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
    }
   ],
   "query": [
