@@ -1170,19 +1170,6 @@
   "testo": ""
  },
  {
-  "id": "2026-12-28-post-fratello-maggiore",
-  "quando": "2026-12-28 11:30",
-  "tipo": "post",
-  "canali": [
-   "instagram",
-   "facebook"
-  ],
-  "immagini": [
-   "2026-12-capodanno/p28.jpg"
-  ],
-  "testo": "Promosso a fratello maggiore 2027 ⭐ Il modo più tenero per dire al primo figlio (e a tutta la famiglia) che arriva un fratellino.\n\n🏷️ -20% su tutto fino al 31/12: nel negozio tocca \"Attiva lo sconto\"\n\n👉 Link in bio\n\n📸 Foto ambientate create con IA: la stampa è quella che ricevi.\n\n#fratellomaggiore #annunciogravidanza #gravidanza #fratellini #piccoliruggiti"
- },
- {
   "id": "2026-12-28-reel-battesimo",
   "quando": "2026-12-28 12:30",
   "tipo": "reel",
@@ -1194,6 +1181,19 @@
    "2026-12-capodanno/r28-battesimo.mp4"
   ],
   "testo": "Padrino e madrina si chiedono così 🕊️🦁 \"Vuoi essere la mia madrina?\", \"Vuoi essere il mio padrino?\" e i body per il grande giorno.\n\n🏷️ -20% su tutto fino al 31/12: nel negozio tocca \"Attiva lo sconto\"\n\n👉 Link in bio\n\n📸 Foto ambientate create con IA: la stampa è quella che ricevi.\n\n#battesimo #padrino #madrina #regalobattesimo #piccoliruggiti"
+ },
+ {
+  "id": "2026-12-28-post-fratello-maggiore",
+  "quando": "2026-12-28 16:30",
+  "tipo": "reel",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-foto-reel/r28-fratello.mp4"
+  ],
+  "testo": "Promosso a fratello maggiore 2027 ⭐ Il modo più tenero per dire al primo figlio (e a tutta la famiglia) che arriva un fratellino. Mandalo a chi aspetta il secondo!\n\n🏷️ -20% su tutto fino al 31/12: nel negozio tocca \"Attiva lo sconto\"\n\n👉 Link in bio\n\n📸 Foto ambientate create con IA: la stampa è quella che ricevi.\n\n#fratellomaggiore #annunciogravidanza #gravidanza #fratellini #piccoliruggiti"
  },
  {
   "id": "2026-12-28-post-promossi-nonni",
@@ -1237,19 +1237,6 @@
   "testo": ""
  },
  {
-  "id": "2026-12-29-post-sorella-maggiore",
-  "quando": "2026-12-29 11:30",
-  "tipo": "post",
-  "canali": [
-   "instagram",
-   "facebook"
-  ],
-  "immagini": [
-   "2026-12-capodanno/p29.jpg"
-  ],
-  "testo": "Promossa a sorella maggiore 2027 💗 Per la bimba che sta per diventare la sorellona di casa.\n\n🏷️ -20% su tutto fino al 31/12: nel negozio tocca \"Attiva lo sconto\"\n\n👉 Link in bio\n\n📸 Foto ambientate create con IA: la stampa è quella che ricevi.\n\n#sorellamaggiore #annunciogravidanza #gravidanza #sorelline #piccoliruggiti"
- },
- {
   "id": "2026-12-29-reel-nonni-vizia",
   "quando": "2026-12-29 12:30",
   "tipo": "reel",
@@ -1261,6 +1248,19 @@
    "2026-12-capodanno/r29-nonni.mp4"
   ],
   "testo": "Il nonno mi vizia, la nonna pure (e la mamma non lo sa) 🍦🍪 Body simpatici da regalare ai nipotini, anche per la zia folle.\n\n🏷️ -20% su tutto fino al 31/12: nel negozio tocca \"Attiva lo sconto\"\n\n👉 Link in bio\n\n📸 Foto ambientate create con IA: la stampa è quella che ricevi.\n\n#nonni #nonnimivizia #regalononni #bodyneonato #piccoliruggiti"
+ },
+ {
+  "id": "2026-12-29-post-sorella-maggiore",
+  "quando": "2026-12-29 16:30",
+  "tipo": "reel",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-foto-reel/r29-sorella.mp4"
+  ],
+  "testo": "Promossa a sorella maggiore 2027 💗 Per la bimba che sta per diventare la sorellona di casa. Mandalo a chi aspetta il secondo!\n\n🏷️ -20% su tutto fino al 31/12: nel negozio tocca \"Attiva lo sconto\"\n\n👉 Link in bio\n\n📸 Foto ambientate create con IA: la stampa è quella che ricevi.\n\n#sorellamaggiore #annunciogravidanza #gravidanza #sorelline #piccoliruggiti"
  },
  {
   "id": "2026-12-29-post-mamma-leonessa",
@@ -1381,19 +1381,6 @@
   "testo": ""
  },
  {
-  "id": "2026-12-31-post-gemello",
-  "quando": "2026-12-31 11:30",
-  "tipo": "post",
-  "canali": [
-   "instagram",
-   "facebook"
-  ],
-  "immagini": [
-   "2026-12-capodanno/p31.jpg"
-  ],
-  "testo": "Gemello 1 👶👶 E il Gemello 2? C'è anche lui: i body per i gemelli con il leoncino numerato.\n\n🏷️ -20% su tutto fino al 31/12: nel negozio tocca \"Attiva lo sconto\"\n\n👉 Link in bio\n\n📸 Foto ambientate create con IA: la stampa è quella che ricevi.\n\n#gemelli #bodygemelli #gemellini #regalonascita #piccoliruggiti"
- },
- {
   "id": "2026-12-31-reel-benvenuto-2027",
   "quando": "2026-12-31 12:30",
   "tipo": "reel",
@@ -1405,6 +1392,19 @@
    "2026-12-capodanno/r31-2027.mp4"
   ],
   "testo": "Benvenuto 2027 🥂🦁 L'anno di nuovi fratelli, nuovi papà, nuove nonne e tante prime feste. Grazie di essere qui!\n\n🏷️ Oggi ultimo giorno di -20% su tutto: nel negozio tocca \"Attiva lo sconto\"\n\n👉 Link in bio\n\n📸 Foto ambientate create con IA: la stampa è quella che ricevi.\n\n#capodanno #buonanno #2027 #annunciogravidanza #piccoliruggiti"
+ },
+ {
+  "id": "2026-12-31-post-gemello",
+  "quando": "2026-12-31 16:30",
+  "tipo": "reel",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-foto-reel/r31-gemello.mp4"
+  ],
+  "testo": "Gemello 1 👶👶 E il Gemello 2? C'è anche lui: i body per i gemelli con il leoncino numerato. Mandalo a chi aspetta due gemelli!\n\n🏷️ -20% su tutto fino al 31/12: nel negozio tocca \"Attiva lo sconto\"\n\n👉 Link in bio\n\n📸 Foto ambientate create con IA: la stampa è quella che ricevi.\n\n#gemelli #bodygemelli #gemellini #regalonascita #piccoliruggiti"
  },
  {
   "id": "2026-12-31-post-zia-folle",
@@ -1446,19 +1446,6 @@
   "testo": ""
  },
  {
-  "id": "2027-01-01-post-leoncino",
-  "quando": "2027-01-01 11:30",
-  "tipo": "post",
-  "canali": [
-   "instagram",
-   "facebook"
-  ],
-  "immagini": [
-   "2026-12-capodanno/p01.jpg"
-  ],
-  "testo": "Buon anno dal piccolo leoncino 🦁 Il body più semplice della famiglia Leone (c'è anche la Leoncina).\n\n🏷️ Dall'1 al 4/1 -20% sugli ordini da 60 € in su\n\n👉 Link in bio\n\n📸 Foto ambientate create con IA: la stampa è quella che ricevi.\n\n#buonanno #bodyneonato #leoncino #regalonascita #piccoliruggiti"
- },
- {
   "id": "2027-01-01-reel-prime-feste",
   "quando": "2027-01-01 12:30",
   "tipo": "reel",
@@ -1470,6 +1457,19 @@
    "2026-12-capodanno/r01-prime-feste.mp4"
   ],
   "testo": "Il 2027 è pieno di prime volte 💛 Primo San Valentino, prima Pasqua, 6 mesi e un anno da leone.\n\n🏷️ Dall'1 al 4/1 -20% sugli ordini da 60 € in su\n\n👉 Link in bio\n\n📸 Foto ambientate create con IA: la stampa è quella che ricevi.\n\n#primosanvalentino #primapasqua #primocompleanno #bodyneonato #piccoliruggiti"
+ },
+ {
+  "id": "2027-01-01-post-leoncino",
+  "quando": "2027-01-01 16:30",
+  "tipo": "reel",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-foto-reel/r01-leoncino.mp4"
+  ],
+  "testo": "Buon anno dal piccolo leoncino 🦁 Il body più semplice della famiglia Leone (c'è anche la Leoncina). Mandalo a chi ha un leoncino in casa!\n\n🏷️ Dall'1 al 4/1 -20% sugli ordini da 60 € in su\n\n👉 Link in bio\n\n📸 Foto ambientate create con IA: la stampa è quella che ricevi.\n\n#buonanno #bodyneonato #leoncino #regalonascita #piccoliruggiti"
  },
  {
   "id": "2027-01-01-post-prime-feste",
@@ -1590,19 +1590,6 @@
   "testo": ""
  },
  {
-  "id": "2027-01-03-post-nonna-vizia",
-  "quando": "2027-01-03 11:30",
-  "tipo": "post",
-  "canali": [
-   "instagram",
-   "facebook"
-  ],
-  "immagini": [
-   "2026-12-capodanno/p03.jpg"
-  ],
-  "testo": "La nonna mi vizia (e la mamma non lo sa) 🍪 Biscotti, coccole e un body da regalare alla nonna.\n\n🏷️ Dall'1 al 4/1 -20% sugli ordini da 60 € in su\n\n👉 Link in bio\n\n📸 Foto ambientate create con IA: la stampa è quella che ricevi.\n\n#nonna #nonnimivizia #regalononna #bodyneonato #piccoliruggiti"
- },
- {
   "id": "2027-01-03-reel-padrino",
   "quando": "2027-01-03 12:30",
   "tipo": "reel",
@@ -1614,6 +1601,19 @@
    "2026-12-capodanno/r03-padrino.mp4"
   ],
   "testo": "Battesimo in primavera? 🕊️ Chiedi a padrino e madrina con un body: \"Vuoi essere il mio padrino?\" e \"Vuoi essere la mia madrina?\".\n\n🏷️ Dall'1 al 4/1 -20% sugli ordini da 60 € in su\n\n👉 Link in bio\n\n📸 Foto ambientate create con IA: la stampa è quella che ricevi.\n\n#battesimo #padrino #madrina #propostapadrino #piccoliruggiti"
+ },
+ {
+  "id": "2027-01-03-post-nonna-vizia",
+  "quando": "2027-01-03 16:30",
+  "tipo": "reel",
+  "canali": [
+   "instagram",
+   "facebook"
+  ],
+  "immagini": [
+   "2026-12-foto-reel/r03-nonna.mp4"
+  ],
+  "testo": "La nonna mi vizia (e la mamma non lo sa) 🍪 Biscotti, coccole e un body da regalare alla nonna. Mandalo alla nonna che dice sempre di sì!\n\n🏷️ Dall'1 al 4/1 -20% sugli ordini da 60 € in su\n\n👉 Link in bio\n\n📸 Foto ambientate create con IA: la stampa è quella che ricevi.\n\n#nonna #nonnimivizia #regalononna #bodyneonato #piccoliruggiti"
  },
  {
   "id": "2027-01-03-post-mamma-papa",
