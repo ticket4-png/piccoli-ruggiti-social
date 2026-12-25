@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T01:16+01:00",
+ "aggiornato": "2026-12-25T21:15+01:00",
  "facebook": {
   "pagina": "Piccoli Ruggiti",
   "follower": 0,
@@ -27,6 +27,18 @@
    ]
   },
   "post": [
+   {
+    "data": "2026-12-25T17:01:01+0000",
+    "testo": "Ho la madrina più bella del mondo 🌸 Mandalo alla madrina più bella che conosci. ",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/1876199520190819/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
    {
     "data": "2026-12-24T16:00:21+0000",
     "testo": "Nonni, siete pronti? Arrivo nel 2027 🎁 Il pacchetto più bello da far aprire ai n",
@@ -180,16 +192,6 @@
     "link": "https://www.facebook.com/122107463697547312/posts/122120551815547312",
     "post_media_view": 0,
     "post_clicks": 0
-   },
-   {
-    "data": "2026-12-19T11:46:04+0000",
-    "testo": "Il nonno mi vizia (e la mamma non lo sa) 🍦 Body con frasi simpatiche da regalare",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/122107463697547312/posts/122120462475547312",
-    "post_media_view": 0,
-    "post_clicks": 0
    }
   ]
  },
@@ -197,8 +199,20 @@
   "account": "piccoliruggiti",
   "follower": 1,
   "seguiti": 0,
-  "post_totali": 52,
+  "post_totali": 53,
   "post": [
+   {
+    "data": "2026-12-25T17:00:31+0000",
+    "tipo": "REELS",
+    "testo": "Ho la madrina più bella del mondo 🌸 Mandalo alla madrina più bella che conosci. ",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/DhYQ5ZZMZ4D/",
+    "reach": 38,
+    "saved": 0,
+    "shares": 0,
+    "views": 42
+   },
    {
     "data": "2026-12-24T16:00:15+0000",
     "tipo": "FEED",
@@ -206,7 +220,7 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/p/DhVlO-roL7o/",
-    "reach": 0,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
     "views": 1
@@ -366,18 +380,6 @@
     "saved": 0,
     "shares": 0,
     "views": 4
-   },
-   {
-    "data": "2026-12-19T11:45:33+0000",
-    "tipo": "FEED",
-    "testo": "Il nonno mi vizia (e la mamma non lo sa) 🍦 Body con frasi simpatiche da regalare",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/p/DhIQHC8GuPq/",
-    "reach": 2,
-    "saved": 0,
-    "shares": 0,
-    "views": 5
    }
   ]
  },
