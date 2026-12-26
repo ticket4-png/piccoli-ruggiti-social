@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T21:15+01:00",
+ "aggiornato": "2026-12-27T00:42+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -93,9 +93,9 @@
  "search_console": {
   "totale_28g": {
    "clicks": 1,
-   "impressions": 11,
-   "ctr": 0.09090909090909091,
-   "position": 7
+   "impressions": 12,
+   "ctr": 0.08333333333333333,
+   "position": 6.5
   },
   "per_giorno": [
    {
@@ -340,6 +340,15 @@
     "impressions": 0,
     "ctr": 0,
     "position": 0
+   },
+   {
+    "keys": [
+     "2026-12-25"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
    }
   ],
   "query": [
@@ -371,6 +380,15 @@
     "impressions": 2,
     "ctr": 0,
     "position": 7.5
+   },
+   {
+    "keys": [
+     "https://piccoli-ruggiti.myspreadshop.it/la+mia+prima+pasqua+2027+body+neonato-A32a20093096451cf?sellable=rpwdyqeiyzf3-1434"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 1
    },
    {
     "keys": [
