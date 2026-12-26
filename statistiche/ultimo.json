@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T01:02+01:00",
+ "aggiornato": "2026-12-26T21:15+01:00",
  "facebook": {
   "pagina": "Piccoli Ruggiti",
   "follower": 0,
@@ -27,6 +27,40 @@
    ]
   },
   "post": [
+   {
+    "data": "2026-12-26T18:31:06+0000",
+    "testo": "La Famiglia Leone, episodio 3 🦁🌙 Le 3 di notte: lui sveglissimo, il papà un po' ",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/1211662801442717/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
+   {
+    "data": "2026-12-26T17:00:17+0000",
+    "testo": "Il mio padrino è il più forte 💪🦁 Il body da indossare al Battesimo (e da mostrar",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/122107463697547312/posts/122122766439547312",
+    "post_media_view": 0,
+    "post_clicks": 0
+   },
+   {
+    "data": "2026-12-26T11:31:09+0000",
+    "testo": "Torna il -20% su tutto 🦁 Gemelli, \"Dormire? Non è nei miei piani\", Un anno da le",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/1489061272750601/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
    {
     "data": "2026-12-25T17:01:01+0000",
     "testo": "Ho la madrina più bella del mondo 🌸 Mandalo alla madrina più bella che conosci. ",
@@ -158,40 +192,6 @@
     "link": "https://www.facebook.com/122107463697547312/posts/122121079095547312",
     "post_media_view": 0,
     "post_clicks": 0
-   },
-   {
-    "data": "2026-12-20T19:51:49+0000",
-    "testo": "La Famiglia Leone, episodio 1 🦁🍦 La mamma dice \"niente dolci\"... ma la zia folle",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/reel/29404314369262281/",
-    "post_media_view": 2,
-    "post_clicks": 0,
-    "reel_blue_reels_play_count": 2,
-    "reel_fb_reels_total_plays": 2
-   },
-   {
-    "data": "2026-12-20T10:31:02+0000",
-    "testo": "Gemelli in arrivo? 👶👶 Gemello 1 e Gemello 2: i body da regalare in coppia, per u",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/reel/2074463963253257/",
-    "post_media_view": 0,
-    "post_clicks": 0,
-    "reel_blue_reels_play_count": 0,
-    "reel_fb_reels_total_plays": 0
-   },
-   {
-    "data": "2026-12-19T17:00:17+0000",
-    "testo": "Vuoi essere il mio padrino? 🦁💛 Il modo più dolce per chiederglielo: un body da r",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/122107463697547312/posts/122120551815547312",
-    "post_media_view": 0,
-    "post_clicks": 0
    }
   ]
  },
@@ -199,8 +199,44 @@
   "account": "piccoliruggiti",
   "follower": 1,
   "seguiti": 0,
-  "post_totali": 53,
+  "post_totali": 56,
   "post": [
+   {
+    "data": "2026-12-26T18:30:36+0000",
+    "tipo": "REELS",
+    "testo": "La Famiglia Leone, episodio 3 🦁🌙 Le 3 di notte: lui sveglissimo, il papà un po' ",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/DhbAAEJhim9/",
+    "reach": 102,
+    "saved": 0,
+    "shares": 0,
+    "views": 132
+   },
+   {
+    "data": "2026-12-26T17:00:12+0000",
+    "tipo": "FEED",
+    "testo": "Il mio padrino è il più forte 💪🦁 Il body da indossare al Battesimo (e da mostrar",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/p/Dha1sMvJHQV/",
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0
+   },
+   {
+    "data": "2026-12-26T11:30:45+0000",
+    "tipo": "REELS",
+    "testo": "Torna il -20% su tutto 🦁 Gemelli, \"Dormire? Non è nei miei piani\", Un anno da le",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/DhaP8rDong7/",
+    "reach": 9,
+    "saved": 0,
+    "shares": 0,
+    "views": 10
+   },
    {
     "data": "2026-12-25T17:00:31+0000",
     "tipo": "REELS",
@@ -208,10 +244,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DhYQ5ZZMZ4D/",
-    "reach": 55,
+    "reach": 65,
     "saved": 0,
     "shares": 0,
-    "views": 58
+    "views": 68
    },
    {
     "data": "2026-12-24T16:00:15+0000",
@@ -344,42 +380,6 @@
     "saved": 0,
     "shares": 0,
     "views": 1
-   },
-   {
-    "data": "2026-12-20T19:51:22+0000",
-    "tipo": "REELS",
-    "testo": "La Famiglia Leone, episodio 1 🦁🍦 La mamma dice \"niente dolci\"... ma la zia folle",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/reel/DhLseDSPNSx/",
-    "reach": 123,
-    "saved": 0,
-    "shares": 0,
-    "views": 135
-   },
-   {
-    "data": "2026-12-20T10:30:32+0000",
-    "tipo": "REELS",
-    "testo": "Gemelli in arrivo? 👶👶 Gemello 1 e Gemello 2: i body da regalare in coppia, per u",
-    "like": 1,
-    "commenti": 0,
-    "link": "https://www.instagram.com/reel/DhKsSvIhc_d/",
-    "reach": 16,
-    "saved": 0,
-    "shares": 0,
-    "views": 17
-   },
-   {
-    "data": "2026-12-19T17:00:11+0000",
-    "tipo": "FEED",
-    "testo": "Vuoi essere il mio padrino? 🦁💛 Il modo più dolce per chiederglielo: un body da r",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/p/DhI0ICAmqIk/",
-    "reach": 3,
-    "saved": 0,
-    "shares": 0,
-    "views": 4
    }
   ]
  },
