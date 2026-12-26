@@ -74,23 +74,6 @@ def carica(tok, v, titolo, desc, tag, quando):
     return r.json()
 
 
-def annulla(tok, video):
-    """Toglie la pubblicazione programmata a un video ancora privato: resta privato, non viene cancellato."""
-    h = {"Authorization": f"Bearer {tok}"}; url = "https://www.googleapis.com/youtube/v3/videos"
-    leggi = lambda: requests.get(url, timeout=60, headers=h, params={"part": "status,snippet", "id": video}).json().get("items", [])
-    v = leggi()
-    if not v or v[0]["snippet"]["channelId"] != CANALE or v[0]["status"]["privacyStatus"] != "private":
-        sys.exit("Video non trovato, di un altro canale o non privato: non tocco nulla.")
-    r = requests.put(url, timeout=60, headers=h, params={"part": "status"}, json={"id": video, "status": {
-        "privacyStatus": "private", "selfDeclaredMadeForKids": False}})
-    if r.status_code != 200:
-        sys.exit(f"Modifica rifiutata: {r.status_code} {r.text[:300]}")
-    st = leggi()[0]["status"]
-    print("Dopo:", v[0]["snippet"]["title"], "|", st["privacyStatus"], "| programmato:", st.get("publishAt"))
-    if st.get("publishAt"):
-        sys.exit("La programmazione risulta ancora attiva.")
-
-
 def main():
     prova = "--prova" in sys.argv
     cal = json.load(open("calendario.json", encoding="utf-8"))
@@ -104,8 +87,6 @@ def main():
         controlla_canale(tok)
     if "--controllo" in sys.argv:
         return
-    if tok and os.environ.get("ANNULLA"):
-        annulla(tok, os.environ["ANNULLA"]); return
     errori = 0
     for v in voci:
         quando = datetime.strptime(v["quando"], "%Y-%m-%d %H:%M").replace(tzinfo=ROMA)
