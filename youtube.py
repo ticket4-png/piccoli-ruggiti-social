@@ -74,6 +74,23 @@ def carica(tok, v, titolo, desc, tag, quando):
     return r.json()
 
 
+def copertine(tok, cal, fatto):
+    """Copertina con i personaggi (file <video>-cop.jpg): senza, YouTube sceglie da solo un fotogramma, a volte la schermata finale."""
+    for v in cal:
+        f = os.path.join("media", v["immagini"][0].replace(".mp4", "-cop.jpg")) if v.get("immagini") else ""
+        if v["id"] not in fatto or fatto[v["id"]].get("copertina") or not os.path.exists(f):
+            continue
+        with open(f, "rb") as img:
+            r = requests.post("https://www.googleapis.com/upload/youtube/v3/thumbnails/set", timeout=120, data=img,
+                              params={"videoId": fatto[v["id"]]["video"], "uploadType": "media"},
+                              headers={"Authorization": f"Bearer {tok}", "Content-Type": "image/jpeg"})
+        if r.status_code != 200:
+            print("   copertina non caricata:", v["id"], r.status_code, r.text[:300].replace("\n", " ")); return
+        fatto[v["id"]]["copertina"] = True
+        json.dump(fatto, open(STATO, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print("   copertina ok", v["id"])
+
+
 def main():
     prova = "--prova" in sys.argv
     cal = json.load(open("calendario.json", encoding="utf-8"))
@@ -101,6 +118,8 @@ def main():
         fatto[v["id"]] = {"video": r["id"], "link": f"https://youtube.com/shorts/{r['id']}", "quando": v["quando"], "privacy": r["status"]["privacyStatus"]}
         json.dump(fatto, open(STATO, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print("   ok", fatto[v["id"]]["link"])
+    if tok and not errori:
+        copertine(tok, cal, fatto)
     sys.exit(1 if errori else 0)
 
 
