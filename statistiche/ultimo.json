@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T21:15+01:00",
+ "aggiornato": "2026-12-28T00:57+01:00",
  "facebook": {
   "pagina": "Piccoli Ruggiti",
   "follower": 0,
@@ -46,10 +46,10 @@
     "commenti": 0,
     "condivisioni": 0,
     "link": "https://www.facebook.com/reel/1927899695006193/",
-    "post_media_view": 0,
+    "post_media_view": 1,
     "post_clicks": 0,
-    "reel_blue_reels_play_count": 0,
-    "reel_fb_reels_total_plays": 0
+    "reel_blue_reels_play_count": 1,
+    "reel_fb_reels_total_plays": 1
    },
    {
     "data": "2026-12-27T11:45:07+0000",
@@ -62,28 +62,16 @@
     "post_clicks": 0
    },
    {
-    "data": "2026-12-27T11:31:08+0000",
-    "testo": "I 10 nomi più amati d'Italia 💛 Sofia e Leonardo ancora primi. E tu, che nome hai",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/reel/1189390223792082/",
-    "post_media_view": 0,
-    "post_clicks": 0,
-    "reel_blue_reels_play_count": 0,
-    "reel_fb_reels_total_plays": 0
-   },
-   {
     "data": "2026-12-26T18:31:06+0000",
     "testo": "La Famiglia Leone, episodio 3 🦁🌙 Le 3 di notte: lui sveglissimo, il papà un po' ",
     "reazioni": 0,
     "commenti": 0,
     "condivisioni": 0,
     "link": "https://www.facebook.com/reel/1211662801442717/",
-    "post_media_view": 0,
+    "post_media_view": 1,
     "post_clicks": 0,
-    "reel_blue_reels_play_count": 0,
-    "reel_fb_reels_total_plays": 0
+    "reel_blue_reels_play_count": 1,
+    "reel_fb_reels_total_plays": 1
    },
    {
     "data": "2026-12-26T17:00:17+0000",
@@ -196,6 +184,16 @@
     "link": "https://www.facebook.com/122107463697547312/posts/122121588837547312",
     "post_media_view": 0,
     "post_clicks": 0
+   },
+   {
+    "data": "2026-12-22T11:45:46+0000",
+    "testo": "Doppia festa in arrivo? 💛 Body Gemello 1 e Gemello 2, coordinati per le prime fo",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/122107463697547312/posts/122121530265547312",
+    "post_media_view": 0,
+    "post_clicks": 0
    }
   ]
  },
@@ -203,7 +201,7 @@
   "account": "piccoliruggiti",
   "follower": 1,
   "seguiti": 0,
-  "post_totali": 61,
+  "post_totali": 59,
   "post": [
    {
     "data": "2026-12-27T17:00:34+0000",
@@ -212,10 +210,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DhdafM3zsY4/",
-    "reach": 10,
+    "reach": 13,
     "saved": 0,
     "shares": 0,
-    "views": 12
+    "views": 14
    },
    {
     "data": "2026-12-27T11:45:40+0000",
@@ -228,30 +226,6 @@
     "saved": 0,
     "shares": 0,
     "views": 124
-   },
-   {
-    "data": "2026-12-27T11:44:53+0000",
-    "tipo": "FEED",
-    "testo": "Le prime feste del 2027 💛 Il mio primo San Valentino, la prima Festa del papà, l",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/p/Dhc2ZVSJe82/",
-    "reach": 0,
-    "saved": 0,
-    "shares": 0,
-    "views": 0
-   },
-   {
-    "data": "2026-12-27T11:30:35+0000",
-    "tipo": "REELS",
-    "testo": "I 10 nomi più amati d'Italia 💛 Sofia e Leonardo ancora primi. E tu, che nome hai",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/reel/Dhc0uMMJ8NX/",
-    "reach": 100,
-    "saved": 0,
-    "shares": 0,
-    "views": 108
    },
    {
     "data": "2026-12-27T10:30:55+0000",
@@ -384,6 +358,30 @@
     "saved": 0,
     "shares": 0,
     "views": 13
+   },
+   {
+    "data": "2026-12-22T15:30:16+0000",
+    "tipo": "FEED",
+    "testo": "Dormire? Non è nei miei piani 🌙⏰ Per i genitori che conoscono bene le notti in b",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/p/DhQYNnfJXc-/",
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0
+   },
+   {
+    "data": "2026-12-22T11:45:35+0000",
+    "tipo": "FEED",
+    "testo": "Doppia festa in arrivo? 💛 Body Gemello 1 e Gemello 2, coordinati per le prime fo",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/p/DhP-gHUmphS/",
+    "reach": 1,
+    "saved": 0,
+    "shares": 0,
+    "views": 3
    }
   ]
  },

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T21:16+01:00",
+ "aggiornato": "2026-12-28T00:57+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -32,6 +32,12 @@
     "activeUsers": 1,
     "sessions": 2,
     "screenPageViews": 7
+   },
+   {
+    "date": "20261227",
+    "activeUsers": 1,
+    "sessions": 1,
+    "screenPageViews": 31
    }
   ],
   "sorgenti_7g": [
@@ -39,15 +45,20 @@
     "sessionSourceMedium": "(direct) / (none)",
     "sessions": 4,
     "activeUsers": 2
+   },
+   {
+    "sessionSourceMedium": "(not set)",
+    "sessions": 1,
+    "activeUsers": 1
    }
   ],
   "citta_7g": [
    {
-    "city": "Formello",
+    "city": "Rome",
     "activeUsers": 2
    },
    {
-    "city": "Rome",
+    "city": "Formello",
     "activeUsers": 1
    }
   ],
@@ -59,30 +70,50 @@
   ],
   "pagine_7g": [
    {
-    "pageTitle": "Piccoli Ruggiti | Spreadshop",
-    "screenPageViews": 8
+    "pageTitle": "tracking iframe for shop 1597242",
+    "screenPageViews": 12
    },
    {
-    "pageTitle": "tracking iframe for shop 1597242",
-    "screenPageViews": 4
+    "pageTitle": "Piccoli Ruggiti | Spreadshop",
+    "screenPageViews": 11
+   },
+   {
+    "pageTitle": "Il Mio Battesimo – Body Neonato Bavaglino ecologico per neonato | Spreadshop",
+    "screenPageViews": 5
+   },
+   {
+    "pageTitle": "Il Mio Battesimo – Body Neonato Body Premium a maniche corte per neonati | Spreadshop",
+    "screenPageViews": 5
+   },
+   {
+    "pageTitle": "Roar! Ho 1 Anno – Maglietta Compleanno Dinosauro Maglietta ecologica premium per bambini | Spreadshop",
+    "screenPageViews": 5
    },
    {
     "pageTitle": "Design Tool | Piccoli Ruggiti | Spreadshop",
+    "screenPageViews": 2
+   },
+   {
+    "pageTitle": "Il Piccolo Leoncino – Body Coordinato Famiglia Body Premium a maniche corte per neonati | Spreadshop",
     "screenPageViews": 2
    }
   ],
   "eventi_7g": [
    {
     "eventName": "page_view",
-    "eventCount": 14
+    "eventCount": 42
    },
    {
-    "eventName": "view_item_list",
-    "eventCount": 6
+    "eventName": "view_item",
+    "eventCount": 17
    },
    {
     "eventName": "scroll",
-    "eventCount": 4
+    "eventCount": 12
+   },
+   {
+    "eventName": "view_item_list",
+    "eventCount": 11
    },
    {
     "eventName": "session_start",
@@ -340,6 +371,15 @@
     "impressions": 1,
     "ctr": 0,
     "position": 1
+   },
+   {
+    "keys": [
+     "2026-12-26"
+    ],
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
    }
   ],
   "query": [
