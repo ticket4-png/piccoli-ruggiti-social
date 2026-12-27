@@ -988,5 +988,16 @@
    "id": "1172043179044064",
    "alle": "2026-12-26T20:30+01:00"
   }
+ },
+ "2026-12-27-post-feste-2027": {
+  "instagram": {
+   "esito": "pubblicato",
+   "id": "17986056879130251",
+   "alle": "2026-12-27T11:30+01:00"
+  },
+  "facebook": {
+   "tentativi": 1,
+   "ultimo_errore": "Missing or invalid image file (codice 324/2069019)"
+  }
  }
 }
