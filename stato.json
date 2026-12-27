@@ -1000,5 +1000,17 @@
    "ultimo_errore": "Missing or invalid image file (codice 324/2069019)",
    "esito": "fallito"
   }
+ },
+ "2026-12-27-reel-nomi-2025": {
+  "instagram": {
+   "esito": "pubblicato",
+   "id": "17935492128442189",
+   "alle": "2026-12-27T12:30+01:00"
+  },
+  "facebook": {
+   "esito": "pubblicato",
+   "id": "1189390223792082",
+   "alle": "2026-12-27T12:30+01:00"
+  }
  }
 }
