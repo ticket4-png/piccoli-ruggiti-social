@@ -992,25 +992,25 @@
  "2026-12-27-post-feste-2027": {
   "instagram": {
    "esito": "pubblicato",
-   "id": "17986056879130251",
-   "alle": "2026-12-27T11:30+01:00"
+   "id": "17889148407522893",
+   "alle": "2026-12-27T12:44+01:00"
   },
   "facebook": {
-   "tentativi": 3,
-   "ultimo_errore": "Missing or invalid image file (codice 324/2069019)",
-   "esito": "fallito"
+   "esito": "pubblicato",
+   "id": "1381882278350926_122123045961547312",
+   "alle": "2026-12-27T12:45+01:00"
   }
  },
  "2026-12-27-reel-nomi-2025": {
   "instagram": {
    "esito": "pubblicato",
-   "id": "17935492128442189",
-   "alle": "2026-12-27T12:30+01:00"
+   "id": "17940448431421210",
+   "alle": "2026-12-27T12:45+01:00"
   },
   "facebook": {
    "esito": "pubblicato",
-   "id": "1189390223792082",
-   "alle": "2026-12-27T12:30+01:00"
+   "id": "1927899695006193",
+   "alle": "2026-12-27T12:45+01:00"
   }
  }
 }
