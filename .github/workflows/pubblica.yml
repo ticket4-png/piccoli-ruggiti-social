@@ -24,6 +24,8 @@ jobs:
     timeout-minutes: 350   # in modalità continua resta acceso fino a ~5 h 20 min
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # sempre l'ultima versione, anche se l'esecuzione era in coda da ore
 
       - uses: actions/setup-python@v5
         with:

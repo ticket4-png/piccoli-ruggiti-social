@@ -157,6 +157,25 @@ def ig_gia_pubblicato(ig_id, testo, da):
     return None
 
 
+def fb_gia_pubblicato(page_id, testo, da):
+    """Come ig_gia_pubblicato, per la Pagina Facebook."""
+    if not testo:
+        return None
+    try:
+        r = chiama("GET", f"{page_id}/published_posts", fields="id,message,created_time", limit=10)
+    except ErroreMeta:
+        return None
+    inizio = testo.strip()[:80]
+    for m in r.get("data", []):
+        try:
+            t = datetime.strptime(m.get("created_time", ""), "%Y-%m-%dT%H:%M:%S%z")
+        except ValueError:
+            continue
+        if t >= da - timedelta(minutes=5) and (m.get("message") or "").strip()[:80] == inizio:
+            return m["id"]
+    return None
+
+
 def ig_reel(ig_id, url, testo):
     c = chiama("POST", f"{ig_id}/media", media_type="REELS", video_url=url,
                caption=testo, share_to_feed="true")["id"]
@@ -307,6 +326,8 @@ def main():
         print("ERRORE: manca MEDIA_BASE_URL")
         return 1
 
+    # un'esecuzione rimasta in coda per ore parte con una copia vecchia di stato.json: aggiornare SEMPRE prima di pubblicare
+    aggiorna_git()
     cal = carica(CALENDARIO, [])
     stato = carica(STATO, {})
     adesso = datetime.now(ROMA)
@@ -459,8 +480,12 @@ def passaggio(cal, stato, problemi, page_id, ig_id):
                 continue
             try:
                 mid = None
-                if canale == "instagram" and s.get("tentativi") and v.get("tipo") != "storia":
-                    mid = ig_gia_pubblicato(ig_id, v.get("testo", ""), quando)
+                # in ritardo o già tentato: prima controlla che non sia già uscito (doppioni del 14/12 e 27/12/2026)
+                if v.get("tipo") != "storia" and (s.get("tentativi") or adesso - quando > timedelta(minutes=3)):
+                    if canale == "instagram":
+                        mid = ig_gia_pubblicato(ig_id, v.get("testo", ""), quando)
+                    else:
+                        mid = fb_gia_pubblicato(page_id, testo_per_facebook(v, v.get("testo", "")), quando)
                     if mid:
                         print(f"GIA' PUBBLICATO {v['id']} {canale}: trovato {mid}, niente doppione")
                 if not mid:
