@@ -1,0 +1,23 @@
+name: Catalogo prodotti
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  catalogo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - run: pip install -q requests
+      - run: python catalogo.py
+      - name: Salva
+        run: |
+          git config user.name "piccoli-ruggiti-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add statistiche/catalogo.json
+          git diff --cached --quiet && exit 0
+          git commit -m "catalogo prodotti"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1
