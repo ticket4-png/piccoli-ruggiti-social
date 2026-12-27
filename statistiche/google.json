@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T00:42+01:00",
+ "aggiornato": "2026-12-27T21:16+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -98,15 +98,6 @@
    "position": 6.5
   },
   "per_giorno": [
-   {
-    "keys": [
-     "2026-11-28"
-    ],
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
    {
     "keys": [
      "2026-11-29"
