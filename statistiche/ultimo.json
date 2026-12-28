@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T00:57+01:00",
+ "aggiornato": "2026-12-28T21:15+01:00",
  "facebook": {
   "pagina": "Piccoli Ruggiti",
   "follower": 0,
@@ -27,6 +27,40 @@
    ]
   },
   "post": [
+   {
+    "data": "2026-12-28T17:30:45+0000",
+    "testo": "Nonni promossi nel 2027 👵👴 Magliette \"Promossa a nonna\" e \"Promosso a nonno\" e i",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/122107463697547312/posts/122123422899547312",
+    "post_media_view": 0,
+    "post_clicks": 0
+   },
+   {
+    "data": "2026-12-28T15:30:59+0000",
+    "testo": "Promosso a fratello maggiore 2027 ⭐ Il modo più tenero per dire al primo figlio ",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/1885830419237066/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
+   {
+    "data": "2026-12-28T11:31:01+0000",
+    "testo": "Padrino e madrina si chiedono così 🕊️🦁 \"Vuoi essere la mia madrina?\", \"Vuoi esse",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/30459302117004599/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
    {
     "data": "2026-12-27T17:01:04+0000",
     "testo": "Il mio Battesimo 🕊️ Body a maniche lunghe, elegante e tenero, per il giorno più ",
@@ -162,38 +196,6 @@
     "post_clicks": 0,
     "reel_blue_reels_play_count": 0,
     "reel_fb_reels_total_plays": 0
-   },
-   {
-    "data": "2026-12-22T17:31:00+0000",
-    "testo": "Ho una zia folle (e la adoro) 😎💜 Tagga la zia che lo merita!\n\n👉 Negozio: https:/",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/reel/1218685070489718/",
-    "post_media_view": 0,
-    "post_clicks": 0,
-    "reel_blue_reels_play_count": 0,
-    "reel_fb_reels_total_plays": 0
-   },
-   {
-    "data": "2026-12-22T15:30:22+0000",
-    "testo": "Dormire? Non è nei miei piani 🌙⏰ Per i genitori che conoscono bene le notti in b",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/122107463697547312/posts/122121588837547312",
-    "post_media_view": 0,
-    "post_clicks": 0
-   },
-   {
-    "data": "2026-12-22T11:45:46+0000",
-    "testo": "Doppia festa in arrivo? 💛 Body Gemello 1 e Gemello 2, coordinati per le prime fo",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/122107463697547312/posts/122121530265547312",
-    "post_media_view": 0,
-    "post_clicks": 0
    }
   ]
  },
@@ -201,8 +203,44 @@
   "account": "piccoliruggiti",
   "follower": 1,
   "seguiti": 0,
-  "post_totali": 59,
+  "post_totali": 62,
   "post": [
+   {
+    "data": "2026-12-28T17:30:34+0000",
+    "tipo": "FEED",
+    "testo": "Nonni promossi nel 2027 👵👴 Magliette \"Promossa a nonna\" e \"Promosso a nonno\" e i",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/p/DhgCwN1Gr4T/",
+    "reach": 1,
+    "saved": 0,
+    "shares": 0,
+    "views": 1
+   },
+   {
+    "data": "2026-12-28T15:30:30+0000",
+    "tipo": "REELS",
+    "testo": "Promosso a fratello maggiore 2027 ⭐ Il modo più tenero per dire al primo figlio ",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/Dhf0-4dB675/",
+    "reach": 19,
+    "saved": 0,
+    "shares": 0,
+    "views": 20
+   },
+   {
+    "data": "2026-12-28T11:30:34+0000",
+    "tipo": "REELS",
+    "testo": "Padrino e madrina si chiedono così 🕊️🦁 \"Vuoi essere la mia madrina?\", \"Vuoi esse",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/DhfZhDRuBzd/",
+    "reach": 14,
+    "saved": 0,
+    "shares": 0,
+    "views": 14
+   },
    {
     "data": "2026-12-27T17:00:34+0000",
     "tipo": "REELS",
@@ -210,10 +248,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DhdafM3zsY4/",
-    "reach": 13,
+    "reach": 15,
     "saved": 0,
     "shares": 0,
-    "views": 14
+    "views": 16
    },
    {
     "data": "2026-12-27T11:45:40+0000",
@@ -234,10 +272,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/p/Dhct7fLDzEh/",
-    "reach": 1,
+    "reach": 2,
     "saved": 0,
     "shares": 0,
-    "views": 1
+    "views": 3
    },
    {
     "data": "2026-12-26T18:30:36+0000",
@@ -249,7 +287,7 @@
     "reach": 128,
     "saved": 0,
     "shares": 0,
-    "views": 134
+    "views": 136
    },
    {
     "data": "2026-12-26T17:00:12+0000",
@@ -343,42 +381,6 @@
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DhShizKJVcv/",
     "reach": 2,
-    "saved": 0,
-    "shares": 0,
-    "views": 3
-   },
-   {
-    "data": "2026-12-22T17:30:31+0000",
-    "tipo": "REELS",
-    "testo": "Ho una zia folle (e la adoro) 😎💜 Tagga la zia che lo merita!\n\n👉 Link in bio\n\n#zi",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/reel/DhQl8tuAq-b/",
-    "reach": 12,
-    "saved": 0,
-    "shares": 0,
-    "views": 13
-   },
-   {
-    "data": "2026-12-22T15:30:16+0000",
-    "tipo": "FEED",
-    "testo": "Dormire? Non è nei miei piani 🌙⏰ Per i genitori che conoscono bene le notti in b",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/p/DhQYNnfJXc-/",
-    "reach": 0,
-    "saved": 0,
-    "shares": 0,
-    "views": 0
-   },
-   {
-    "data": "2026-12-22T11:45:35+0000",
-    "tipo": "FEED",
-    "testo": "Doppia festa in arrivo? 💛 Body Gemello 1 e Gemello 2, coordinati per le prime fo",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/p/DhP-gHUmphS/",
-    "reach": 1,
     "saved": 0,
     "shares": 0,
     "views": 3
