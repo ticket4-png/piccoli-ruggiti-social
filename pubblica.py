@@ -123,18 +123,23 @@ def ig_post(ig_id, urls, testo):
 def ig_pubblica(ig_id, container_id):
     """media_publish; se Meta risponde con un errore ma il contenitore risulta
     già pubblicato (succede con 'Application request limit reached'), non è un errore."""
-    try:
-        return chiama("POST", f"{ig_id}/media_publish", creation_id=container_id)["id"]
-    except ErroreMeta as e:
-        time.sleep(20)
+    for prova in range(3):
         try:
-            st = chiama("GET", container_id, fields="status_code")
-        except ErroreMeta:
-            raise e
-        if st.get("status_code") == "PUBLISHED":
-            print(f"media_publish ha dato errore ({e}) ma il contenitore risulta PUBLISHED")
-            return f"container:{container_id}"
-        raise
+            return chiama("POST", f"{ig_id}/media_publish", creation_id=container_id)["id"]
+        except ErroreMeta as e:
+            time.sleep(20)
+            try:
+                st = chiama("GET", container_id, fields="status_code")
+            except ErroreMeta:
+                raise e
+            if st.get("status_code") == "PUBLISHED":
+                print(f"media_publish ha dato errore ({e}) ma il contenitore risulta PUBLISHED")
+                return f"container:{container_id}"
+            # 9007/2207027 = "Media ID is not available": non ancora pronto. Stesso contenitore = nessun doppione.
+            if "2207027" in str(e) and prova < 2:
+                print(f"Instagram non ancora pronto ({e}), riprovo")
+                continue
+            raise
 
 
 def ig_gia_pubblicato(ig_id, testo, da):
