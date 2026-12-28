@@ -1084,5 +1084,16 @@
    "id": "1198855225970140",
    "alle": "2026-12-28T20:30+01:00"
   }
+ },
+ "2026-12-28-storia-madrina": {
+  "instagram": {
+   "tentativi": 1,
+   "ultimo_errore": "Media ID is not available (codice 9007/2207027)"
+  },
+  "facebook": {
+   "esito": "pubblicato",
+   "id": "1075640814965958",
+   "alle": "2026-12-28T21:30+01:00"
+  }
  }
 }
