@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T21:16+01:00",
+ "aggiornato": "2026-12-29T03:59+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -38,23 +38,29 @@
     "activeUsers": 1,
     "sessions": 1,
     "screenPageViews": 31
+   },
+   {
+    "date": "20261228",
+    "activeUsers": 1,
+    "sessions": 1,
+    "screenPageViews": 3
    }
   ],
   "sorgenti_7g": [
    {
     "sessionSourceMedium": "(direct) / (none)",
-    "sessions": 4,
+    "sessions": 5,
     "activeUsers": 2
    }
   ],
   "citta_7g": [
    {
-    "city": "Rome",
+    "city": "Formello",
     "activeUsers": 2
    },
    {
-    "city": "Formello",
-    "activeUsers": 1
+    "city": "Rome",
+    "activeUsers": 2
    }
   ],
   "dispositivi_7g": [
@@ -66,18 +72,18 @@
   "pagine_7g": [
    {
     "pageTitle": "tracking iframe for shop 1597242",
-    "screenPageViews": 12
+    "screenPageViews": 13
    },
    {
     "pageTitle": "Piccoli Ruggiti | Spreadshop",
     "screenPageViews": 11
    },
    {
-    "pageTitle": "Il Mio Battesimo – Body Neonato Bavaglino ecologico per neonato | Spreadshop",
-    "screenPageViews": 5
+    "pageTitle": "Il Mio Battesimo – Body Neonato Body Premium a maniche corte per neonati | Spreadshop",
+    "screenPageViews": 7
    },
    {
-    "pageTitle": "Il Mio Battesimo – Body Neonato Body Premium a maniche corte per neonati | Spreadshop",
+    "pageTitle": "Il Mio Battesimo – Body Neonato Bavaglino ecologico per neonato | Spreadshop",
     "screenPageViews": 5
    },
    {
@@ -96,15 +102,15 @@
   "eventi_7g": [
    {
     "eventName": "page_view",
-    "eventCount": 42
+    "eventCount": 45
    },
    {
     "eventName": "view_item",
-    "eventCount": 17
+    "eventCount": 19
    },
    {
     "eventName": "scroll",
-    "eventCount": 12
+    "eventCount": 13
    },
    {
     "eventName": "view_item_list",
@@ -112,7 +118,7 @@
    },
    {
     "eventName": "session_start",
-    "eventCount": 4
+    "eventCount": 5
    }
   ]
  },
@@ -124,15 +130,6 @@
    "position": 6.5
   },
   "per_giorno": [
-   {
-    "keys": [
-     "2026-11-30"
-    ],
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
    {
     "keys": [
      "2026-12-01"
@@ -366,6 +363,15 @@
     "impressions": 0,
     "ctr": 0,
     "position": 0
+   },
+   {
+    "keys": [
+     "2026-12-27"
+    ],
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
    }
   ],
   "query": [
@@ -491,10 +497,10 @@
    },
    "2026-12-28": {
     "clic": 0,
-    "impressioni": 44
+    "impressioni": 48
    }
   },
   "clic_28g": 1,
-  "impressioni_28g": 221
+  "impressioni_28g": 225
  }
 }
