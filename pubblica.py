@@ -63,7 +63,7 @@ def chiama(metodo, percorso, **params):
                 r = requests.post(url, data=params, timeout=120)
         except requests.RequestException as e:
             if prova == 2:
-                raise ErroreMeta(f"rete: {e}")
+                raise ErroreMeta(f"rete: {str(e).replace(TOKEN, '***')}")
             time.sleep(5)
             continue
         try:
@@ -80,8 +80,29 @@ def chiama(metodo, percorso, **params):
     raise ErroreMeta("nessuna risposta")
 
 
+PAGINA_PICCOLI_RUGGITI = "1381882278350926"
+
+
+def usa_token_pagina():
+    """META_PAGE_TOKEN può essere il token della Pagina oppure quello di un "utente di sistema"
+    (Meta lo annulla meno spesso): in quel caso ricava da solo il token della Pagina.
+    Il token ricavato non viene mai scritto nei log (il repository è pubblico)."""
+    global TOKEN
+    io = chiama("GET", "me", fields="id")
+    pagina = os.environ.get("META_PAGE_ID", "").strip() or PAGINA_PICCOLI_RUGGITI
+    if io.get("id") == pagina:
+        return
+    t = chiama("GET", pagina, fields="access_token").get("access_token")
+    if not t:
+        raise ErroreMeta("il token non dà accesso alla Pagina Piccoli Ruggiti: assegnare la Pagina all'utente di sistema")
+    if os.environ.get("GITHUB_ACTIONS"):
+        print(f"::add-mask::{t}", flush=True)
+    TOKEN = t
+
+
 def info_account():
     """Restituisce (page_id, nome_pagina, ig_id, ig_username)."""
+    usa_token_pagina()
     page_id = os.environ.get("META_PAGE_ID", "").strip()
     if page_id:
         p = chiama("GET", page_id, fields="id,name,instagram_business_account{id,username}")
