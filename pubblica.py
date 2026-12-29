@@ -100,6 +100,21 @@ def usa_token_pagina():
     TOKEN = t
 
 
+PERMESSI_NECESSARI = {"pages_show_list", "pages_read_engagement", "pages_manage_posts", "read_insights",
+                      "instagram_basic", "instagram_content_publish", "instagram_manage_insights"}
+
+
+def controlla_token():
+    """Solo per --verifica: tipo, scadenza e permessi del token (mai il token stesso)."""
+    d = chiama("GET", "debug_token", input_token=TOKEN).get("data", {})
+    def quando(t):
+        return "mai" if not t else datetime.fromtimestamp(t, ROMA).strftime("%d/%m/%Y %H:%M")
+    print(f"Token: tipo {d.get('type')}, valido {d.get('is_valid')}, scadenza {quando(d.get('expires_at'))}, "
+          f"accesso ai dati fino a {quando(d.get('data_access_expires_at'))}")
+    mancano = PERMESSI_NECESSARI - set(d.get("scopes") or [])
+    print("Permessi mancanti:", ", ".join(sorted(mancano)) or "nessuno")
+
+
 def info_account():
     """Restituisce (page_id, nome_pagina, ig_id, ig_username)."""
     usa_token_pagina()
@@ -362,6 +377,8 @@ def main():
     for p in problemi:
         print("CALENDARIO:", p)
 
+    if verifica:
+        controlla_token()
     page_id, nome, ig_id, ig_user = info_account()
     print(f"Pagina Facebook: {nome} ({page_id})")
     print(f"Instagram: @{ig_user} ({ig_id})" if ig_id else "Instagram: NON collegato")
@@ -377,6 +394,14 @@ def main():
             prova = url_media(prossimi[0]["immagini"][0])
             r = requests.head(prova, timeout=30, allow_redirects=True)
             print(f"Immagine di prova raggiungibile: {r.status_code == 200} ({r.headers.get('content-type')})")
+        # prova di scrittura: contenitori mai pubblicati, che Meta cancella da sola dopo 24 ore
+        foto = next((v["immagini"][0] for v in prossimi if v["immagini"][0].endswith(".jpg")), None)
+        if foto:
+            c = chiama("POST", f"{ig_id}/media", image_url=url_media(foto), caption="prova")["id"]
+            ig_attendi(c)
+            print("Instagram: permesso di pubblicare OK (prova non pubblicata)")
+            chiama("POST", f"{page_id}/photos", url=url_media(foto), published="false", temporary="true")
+            print("Facebook: permesso di pubblicare OK (prova non pubblicata)")
         print("Verifica completata: nessun contenuto pubblicato.")
         return 1 if problemi else 0
 
