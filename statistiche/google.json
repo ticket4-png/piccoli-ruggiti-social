@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T23:08+01:00",
+ "aggiornato": "2026-12-30T02:21+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -49,18 +49,18 @@
   "sorgenti_7g": [
    {
     "sessionSourceMedium": "(direct) / (none)",
-    "sessions": 5,
+    "sessions": 4,
     "activeUsers": 2
    }
   ],
   "citta_7g": [
    {
-    "city": "Formello",
+    "city": "Rome",
     "activeUsers": 2
    },
    {
-    "city": "Rome",
-    "activeUsers": 2
+    "city": "Formello",
+    "activeUsers": 1
    }
   ],
   "dispositivi_7g": [
@@ -72,11 +72,11 @@
   "pagine_7g": [
    {
     "pageTitle": "tracking iframe for shop 1597242",
-    "screenPageViews": 13
+    "screenPageViews": 12
    },
    {
     "pageTitle": "Piccoli Ruggiti | Spreadshop",
-    "screenPageViews": 11
+    "screenPageViews": 8
    },
    {
     "pageTitle": "Il Mio Battesimo – Body Neonato Body Premium a maniche corte per neonati | Spreadshop",
@@ -102,7 +102,7 @@
   "eventi_7g": [
    {
     "eventName": "page_view",
-    "eventCount": 45
+    "eventCount": 41
    },
    {
     "eventName": "view_item",
@@ -110,15 +110,15 @@
    },
    {
     "eventName": "scroll",
-    "eventCount": 13
+    "eventCount": 12
    },
    {
     "eventName": "view_item_list",
-    "eventCount": 11
+    "eventCount": 8
    },
    {
     "eventName": "session_start",
-    "eventCount": 5
+    "eventCount": 4
    }
   ]
  },
@@ -130,15 +130,6 @@
    "position": 6.5
   },
   "per_giorno": [
-   {
-    "keys": [
-     "2026-12-01"
-    ],
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
    {
     "keys": [
      "2026-12-02"
@@ -367,6 +358,15 @@
    {
     "keys": [
      "2026-12-27"
+    ],
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
+   },
+   {
+    "keys": [
+     "2026-12-28"
     ],
     "clicks": 0,
     "impressions": 0,
