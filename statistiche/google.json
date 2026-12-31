@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T02:05+01:00",
+ "aggiornato": "2026-12-31T21:16+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -522,9 +522,13 @@
    "2026-12-30": {
     "clic": 0,
     "impressioni": 22
+   },
+   "2026-12-31": {
+    "clic": 0,
+    "impressioni": 31
    }
   },
   "clic_28g": 1,
-  "impressioni_28g": 247
+  "impressioni_28g": 278
  }
 }

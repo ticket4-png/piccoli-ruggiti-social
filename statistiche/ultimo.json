@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-31T02:04+01:00",
+ "aggiornato": "2026-12-31T21:15+01:00",
  "facebook": {
   "pagina": "Piccoli Ruggiti",
   "follower": 0,
   "mi_piace": 0,
   "insights": {
    "page_media_view": [
-    3,
+    0,
     0
    ],
    "page_views_total": [
@@ -27,6 +27,42 @@
    ]
   },
   "post": [
+   {
+    "data": "2026-12-31T17:31:07+0000",
+    "testo": "Ho una zia folle (e la adoro) 🎉 Il body perfetto per il cenone con la zia più pa",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/2371766286942906/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
+   {
+    "data": "2026-12-31T15:31:04+0000",
+    "testo": "Gemello 1 👶👶 E il Gemello 2? C'è anche lui: i body per i gemelli con il leoncino",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/1014120194751901/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
+   {
+    "data": "2026-12-31T11:31:09+0000",
+    "testo": "Benvenuto 2027 🥂🦁 L'anno di nuovi fratelli, nuovi papà, nuove nonne e tante prim",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/1649369703168663/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
    {
     "data": "2026-12-30T18:31:32+0000",
     "testo": "La Famiglia Leone, episodio 4 🦁🎁 Il modo più bello di dire ai nonni che arriva u",
@@ -162,40 +198,6 @@
     "link": "https://www.facebook.com/122107463697547312/posts/122122766439547312",
     "post_media_view": 0,
     "post_clicks": 0
-   },
-   {
-    "data": "2026-12-26T11:31:09+0000",
-    "testo": "Torna il -20% su tutto 🦁 Gemelli, \"Dormire? Non è nei miei piani\", Un anno da le",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/reel/1489061272750601/",
-    "post_media_view": 0,
-    "post_clicks": 0,
-    "reel_blue_reels_play_count": 0,
-    "reel_fb_reels_total_plays": 0
-   },
-   {
-    "data": "2026-12-25T17:01:01+0000",
-    "testo": "Ho la madrina più bella del mondo 🌸 Mandalo alla madrina più bella che conosci. ",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/reel/1876199520190819/",
-    "post_media_view": 0,
-    "post_clicks": 0,
-    "reel_blue_reels_play_count": 0,
-    "reel_fb_reels_total_plays": 0
-   },
-   {
-    "data": "2026-12-24T16:00:21+0000",
-    "testo": "Nonni, siete pronti? Arrivo nel 2027 🎁 Il pacchetto più bello da far aprire ai n",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/122107463697547312/posts/122122181085547312",
-    "post_media_view": 0,
-    "post_clicks": 0
    }
   ]
  },
@@ -203,8 +205,44 @@
   "account": "piccoliruggiti",
   "follower": 2,
   "seguiti": 0,
-  "post_totali": 66,
+  "post_totali": 69,
   "post": [
+   {
+    "data": "2026-12-31T17:30:35+0000",
+    "tipo": "REELS",
+    "testo": "Ho una zia folle (e la adoro) 🎉 Il body perfetto per il cenone con la zia più pa",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/DhnxGojJWwR/",
+    "reach": 8,
+    "saved": 1,
+    "shares": 0,
+    "views": 10
+   },
+   {
+    "data": "2026-12-31T15:30:33+0000",
+    "tipo": "REELS",
+    "testo": "Gemello 1 👶👶 E il Gemello 2? C'è anche lui: i body per i gemelli con il leoncino",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/DhnjXichpqy/",
+    "reach": 10,
+    "saved": 0,
+    "shares": 0,
+    "views": 9
+   },
+   {
+    "data": "2026-12-31T11:30:35+0000",
+    "tipo": "REELS",
+    "testo": "Benvenuto 2027 🥂🦁 L'anno di nuovi fratelli, nuovi papà, nuove nonne e tante prim",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/DhnH5vkTBfo/",
+    "reach": 5,
+    "saved": 0,
+    "shares": 0,
+    "views": 5
+   },
    {
     "data": "2026-12-30T18:31:03+0000",
     "tipo": "REELS",
@@ -212,10 +250,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DhlTO6gBHPm/",
-    "reach": 21,
+    "reach": 115,
     "saved": 0,
     "shares": 0,
-    "views": 24
+    "views": 129
    },
    {
     "data": "2026-12-30T17:30:19+0000",
@@ -236,10 +274,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/Dhk-k-exDlW/",
-    "reach": 10,
+    "reach": 12,
     "saved": 0,
     "shares": 0,
-    "views": 10
+    "views": 12
    },
    {
     "data": "2026-12-30T11:30:34+0000",
@@ -248,10 +286,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DhkjG5KB4yQ/",
-    "reach": 5,
+    "reach": 6,
     "saved": 0,
     "shares": 0,
-    "views": 6
+    "views": 7
    },
    {
     "data": "2026-12-28T17:30:34+0000",
@@ -263,7 +301,7 @@
     "reach": 1,
     "saved": 0,
     "shares": 0,
-    "views": 1
+    "views": 2
    },
    {
     "data": "2026-12-28T15:30:30+0000",
@@ -348,42 +386,6 @@
     "saved": 0,
     "shares": 0,
     "views": 0
-   },
-   {
-    "data": "2026-12-26T11:30:45+0000",
-    "tipo": "REELS",
-    "testo": "Torna il -20% su tutto 🦁 Gemelli, \"Dormire? Non è nei miei piani\", Un anno da le",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/reel/DhaP8rDong7/",
-    "reach": 11,
-    "saved": 0,
-    "shares": 0,
-    "views": 12
-   },
-   {
-    "data": "2026-12-25T17:00:31+0000",
-    "tipo": "REELS",
-    "testo": "Ho la madrina più bella del mondo 🌸 Mandalo alla madrina più bella che conosci. ",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/reel/DhYQ5ZZMZ4D/",
-    "reach": 65,
-    "saved": 0,
-    "shares": 0,
-    "views": 68
-   },
-   {
-    "data": "2026-12-24T16:00:15+0000",
-    "tipo": "FEED",
-    "testo": "Nonni, siete pronti? Arrivo nel 2027 🎁 Il pacchetto più bello da far aprire ai n",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/p/DhVlO-roL7o/",
-    "reach": 1,
-    "saved": 0,
-    "shares": 0,
-    "views": 1
    }
   ]
  },
