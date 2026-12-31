@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-30T21:16+01:00",
+ "aggiornato": "2026-12-31T02:05+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
-   {
-    "date": "20261216",
-    "activeUsers": 1,
-    "sessions": 1,
-    "screenPageViews": 23
-   },
    {
     "date": "20261217",
     "activeUsers": 1,
@@ -44,22 +38,32 @@
     "activeUsers": 1,
     "sessions": 1,
     "screenPageViews": 3
+   },
+   {
+    "date": "20261230",
+    "activeUsers": 1,
+    "sessions": 1,
+    "screenPageViews": 8
    }
   ],
   "sorgenti_7g": [
    {
     "sessionSourceMedium": "(direct) / (none)",
-    "sessions": 4,
-    "activeUsers": 2
+    "sessions": 3,
+    "activeUsers": 3
    }
   ],
   "citta_7g": [
    {
-    "city": "Rome",
-    "activeUsers": 2
+    "city": "Formello",
+    "activeUsers": 1
    },
    {
-    "city": "Formello",
+    "city": "Palermo",
+    "activeUsers": 1
+   },
+   {
+    "city": "Rome",
     "activeUsers": 1
    }
   ],
@@ -67,6 +71,10 @@
    {
     "deviceCategory": "desktop",
     "activeUsers": 2
+   },
+   {
+    "deviceCategory": "mobile",
+    "activeUsers": 1
    }
   ],
   "pagine_7g": [
@@ -76,7 +84,7 @@
    },
    {
     "pageTitle": "Piccoli Ruggiti | Spreadshop",
-    "screenPageViews": 8
+    "screenPageViews": 9
    },
    {
     "pageTitle": "Il Mio Battesimo – Body Neonato Body Premium a maniche corte per neonati | Spreadshop",
@@ -91,22 +99,26 @@
     "screenPageViews": 5
    },
    {
-    "pageTitle": "Design Tool | Piccoli Ruggiti | Spreadshop",
+    "pageTitle": "Il Piccolo Leoncino – Body Coordinato Famiglia Body Premium a maniche corte per neonati | Spreadshop",
     "screenPageViews": 2
    },
    {
-    "pageTitle": "Il Piccolo Leoncino – Body Coordinato Famiglia Body Premium a maniche corte per neonati | Spreadshop",
-    "screenPageViews": 2
+    "pageTitle": "Bambini e neonati | Piccoli Ruggiti | Spreadshop",
+    "screenPageViews": 1
+   },
+   {
+    "pageTitle": "Promosso Fratello Maggiore 2027 – Annuncio Nascita Felpa Premium bambino bio | Spreadshop",
+    "screenPageViews": 1
    }
   ],
   "eventi_7g": [
    {
     "eventName": "page_view",
-    "eventCount": 41
+    "eventCount": 42
    },
    {
     "eventName": "view_item",
-    "eventCount": 19
+    "eventCount": 20
    },
    {
     "eventName": "scroll",
@@ -114,11 +126,19 @@
    },
    {
     "eventName": "view_item_list",
-    "eventCount": 8
+    "eventCount": 7
    },
    {
     "eventName": "session_start",
-    "eventCount": 4
+    "eventCount": 3
+   },
+   {
+    "eventName": "first_visit",
+    "eventCount": 1
+   },
+   {
+    "eventName": "select_content",
+    "eventCount": 1
    }
   ]
  },
@@ -130,15 +150,6 @@
    "position": 6.5
   },
   "per_giorno": [
-   {
-    "keys": [
-     "2026-12-02"
-    ],
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
    {
     "keys": [
      "2026-12-03"
@@ -372,6 +383,15 @@
     "impressions": 0,
     "ctr": 0,
     "position": 0
+   },
+   {
+    "keys": [
+     "2026-12-29"
+    ],
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
    }
   ],
   "query": [
@@ -498,9 +518,13 @@
    "2026-12-28": {
     "clic": 0,
     "impressioni": 48
+   },
+   "2026-12-30": {
+    "clic": 0,
+    "impressioni": 22
    }
   },
   "clic_28g": 1,
-  "impressioni_28g": 225
+  "impressioni_28g": 247
  }
 }
