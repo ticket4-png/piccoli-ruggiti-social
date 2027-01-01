@@ -1,14 +1,8 @@
 {
- "aggiornato": "2026-12-31T21:16+01:00",
+ "aggiornato": "2027-01-01T02:25+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
-   {
-    "date": "20261217",
-    "activeUsers": 1,
-    "sessions": 1,
-    "screenPageViews": 4
-   },
    {
     "date": "20261220",
     "activeUsers": 1,
@@ -150,15 +144,6 @@
    "position": 6.5
   },
   "per_giorno": [
-   {
-    "keys": [
-     "2026-12-03"
-    ],
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
    {
     "keys": [
      "2026-12-04"
@@ -387,6 +372,15 @@
    {
     "keys": [
      "2026-12-29"
+    ],
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
+   },
+   {
+    "keys": [
+     "2026-12-30"
     ],
     "clicks": 0,
     "impressions": 0,
