@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T02:25+01:00",
+ "aggiornato": "2027-01-01T21:15+01:00",
  "facebook": {
   "pagina": "Piccoli Ruggiti",
   "follower": 0,
@@ -27,6 +27,40 @@
    ]
   },
   "post": [
+   {
+    "data": "2027-01-01T17:30:41+0000",
+    "testo": "Le prime feste del 2027 🌷 Il mio primo San Valentino e La mia prima Pasqua: body",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/122107463697547312/posts/122124592305547312",
+    "post_media_view": 0,
+    "post_clicks": 0
+   },
+   {
+    "data": "2027-01-01T15:31:03+0000",
+    "testo": "Buon anno dal piccolo leoncino 🦁 Il body più semplice della famiglia Leone (c'è ",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/1159390693604186/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
+   {
+    "data": "2027-01-01T11:31:10+0000",
+    "testo": "Il 2027 è pieno di prime volte 💛 Primo San Valentino, prima Pasqua, 6 mesi e un ",
+    "reazioni": 0,
+    "commenti": 0,
+    "condivisioni": 0,
+    "link": "https://www.facebook.com/reel/1202345305859651/",
+    "post_media_view": 0,
+    "post_clicks": 0,
+    "reel_blue_reels_play_count": 0,
+    "reel_fb_reels_total_plays": 0
+   },
    {
     "data": "2026-12-31T17:31:07+0000",
     "testo": "Ho una zia folle (e la adoro) 🎉 Il body perfetto per il cenone con la zia più pa",
@@ -166,38 +200,6 @@
     "post_clicks": 0,
     "reel_blue_reels_play_count": 1,
     "reel_fb_reels_total_plays": 1
-   },
-   {
-    "data": "2026-12-27T11:45:07+0000",
-    "testo": "Le prime feste del 2027 💛 Il mio primo San Valentino, la prima Festa del papà, l",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/122107463697547312/posts/122123045961547312",
-    "post_media_view": 0,
-    "post_clicks": 0
-   },
-   {
-    "data": "2026-12-26T18:31:06+0000",
-    "testo": "La Famiglia Leone, episodio 3 🦁🌙 Le 3 di notte: lui sveglissimo, il papà un po' ",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/reel/1211662801442717/",
-    "post_media_view": 1,
-    "post_clicks": 0,
-    "reel_blue_reels_play_count": 1,
-    "reel_fb_reels_total_plays": 1
-   },
-   {
-    "data": "2026-12-26T17:00:17+0000",
-    "testo": "Il mio padrino è il più forte 💪🦁 Il body da indossare al Battesimo (e da mostrar",
-    "reazioni": 0,
-    "commenti": 0,
-    "condivisioni": 0,
-    "link": "https://www.facebook.com/122107463697547312/posts/122122766439547312",
-    "post_media_view": 0,
-    "post_clicks": 0
    }
   ]
  },
@@ -205,8 +207,44 @@
   "account": "piccoliruggiti",
   "follower": 2,
   "seguiti": 0,
-  "post_totali": 69,
+  "post_totali": 72,
   "post": [
+   {
+    "data": "2027-01-01T17:30:32+0000",
+    "tipo": "FEED",
+    "testo": "Le prime feste del 2027 🌷 Il mio primo San Valentino e La mia prima Pasqua: body",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/p/DhqV7SpEU7r/",
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "views": 0
+   },
+   {
+    "data": "2027-01-01T15:30:35+0000",
+    "tipo": "REELS",
+    "testo": "Buon anno dal piccolo leoncino 🦁 Il body più semplice della famiglia Leone (c'è ",
+    "like": 1,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/DhqIKc4Rmh3/",
+    "reach": 30,
+    "saved": 0,
+    "shares": 0,
+    "views": 34
+   },
+   {
+    "data": "2027-01-01T11:30:39+0000",
+    "tipo": "REELS",
+    "testo": "Il 2027 è pieno di prime volte 💛 Primo San Valentino, prima Pasqua, 6 mesi e un ",
+    "like": 0,
+    "commenti": 0,
+    "link": "https://www.instagram.com/reel/DhpsswyC7JH/",
+    "reach": 45,
+    "saved": 0,
+    "shares": 0,
+    "views": 50
+   },
    {
     "data": "2026-12-31T17:30:35+0000",
     "tipo": "REELS",
@@ -214,10 +252,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DhnxGojJWwR/",
-    "reach": 18,
+    "reach": 103,
     "saved": 1,
     "shares": 0,
-    "views": 21
+    "views": 112
    },
    {
     "data": "2026-12-31T15:30:33+0000",
@@ -226,10 +264,10 @@
     "like": 0,
     "commenti": 0,
     "link": "https://www.instagram.com/reel/DhnjXichpqy/",
-    "reach": 12,
+    "reach": 17,
     "saved": 0,
     "shares": 0,
-    "views": 11
+    "views": 16
    },
    {
     "data": "2026-12-31T11:30:35+0000",
@@ -350,42 +388,6 @@
     "saved": 0,
     "shares": 0,
     "views": 124
-   },
-   {
-    "data": "2026-12-27T10:30:55+0000",
-    "tipo": "FEED",
-    "testo": "Le prime feste del 2027 💛 Il mio primo San Valentino, la prima Festa del papà, l",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/p/Dhct7fLDzEh/",
-    "reach": 2,
-    "saved": 0,
-    "shares": 0,
-    "views": 3
-   },
-   {
-    "data": "2026-12-26T18:30:36+0000",
-    "tipo": "REELS",
-    "testo": "La Famiglia Leone, episodio 3 🦁🌙 Le 3 di notte: lui sveglissimo, il papà un po' ",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/reel/DhbAAEJhim9/",
-    "reach": 128,
-    "saved": 0,
-    "shares": 0,
-    "views": 136
-   },
-   {
-    "data": "2026-12-26T17:00:12+0000",
-    "tipo": "FEED",
-    "testo": "Il mio padrino è il più forte 💪🦁 Il body da indossare al Battesimo (e da mostrar",
-    "like": 0,
-    "commenti": 0,
-    "link": "https://www.instagram.com/p/Dha1sMvJHQV/",
-    "reach": 0,
-    "saved": 0,
-    "shares": 0,
-    "views": 0
    }
   ]
  },
