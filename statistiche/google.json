@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T21:15+01:00",
+ "aggiornato": "2027-01-02T02:14+01:00",
  "avvisi": [],
  "analytics": {
   "per_giorno": [
@@ -144,15 +144,6 @@
    "position": 6.5
   },
   "per_giorno": [
-   {
-    "keys": [
-     "2026-12-04"
-    ],
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-   },
    {
     "keys": [
      "2026-12-05"
@@ -386,6 +377,15 @@
     "impressions": 0,
     "ctr": 0,
     "position": 0
+   },
+   {
+    "keys": [
+     "2026-12-31"
+    ],
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": 0,
+    "position": 0
    }
   ],
   "query": [
@@ -483,9 +483,9 @@
   }
  },
  "merchant": {
-  "prodotti_totali": 4765,
+  "prodotti_totali": 4573,
   "stati": {
-   "ELIGIBLE": 4765
+   "ELIGIBLE": 4573
   },
   "problemi_principali": {},
   "prestazioni_per_giorno": {
@@ -523,10 +523,10 @@
    },
    "2027-01-01": {
     "clic": 0,
-    "impressioni": 43
+    "impressioni": 46
    }
   },
   "clic_28g": 1,
-  "impressioni_28g": 321
+  "impressioni_28g": 324
  }
 }
